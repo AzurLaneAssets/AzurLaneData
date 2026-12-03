@@ -155,6 +155,7 @@ jobs:
 
       - if: steps.gate.outputs.run == 'true'
         name: Save state to HF
+        continue-on-error: true
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |

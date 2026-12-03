@@ -1,13 +1,15 @@
 """Upload only azlassets state files (hashes/version/difflog) to HF.
 
-Excludes AssetBundles/ entirely - those are source data, not state. Uploading
-them wastes HF storage and massively slows every run.
+Excludes AssetBundles/ entirely - those are source data, not state. Uses a
+single batch upload to avoid burning the 128 commits/hour HF rate limit.
 """
 
 from __future__ import annotations
 
 import argparse
 import os
+import shutil
+import tempfile
 from pathlib import Path
 
 from huggingface_hub import HfApi
@@ -30,30 +32,34 @@ def main() -> None:
         print(f"no state dir: {root}")
         return
 
-    files = []
-    for path in sorted(root.rglob("*")):
-        if not path.is_file():
-            continue
-        rel = path.relative_to(root).as_posix()
-        # Only state files; skip the actual bundle payload.
-        if rel.startswith("AssetBundles/"):
-            continue
-        files.append((path, rel))
+    # Stage only state files into a temp dir, then upload once.
+    with tempfile.TemporaryDirectory() as tmp:
+        stage = Path(tmp)
+        count = 0
+        for path in sorted(root.rglob("*")):
+            if not path.is_file():
+                continue
+            rel = path.relative_to(root).as_posix()
+            if rel.startswith("AssetBundles/"):
+                continue
+            target = stage / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(path, target)
+            count += 1
 
-    if not files:
-        print("no state files found")
-        return
+        if count == 0:
+            print("no state files found")
+            return
 
-    print(f"uploading {len(files)} state files")
-    for path, rel in files:
-        api.upload_file(
-            path_or_fileobj=str(path),
-            path_in_repo=f"{args.path_in_repo.rstrip('/')}/{rel}",
+        print(f"uploading {count} state files in one batch")
+        api.upload_folder(
+            folder_path=str(stage),
+            path_in_repo=args.path_in_repo.rstrip("/"),
             repo_id=args.repo_id,
             repo_type="dataset",
             token=args.token,
         )
-    print(f"uploaded {len(files)} state files")
+    print(f"uploaded {count} state files")
 
 
 if __name__ == "__main__":
