@@ -1,0 +1,159 @@
+name: Azur Lane asset pipeline
+
+on:
+  schedule:
+    # 每天 UTC 16:00 = 北京时间 00:00
+    - cron: "0 16 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = all shards; shared = paintings+audio; ui = UI only"
+        required: false
+        default: "full"
+        type: choice
+        options: [full, shared, ui]
+
+concurrency:
+  group: azl-pipeline
+  cancel-in-progress: false
+
+jobs:
+  matrix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          # Shared assets: CN source covers JP voice + Mandarin Donghuang voice
+          - { client: CN, shard: shared-painting, out: shared/painting }
+          - { client: CN, shard: shared-audio,   out: shared/audio }
+          # UI, three shards x five servers
+          - { client: EN, shard: ui-a, out: ui/EN }
+          - { client: EN, shard: ui-b, out: ui/EN }
+          - { client: EN, shard: ui-c, out: ui/EN }
+          - { client: CN, shard: ui-a, out: ui/CN }
+          - { client: CN, shard: ui-b, out: ui/CN }
+          - { client: CN, shard: ui-c, out: ui/CN }
+          - { client: JP, shard: ui-a, out: ui/JP }
+          - { client: JP, shard: ui-b, out: ui/JP }
+          - { client: JP, shard: ui-c, out: ui/JP }
+          - { client: KR, shard: ui-a, out: ui/KR }
+          - { client: KR, shard: ui-b, out: ui/KR }
+          - { client: KR, shard: ui-c, out: ui/KR }
+          - { client: TW, shard: ui-a, out: ui/TW }
+          - { client: TW, shard: ui-b, out: ui/TW }
+          - { client: TW, shard: ui-c, out: ui/TW }
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Skip shard by mode
+        id: gate
+        shell: bash
+        run: |
+          MODE="${{ github.event.inputs.mode || 'full' }}"
+          SHARD="${{ matrix.shard }}"
+          if [ "$MODE" = "shared" ] && [[ "$SHARD" != shared-* ]]; then echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$MODE" = "ui" ] && [[ "$SHARD" != ui-* ]]; then echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "run=true" >> "$GITHUB_OUTPUT"
+
+      - if: steps.gate.outputs.run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - if: steps.gate.outputs.run == 'true'
+        name: Install dependencies
+        run: pip install azlassets huggingface_hub UnityPy tomli-w
+
+      - if: steps.gate.outputs.run == 'true'
+        name: Write shard config
+        run: python scripts/write_config.py --shard "${{ matrix.shard }}"
+
+      - if: steps.gate.outputs.run == 'true'
+        name: Restore state from HF
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python scripts/restore_state.py \
+            --client "${{ matrix.client }}" \
+            --shard "${{ matrix.shard }}" \
+            --target "ClientAssets/${{ matrix.client }}"
+
+      - if: steps.gate.outputs.run == 'true'
+        name: Download assets
+        run: azl download "${{ matrix.client }}" --skip-unknown-version-error
+
+      - if: steps.gate.outputs.run == 'true'
+        name: Extract images
+        if: matrix.shard != 'shared-audio'
+        run: azl extract "${{ matrix.client }}"
+
+      - if: steps.gate.outputs.run == 'true'
+        name: Export audio
+        if: matrix.shard == 'shared-audio'
+        run: |
+          python scripts/export_audio.py \
+            --source "ClientAssets/${{ matrix.client }}/AssetBundles" \
+            --output "AudioOut/${{ matrix.client }}"
+
+      - if: steps.gate.outputs.run == 'true'
+        name: Stage output
+        id: stage
+        shell: bash
+        run: |
+          SHARD="${{ matrix.shard }}"
+          if [ "$SHARD" = "shared-audio" ]; then
+            SRC="AudioOut/${{ matrix.client }}"
+          else
+            SRC=$(find "ClientExtract/${{ matrix.client }}" -maxdepth 1 -type d -name "AZL *" | head -1)
+          fi
+          echo "src=$SRC" >> "$GITHUB_OUTPUT"
+          if [ -n "$SRC" ] && [ -d "$SRC" ]; then
+            echo "has_output=true" >> "$GITHUB_OUTPUT"
+            find "$SRC" -type f | wc -l
+          else
+            echo "has_output=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - if: steps.gate.outputs.run == 'true' && steps.stage.outputs.has_output == 'true'
+        name: Build index
+        run: |
+          mkdir -p "index/${{ matrix.client }}"
+          python scripts/build_index.py \
+            --source "${{ steps.stage.outputs.src }}" \
+            --output "index/${{ matrix.client }}/${{ matrix.shard }}.json" \
+            --client "${{ matrix.client }}" \
+            --shard "${{ matrix.shard }}"
+
+      - if: steps.gate.outputs.run == 'true' && steps.stage.outputs.has_output == 'true'
+        name: Upload assets to HF
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python scripts/upload_hf.py \
+            --source "${{ steps.stage.outputs.src }}" \
+            --path-in-repo "${{ matrix.out }}"
+
+      - if: steps.gate.outputs.run == 'true'
+        name: Upload index to HF
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -d "index/${{ matrix.client }}" ]; then
+            python scripts/upload_hf.py \
+              --source "index/${{ matrix.client }}" \
+              --path-in-repo "index/${{ matrix.client }}"
+          fi
+
+      - if: steps.gate.outputs.run == 'true'
+        name: Save state to HF
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python scripts/upload_hf.py \
+            --source "ClientAssets/${{ matrix.client }}" \
+            --path-in-repo "state/${{ matrix.client }}/${{ matrix.shard }}"

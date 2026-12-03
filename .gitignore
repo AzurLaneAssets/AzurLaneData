@@ -1,0 +1,7 @@
+ClientAssets/
+ClientExtract/
+AudioOut/
+index/
+config/userconfig.toml
+__pycache__/
+*.pyc
