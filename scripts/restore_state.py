@@ -1,7 +1,7 @@
 """Restore azlassets state (hashes/version/difflog) from HuggingFace.
 
 Without this, every CI run starts from scratch and downloads everything.
-Restoring the small CSV/JSON state files is what makes runs incremental.
+Only small state files are restored; AssetBundles are never pulled back.
 """
 
 from __future__ import annotations
@@ -34,7 +34,10 @@ def main() -> None:
         print(f"WARN: cannot list state files: {exc}")
         return
 
-    state_files = [f for f in files if f.startswith(prefix + "/")]
+    state_files = [
+        f for f in files
+        if f.startswith(prefix + "/") and "/AssetBundles/" not in f
+    ]
     if not state_files:
         print("no prior state found; this run will be a full download")
         return
