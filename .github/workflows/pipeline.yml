@@ -47,7 +47,12 @@ jobs:
           - { client: TW, shard: ui-c, out: ui/TW }
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Download source
+        shell: bash
+        run: |
+          curl -sSL "https://github.com/AzurLaneAssets/AzurLaneData/archive/refs/heads/main.tar.gz" -o src.tar.gz
+          tar xzf src.tar.gz --strip-components=1
+          rm src.tar.gz
 
       - name: Skip shard by mode
         id: gate
