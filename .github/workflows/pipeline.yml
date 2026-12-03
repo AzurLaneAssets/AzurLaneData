@@ -87,14 +87,13 @@ jobs:
         name: Download assets
         run: azl download "${{ matrix.client }}" --skip-unknown-version-error
 
-      - if: steps.gate.outputs.run == 'true'
+      - if: steps.gate.outputs.run == 'true' && matrix.shard != 'shared-audio'
         name: Extract images
-        if: matrix.shard != 'shared-audio'
         run: azl extract "${{ matrix.client }}"
 
-      - if: steps.gate.outputs.run == 'true'
+      - if: steps.gate.outputs.run == 'true' && matrix.shard == 'shared-audio'
         name: Export audio
-        if: matrix.shard == 'shared-audio'
+        continue-on-error: true
         run: |
           python scripts/export_audio.py \
             --source "ClientAssets/${{ matrix.client }}/AssetBundles" \
