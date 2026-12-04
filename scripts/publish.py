@@ -12,9 +12,50 @@ import argparse
 import os
 from pathlib import Path
 
-from huggingface_hub import CommitOperationAdd, HfApi
+from huggingface_hub import CommitOperationAdd, HfApi, hf_hub_download
 
-BATCH_SIZE = 500
+BATCH_SIZE = 1500
+
+# The hub only routes a file through LFS when either its size crosses the large
+# file threshold or a matching pattern exists in the repo's ``.gitattributes``.
+# The default dataset template covers images and audio but not Spine binaries,
+# so a plain ``create_commit`` of a ``.skel`` file is sent as a raw git blob and
+# the push is rejected with "contains binary files, please use xet". Declaring
+# the glob once fixes every shard that ships skeletons.
+LFS_RULES = [
+    "*.skel filter=lfs diff=lfs merge=lfs -text",
+    "*.bundle filter=lfs diff=lfs merge=lfs -text",
+    "*.dat filter=lfs diff=lfs merge=lfs -text",
+]
+
+
+def ensure_lfs_rules(api: HfApi, repo_id: str) -> None:
+    """Make sure ``.gitattributes`` declares the globs our shards rely on."""
+    try:
+        local = hf_hub_download(repo_id, ".gitattributes", repo_type="dataset")
+        with open(local, "r", encoding="utf-8") as handle:
+            current = handle.read()
+    except Exception:  # noqa: BLE001 - file may simply not exist yet
+        current = ""
+
+    lines = current.splitlines()
+    missing = [rule for rule in LFS_RULES if rule not in lines]
+    if not missing:
+        return
+
+    merged = "\n".join(missing) + "\n" + current
+    staging = Path("gitattributes.tmp")
+    staging.write_text(merged, encoding="utf-8", newline="\n")
+    api.create_commit(
+        repo_id=repo_id,
+        repo_type="dataset",
+        operations=[
+            CommitOperationAdd(path_or_fileobj=str(staging), path_in_repo=".gitattributes")
+        ],
+        commit_message="Declare LFS rules for binary asset types",
+    )
+    staging.unlink(missing_ok=True)
+    print(f"gitattributes: added {len(missing)} rule(s)")
 
 
 def list_existing(api: HfApi, repo_id: str, prefix: str) -> set[str]:
@@ -84,6 +125,7 @@ def main() -> int:
 
     api = HfApi(token=args.token)
     api.create_repo(args.repo_id, repo_type="dataset", exist_ok=True)
+    ensure_lfs_rules(api, args.repo_id)
 
     operations = []
 
