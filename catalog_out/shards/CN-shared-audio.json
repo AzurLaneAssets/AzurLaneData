@@ -1,0 +1,27 @@
+{
+  "schema": "azurlane.shard-index/2",
+  "description": "分片索引：collections 是分类后的资源组，folders 是紧凑的明细数组",
+  "client": "CN",
+  "shard": "shared-audio",
+  "server_version": "",
+  "generated_at": "2026-12-04T08:47:00.301744+00:00",
+  "facets": {
+    "content_type": [],
+    "subject": [],
+    "source": "shared"
+  },
+  "summary": {
+    "collections": 0,
+    "bundles": 0,
+    "images": 0,
+    "data_files": 0,
+    "bytes": 0
+  },
+  "collections": [],
+  "folder_columns": [
+    "images",
+    "data_files",
+    "bytes"
+  ],
+  "folders": {}
+}

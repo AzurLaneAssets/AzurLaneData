@@ -1,9 +1,11 @@
 # Azur Lane asset pipeline
 
-Automated extraction of Azur Lane art assets to HuggingFace.
+Automated extraction and cataloguing of Azur Lane art assets on HuggingFace.
 
 - **GitHub**: `AzurLaneAssets/AzurLaneData`
-- **HuggingFace dataset**: `w3cww/AzurLaneData`
+- **HuggingFace dataset**: `w3cww/AzurLaneData` — start at the
+  [dataset card](https://huggingface.co/datasets/w3cww/AzurLaneData) or the
+  [classified index](https://huggingface.co/datasets/w3cww/AzurLaneData/blob/main/index/README.md).
 
 ## Scope
 
@@ -11,11 +13,11 @@ Automated extraction of Azur Lane art assets to HuggingFace.
 |---|---|---|
 | Ship paintings (whole + fragments reconstructed via mesh UV) | CN | done |
 | Chibi / Q-version Spine skeletons, atlases, setup-pose renders | CN | done |
-| Dynamic paintings (`spinepainting`) | CN | done |
+| Dynamic paintings (`spinepainting`, Live2D) | CN | done |
 | Dorm, island, art resources, misc | CN | done |
 | UI pages, icon atlases, backgrounds (sliced per sprite) | EN / CN / JP / KR / TW | done |
 | Items, chapters, maps, furniture | EN / CN / JP / KR / TW | done |
-| Audio (`cue/`) | CN | **not extractable**, see below |
+| Audio (`cue/`, CRI ACB → Ogg Vorbis) | CN | done |
 
 TextAsset, Mesh, materials and shaders are intentionally out of scope.
 
@@ -24,9 +26,47 @@ TextAsset, Mesh, materials and shaders are intentionally out of scope.
 Paintings, chibi skeletons and audio are language-independent, so they are
 extracted once from a single server into `shared/`. UI directories contain
 baked-in localised text, so each of the five servers is extracted separately
-into `ui/<CLIENT>/`.
+into `ui/<CLIENT>/` and `world/<CLIENT>/`.
 
 CN was chosen as the shared source because it is the most complete build.
+
+## Classification and index
+
+The catalogue follows standard digital-asset-management practice: a small
+**controlled vocabulary**, one **declared home** per asset, and independent
+**facets** for everything else. Files are never moved to satisfy a query.
+
+| Facet | Values | Purpose |
+|---|---|---|
+| `content_type` | 12 (painting, chibi, dynamic, portrait, icon, ui, background, scene, furniture, island, audio, other) | what the asset is; mutually exclusive |
+| `subject` | 12 (ship, equipment, commander, furniture, dorm, island, story, event, map, battle, system, other) | what the asset is about; orthogonal |
+| `source` | shared / EN / CN / JP / KR / TW | which client build it came from |
+| `derivation` | source / sliced / reconstructed / rendered / decoded | raw texture or a derivative produced here |
+| `declared` | yes / fallback | whether a directory has a reviewed canonical name |
+
+Vocabulary lives in `taxonomy.py` — adding a term is an explicit edit, never a
+free-form value supplied at publish time. Unrecognised directories are reported
+with `declared: "fallback"` instead of being silently mislabelled.
+
+Generated outputs on HF:
+
+```
+index/README.md                  human entry point: tables per content type
+index/catalog.json               vocabulary + library-wide statistics
+index/by-category/<id>.json      one queryable file per content type
+index/<CLIENT>-<SHARD>.json      classified shard index + compact folder detail
+README.md                        dataset card
+```
+
+Rebuild and publish the catalogue after shard indexes change:
+
+```bash
+python scripts/build_catalog.py --index-dir <dir-with-shard-indexes> \
+  --out catalog_out --publish --token "$HF_TOKEN"
+```
+
+It accepts both the current `azurlane.shard-index/2` files and the legacy flat
+ones, upgrading the latter in place. Nothing is re-downloaded.
 
 ## Why `azl extract` was replaced
 
@@ -53,6 +93,10 @@ coordinates, so the canvas transform has to be flipped once up front:
 ctx.setTransform(1, 0, 0, -1, pad - offset.x, height - pad + offset.y);
 ```
 
+Rendering is only enabled for `shared-char`; dynamic paintings were too heavy
+for a single runner and their skeletons had a high failure rate, so only their
+skeleton/atlas/original sheets are shipped.
+
 ## Why every run resets the hash state
 
 `azlassets` classifies each bundle as New / Changed / Unchanged / Deleted by
@@ -78,26 +122,26 @@ Each job handles one shard so a single runner never has to hold the whole client
 | `shared-dorm` | CN | dorm 3D art |
 | `shared-island` | CN | `island/` |
 | `shared-art` | CN | `artresource/`, `effect/`, `font/` |
+| `shared-gallery` | CN | manga / story art not reached by the whitelist |
 | `shared-misc` | CN | remaining shared directories |
-| `shared-audio` | CN | `cue/` (see limitation below) |
+| `shared-audio` | CN | `cue/` |
 | `ui-a` `ui-b` `ui-c` | all 5 | the named UI icon/background directories |
 | `ui-extra` | all 5 | bare `ui/` — activity page atlases |
 | `world-a` `world-b` | all 5 | `item/`, `chapter/`, `map/`, furniture, frames |
 
-## Repository layout on HF
+## Directory layout on HF
 
 ```
 shared/
   painting/<bundle>/*.png               reconstructed paintings
   char/<bundle>/spine/*.{skel,atlas,png} + rendered/*.png
   spinepainting/<bundle>/...
-  dorm/ island/ art/ misc/
+  dorm/ island/ art/ misc/ gallery/ audio/
 ui/<CLIENT>/
   ui/<page>/*.png                       one folder per UI atlas bundle
-  ui/<page>.png                         single-texture bundles
   item/ chapter/ map/ ...
 world/<CLIENT>/...
-index/<CLIENT>-<shard>.json             per-folder image counts and byte totals
+index/                                  classified catalogue (see above)
 state/<CLIENT>/<shard>/                 hashes.csv / version*.txt / difflog/
 ```
 
@@ -107,28 +151,30 @@ the HF dataset template does not list in `.gitattributes` (`*.skel`, `*.bundle`,
 `*.dat`) are declared by `ensure_lfs_rules()` — without that rule the hub rejects
 the push with *"contains binary files, please use xet"*.
 
+## Audio
+
+`cue/*.b` files are not UnityFS bundles. They are **CRI ACB (Atom Cue Bank)**
+containers: one CRI `@UTF` table with an embedded `AFS2`/AWB section holding
+HCA-compressed wave data. UnityPy finds no AudioClip in them, which is why the
+old `azl extract` path exported nothing.
+
+`scripts/export_audio.py` uses vgmstream to enumerate and decode the streams,
+then ffmpeg to transcode them to Ogg Vorbis. vgmstream detects the container by
+file extension, so each `.b` bundle is aliased to a temporary `.acb` symlink
+before probing.
+
 ## Auditing coverage
 
 ```bash
 python scripts/verify_coverage.py --client EN      # top-level directories
 python tools/audit_ui_pages.py    --client EN      # per-page ui bundles
+python tools/shard_coverage.py    --client EN      # unclaimed directories
 ```
 
 `tools/probe_ui_prefabs.py` samples bundles that are absent from the dataset and
 reports their object types. Most bare `ui/*.b` bundles are UI **prefabs**
 (GameObject / RectTransform / MonoBehaviour) with no texture inside, so their
 absence is not an art gap.
-
-## Known limitation: `cue/` is not a Unity asset
-
-The 2,201 files under `cue/` are not UnityFS bundles. They are **CRI ACB
-(Atom Cue Bank)** containers: the file is a single CRI `@UTF` table, with an
-embedded `AFS2`/AWB section holding HCA-compressed wave data. UnityPy cannot read
-them and no AudioClip exists inside, which is why `shared-audio` exports nothing.
-
-Extracting them needs a CRIWARE toolchain (ACB → AWB → HCA decode, e.g.
-vgmstream) plus the HCA key, none of which is wired into the Linux runner yet.
-This is tracked as the only remaining gap.
 
 ## Setup
 

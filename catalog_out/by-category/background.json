@@ -1,0 +1,2016 @@
+{
+  "schema": "azurlane.category/1",
+  "description": "背景：按来源服务器与题材分面列出的资源组",
+  "id": "background",
+  "name_zh": "背景",
+  "name_en": "Backgrounds",
+  "generated_at": "2026-12-04T08:47:00.301744+00:00",
+  "summary": {
+    "collections": 87,
+    "images": 12947,
+    "data_files": 0,
+    "bytes": 12030707349
+  },
+  "facets": {
+    "sources": [
+      "CN",
+      "EN",
+      "JP",
+      "KR",
+      "TW",
+      "shared"
+    ],
+    "subjects": [
+      "dorm",
+      "event",
+      "map",
+      "ship",
+      "system"
+    ],
+    "derivations": [
+      "source"
+    ]
+  },
+  "collections": [
+    {
+      "directory": "bg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "通用背景",
+      "name_en": "Backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/bg",
+      "images": 1324,
+      "data_files": 0,
+      "bytes": 1658717562,
+      "bundles": 6,
+      "example_folders": [
+        "bg",
+        "bg_livingarea_night",
+        "bg_story_1_sub"
+      ]
+    },
+    {
+      "directory": "bg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "通用背景",
+      "name_en": "Backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/bg",
+      "images": 1322,
+      "data_files": 0,
+      "bytes": 1660619947,
+      "bundles": 12,
+      "example_folders": [
+        "bg",
+        "bg_livingarea_night",
+        "bg_story_1_sub"
+      ]
+    },
+    {
+      "directory": "bg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "通用背景",
+      "name_en": "Backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/bg",
+      "images": 1321,
+      "data_files": 0,
+      "bytes": 1657300669,
+      "bundles": 5,
+      "example_folders": [
+        "bg",
+        "bg_livingarea_night",
+        "bg_story_1_sub"
+      ]
+    },
+    {
+      "directory": "bg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "通用背景",
+      "name_en": "Backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/bg",
+      "images": 1321,
+      "data_files": 0,
+      "bytes": 1655916355,
+      "bundles": 6,
+      "example_folders": [
+        "bg",
+        "bg_livingarea_night",
+        "bg_story_1_sub"
+      ]
+    },
+    {
+      "directory": "bg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "通用背景",
+      "name_en": "Backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/bg",
+      "images": 1299,
+      "data_files": 0,
+      "bytes": 1635253041,
+      "bundles": 8,
+      "example_folders": [
+        "bg",
+        "bg_livingarea_night",
+        "bg_story_star0"
+      ]
+    },
+    {
+      "directory": "helpbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "帮助背景",
+      "name_en": "Help backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/helpbg",
+      "images": 371,
+      "data_files": 0,
+      "bytes": 163780027,
+      "bundles": 3,
+      "example_folders": [
+        "helpbg",
+        "decode_helper_2",
+        "hungry"
+      ]
+    },
+    {
+      "directory": "helpbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "帮助背景",
+      "name_en": "Help backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/helpbg",
+      "images": 368,
+      "data_files": 0,
+      "bytes": 174782825,
+      "bundles": 4,
+      "example_folders": [
+        "helpbg",
+        "decode_helper_3",
+        "hungry"
+      ]
+    },
+    {
+      "directory": "helpbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "帮助背景",
+      "name_en": "Help backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/helpbg",
+      "images": 364,
+      "data_files": 0,
+      "bytes": 166415607,
+      "bundles": 1,
+      "example_folders": [
+        "helpbg"
+      ]
+    },
+    {
+      "directory": "helpbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "帮助背景",
+      "name_en": "Help backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/helpbg",
+      "images": 364,
+      "data_files": 0,
+      "bytes": 154803447,
+      "bundles": 1,
+      "example_folders": [
+        "helpbg"
+      ]
+    },
+    {
+      "directory": "newloading",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "新版加载图",
+      "name_en": "New loading screens",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/EN/newloading",
+      "images": 245,
+      "data_files": 0,
+      "bytes": 46387354,
+      "bundles": 9,
+      "example_folders": [
+        "loading_01",
+        "loading_02",
+        "loading_03"
+      ]
+    },
+    {
+      "directory": "newloading",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "新版加载图",
+      "name_en": "New loading screens",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/JP/newloading",
+      "images": 244,
+      "data_files": 0,
+      "bytes": 44106367,
+      "bundles": 9,
+      "example_folders": [
+        "loading_01",
+        "loading_02",
+        "loading_03"
+      ]
+    },
+    {
+      "directory": "newloading",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "新版加载图",
+      "name_en": "New loading screens",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/TW/newloading",
+      "images": 244,
+      "data_files": 0,
+      "bytes": 44102784,
+      "bundles": 9,
+      "example_folders": [
+        "loading_01",
+        "loading_02",
+        "loading_03"
+      ]
+    },
+    {
+      "directory": "newloading",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "新版加载图",
+      "name_en": "New loading screens",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/KR/newloading",
+      "images": 244,
+      "data_files": 0,
+      "bytes": 43998057,
+      "bundles": 9,
+      "example_folders": [
+        "loading_01",
+        "loading_02",
+        "loading_03"
+      ]
+    },
+    {
+      "directory": "dorm3dbanner",
+      "content_type": "background",
+      "subject": "dorm",
+      "name_zh": "宿舍 3D 横幅",
+      "name_en": "Dorm 3D banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/dorm3dbanner",
+      "images": 243,
+      "data_files": 0,
+      "bytes": 98897509,
+      "bundles": 3,
+      "example_folders": [
+        "dorm3dbanner",
+        "banner_furniture1463_shopcard1",
+        "banner_furniture1463_shopcard1_hx"
+      ]
+    },
+    {
+      "directory": "dorm3dbanner",
+      "content_type": "background",
+      "subject": "dorm",
+      "name_zh": "宿舍 3D 横幅",
+      "name_en": "Dorm 3D banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/dorm3dbanner",
+      "images": 243,
+      "data_files": 0,
+      "bytes": 98896837,
+      "bundles": 3,
+      "example_folders": [
+        "dorm3dbanner",
+        "banner_furniture1463_shopcard1",
+        "banner_furniture1463_shopcard1_hx"
+      ]
+    },
+    {
+      "directory": "dorm3dbanner",
+      "content_type": "background",
+      "subject": "dorm",
+      "name_zh": "宿舍 3D 横幅",
+      "name_en": "Dorm 3D banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/dorm3dbanner",
+      "images": 243,
+      "data_files": 0,
+      "bytes": 98895759,
+      "bundles": 3,
+      "example_folders": [
+        "dorm3dbanner",
+        "banner_furniture1463_shopcard1",
+        "banner_furniture1463_shopcard1_hx"
+      ]
+    },
+    {
+      "directory": "dorm3dbanner",
+      "content_type": "background",
+      "subject": "dorm",
+      "name_zh": "宿舍 3D 横幅",
+      "name_en": "Dorm 3D banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/dorm3dbanner",
+      "images": 243,
+      "data_files": 0,
+      "bytes": 98718189,
+      "bundles": 3,
+      "example_folders": [
+        "dorm3dbanner",
+        "banner_furniture1463_shopcard1",
+        "banner_furniture1463_shopcard1_hx"
+      ]
+    },
+    {
+      "directory": "newloading",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "新版加载图",
+      "name_en": "New loading screens",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/CN/newloading",
+      "images": 162,
+      "data_files": 0,
+      "bytes": 30514691,
+      "bundles": 6,
+      "example_folders": [
+        "loading_01",
+        "loading_02",
+        "loading_03"
+      ]
+    },
+    {
+      "directory": "commonbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "公共背景",
+      "name_en": "Common backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/commonbg",
+      "images": 140,
+      "data_files": 0,
+      "bytes": 205646835,
+      "bundles": 2,
+      "example_folders": [
+        "commonbg",
+        "bg_newyearfestival2023"
+      ]
+    },
+    {
+      "directory": "activitybanner",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "活动横幅",
+      "name_en": "Event banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/activitybanner",
+      "images": 139,
+      "data_files": 0,
+      "bytes": 19914968,
+      "bundles": 10,
+      "example_folders": [
+        "activitybanner",
+        "banai_shop",
+        "bili_shop"
+      ]
+    },
+    {
+      "directory": "activitybanner",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "活动横幅",
+      "name_en": "Event banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/activitybanner",
+      "images": 139,
+      "data_files": 0,
+      "bytes": 19824155,
+      "bundles": 6,
+      "example_folders": [
+        "activitybanner",
+        "banai_shop",
+        "bili_shop"
+      ]
+    },
+    {
+      "directory": "activitybanner",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "活动横幅",
+      "name_en": "Event banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/activitybanner",
+      "images": 137,
+      "data_files": 0,
+      "bytes": 19337359,
+      "bundles": 10,
+      "example_folders": [
+        "activitybanner",
+        "banai_shop",
+        "bili_shop"
+      ]
+    },
+    {
+      "directory": "dorm3dbanner",
+      "content_type": "background",
+      "subject": "dorm",
+      "name_zh": "宿舍 3D 横幅",
+      "name_en": "Dorm 3D banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/dorm3dbanner",
+      "images": 135,
+      "data_files": 0,
+      "bytes": 55874169,
+      "bundles": 3,
+      "example_folders": [
+        "dorm3dbanner",
+        "banner_furniture1463_shopcard1",
+        "banner_furniture1463_shopcard1_hx"
+      ]
+    },
+    {
+      "directory": "activitybanner",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "活动横幅",
+      "name_en": "Event banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/activitybanner",
+      "images": 134,
+      "data_files": 0,
+      "bytes": 19007167,
+      "bundles": 7,
+      "example_folders": [
+        "activitybanner",
+        "banai_shop",
+        "build_bisimai"
+      ]
+    },
+    {
+      "directory": "livingareacover",
+      "content_type": "background",
+      "subject": "dorm",
+      "name_zh": "生活区封面",
+      "name_en": "Living area covers",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/livingareacover",
+      "images": 124,
+      "data_files": 0,
+      "bytes": 148784281,
+      "bundles": 1,
+      "example_folders": [
+        "livingareacover"
+      ]
+    },
+    {
+      "directory": "livingareacover",
+      "content_type": "background",
+      "subject": "dorm",
+      "name_zh": "生活区封面",
+      "name_en": "Living area covers",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/livingareacover",
+      "images": 124,
+      "data_files": 0,
+      "bytes": 148784281,
+      "bundles": 1,
+      "example_folders": [
+        "livingareacover"
+      ]
+    },
+    {
+      "directory": "livingareacover",
+      "content_type": "background",
+      "subject": "dorm",
+      "name_zh": "生活区封面",
+      "name_en": "Living area covers",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/livingareacover",
+      "images": 124,
+      "data_files": 0,
+      "bytes": 148784281,
+      "bundles": 1,
+      "example_folders": [
+        "livingareacover"
+      ]
+    },
+    {
+      "directory": "livingareacover",
+      "content_type": "background",
+      "subject": "dorm",
+      "name_zh": "生活区封面",
+      "name_en": "Living area covers",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/livingareacover",
+      "images": 124,
+      "data_files": 0,
+      "bytes": 148784217,
+      "bundles": 1,
+      "example_folders": [
+        "livingareacover"
+      ]
+    },
+    {
+      "directory": "commonbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "公共背景",
+      "name_en": "Common backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/commonbg",
+      "images": 122,
+      "data_files": 0,
+      "bytes": 187321569,
+      "bundles": 2,
+      "example_folders": [
+        "commonbg",
+        "bg_newyearfestival2023"
+      ]
+    },
+    {
+      "directory": "commonbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "公共背景",
+      "name_en": "Common backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/commonbg",
+      "images": 111,
+      "data_files": 0,
+      "bytes": 179566807,
+      "bundles": 2,
+      "example_folders": [
+        "commonbg",
+        "bg_newyearfestival2023"
+      ]
+    },
+    {
+      "directory": "commonbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "公共背景",
+      "name_en": "Common backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/commonbg",
+      "images": 110,
+      "data_files": 0,
+      "bytes": 178708723,
+      "bundles": 2,
+      "example_folders": [
+        "commonbg",
+        "bg_newyearfestival2023"
+      ]
+    },
+    {
+      "directory": "commonbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "公共背景",
+      "name_en": "Common backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/commonbg",
+      "images": 93,
+      "data_files": 0,
+      "bytes": 161608625,
+      "bundles": 2,
+      "example_folders": [
+        "commonbg",
+        "bg_newyearfestival2023"
+      ]
+    },
+    {
+      "directory": "livingareacover",
+      "content_type": "background",
+      "subject": "dorm",
+      "name_zh": "生活区封面",
+      "name_en": "Living area covers",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/livingareacover",
+      "images": 67,
+      "data_files": 0,
+      "bytes": 81573794,
+      "bundles": 1,
+      "example_folders": [
+        "livingareacover"
+      ]
+    },
+    {
+      "directory": "loadingbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "加载背景",
+      "name_en": "Loading backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/loadingbg",
+      "images": 66,
+      "data_files": 0,
+      "bytes": 106860472,
+      "bundles": 28,
+      "example_folders": [
+        "loadingbg",
+        "bg_1",
+        "bg_10"
+      ]
+    },
+    {
+      "directory": "loadingbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "加载背景",
+      "name_en": "Loading backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/loadingbg",
+      "images": 51,
+      "data_files": 0,
+      "bytes": 76353271,
+      "bundles": 27,
+      "example_folders": [
+        "loadingbg",
+        "bg_1",
+        "bg_10"
+      ]
+    },
+    {
+      "directory": "loadingbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "加载背景",
+      "name_en": "Loading backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/loadingbg",
+      "images": 50,
+      "data_files": 0,
+      "bytes": 77907788,
+      "bundles": 22,
+      "example_folders": [
+        "loadingbg",
+        "bg_1",
+        "bg_10"
+      ]
+    },
+    {
+      "directory": "loadingbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "加载背景",
+      "name_en": "Loading backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/loadingbg",
+      "images": 50,
+      "data_files": 0,
+      "bytes": 73464559,
+      "bundles": 27,
+      "example_folders": [
+        "loadingbg",
+        "bg_1",
+        "bg_10"
+      ]
+    },
+    {
+      "directory": "mainuibanner",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "主界面横幅",
+      "name_en": "Main UI banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/mainuibanner",
+      "images": 45,
+      "data_files": 0,
+      "bytes": 10947187,
+      "bundles": 1,
+      "example_folders": [
+        "mainuibanner"
+      ]
+    },
+    {
+      "directory": "mainuibanner",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "主界面横幅",
+      "name_en": "Main UI banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/mainuibanner",
+      "images": 45,
+      "data_files": 0,
+      "bytes": 10700788,
+      "bundles": 1,
+      "example_folders": [
+        "mainuibanner"
+      ]
+    },
+    {
+      "directory": "mainuibanner",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "主界面横幅",
+      "name_en": "Main UI banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/mainuibanner",
+      "images": 45,
+      "data_files": 0,
+      "bytes": 10629493,
+      "bundles": 1,
+      "example_folders": [
+        "mainuibanner"
+      ]
+    },
+    {
+      "directory": "mainuibanner",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "主界面横幅",
+      "name_en": "Main UI banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/mainuibanner",
+      "images": 45,
+      "data_files": 0,
+      "bytes": 10585855,
+      "bundles": 1,
+      "example_folders": [
+        "mainuibanner"
+      ]
+    },
+    {
+      "directory": "mainuibanner",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "主界面横幅",
+      "name_en": "Main UI banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/mainuibanner",
+      "images": 41,
+      "data_files": 0,
+      "bytes": 9646812,
+      "bundles": 1,
+      "example_folders": [
+        "mainuibanner"
+      ]
+    },
+    {
+      "directory": "worldhelpbg",
+      "content_type": "background",
+      "subject": "map",
+      "name_zh": "大世界帮助背景",
+      "name_en": "World help backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/worldhelpbg",
+      "images": 29,
+      "data_files": 0,
+      "bytes": 13507743,
+      "bundles": 1,
+      "example_folders": [
+        "worldhelpbg"
+      ]
+    },
+    {
+      "directory": "worldhelpbg",
+      "content_type": "background",
+      "subject": "map",
+      "name_zh": "大世界帮助背景",
+      "name_en": "World help backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/worldhelpbg",
+      "images": 29,
+      "data_files": 0,
+      "bytes": 12374363,
+      "bundles": 1,
+      "example_folders": [
+        "worldhelpbg"
+      ]
+    },
+    {
+      "directory": "worldhelpbg",
+      "content_type": "background",
+      "subject": "map",
+      "name_zh": "大世界帮助背景",
+      "name_en": "World help backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/worldhelpbg",
+      "images": 29,
+      "data_files": 0,
+      "bytes": 11764475,
+      "bundles": 1,
+      "example_folders": [
+        "worldhelpbg"
+      ]
+    },
+    {
+      "directory": "worldhelpbg",
+      "content_type": "background",
+      "subject": "map",
+      "name_zh": "大世界帮助背景",
+      "name_en": "World help backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/worldhelpbg",
+      "images": 29,
+      "data_files": 0,
+      "bytes": 11422773,
+      "bundles": 1,
+      "example_folders": [
+        "worldhelpbg"
+      ]
+    },
+    {
+      "directory": "helpbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "帮助背景",
+      "name_en": "Help backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/helpbg",
+      "images": 25,
+      "data_files": 0,
+      "bytes": 8412654,
+      "bundles": 1,
+      "example_folders": [
+        "helpbg"
+      ]
+    },
+    {
+      "directory": "activitybanner",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "活动横幅",
+      "name_en": "Event banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/activitybanner",
+      "images": 23,
+      "data_files": 0,
+      "bytes": 3365157,
+      "bundles": 1,
+      "example_folders": [
+        "activitybanner"
+      ]
+    },
+    {
+      "directory": "loadingbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "加载背景",
+      "name_en": "Loading backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/loadingbg",
+      "images": 22,
+      "data_files": 0,
+      "bytes": 38151155,
+      "bundles": 10,
+      "example_folders": [
+        "loadingbg",
+        "bg_10",
+        "bg_6"
+      ]
+    },
+    {
+      "directory": "newshipbg",
+      "content_type": "background",
+      "subject": "ship",
+      "name_zh": "新船背景",
+      "name_en": "New ship backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/newshipbg",
+      "images": 14,
+      "data_files": 0,
+      "bytes": 12838096,
+      "bundles": 1,
+      "example_folders": [
+        "newshipbg"
+      ]
+    },
+    {
+      "directory": "newshipbg",
+      "content_type": "background",
+      "subject": "ship",
+      "name_zh": "新船背景",
+      "name_en": "New ship backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/newshipbg",
+      "images": 14,
+      "data_files": 0,
+      "bytes": 12838096,
+      "bundles": 1,
+      "example_folders": [
+        "newshipbg"
+      ]
+    },
+    {
+      "directory": "newshipbg",
+      "content_type": "background",
+      "subject": "ship",
+      "name_zh": "新船背景",
+      "name_en": "New ship backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/newshipbg",
+      "images": 14,
+      "data_files": 0,
+      "bytes": 12838096,
+      "bundles": 1,
+      "example_folders": [
+        "newshipbg"
+      ]
+    },
+    {
+      "directory": "newshipbg",
+      "content_type": "background",
+      "subject": "ship",
+      "name_zh": "新船背景",
+      "name_en": "New ship backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/newshipbg",
+      "images": 14,
+      "data_files": 0,
+      "bytes": 12838096,
+      "bundles": 1,
+      "example_folders": [
+        "newshipbg"
+      ]
+    },
+    {
+      "directory": "loadingbg_hx",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "加载背景（限定）",
+      "name_en": "Event loading backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/loadingbg_hx",
+      "images": 13,
+      "data_files": 0,
+      "bytes": 23623451,
+      "bundles": 1,
+      "example_folders": [
+        "loadingbg_hx"
+      ]
+    },
+    {
+      "directory": "loadingbg_hx",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "加载背景（限定）",
+      "name_en": "Event loading backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/loadingbg_hx",
+      "images": 13,
+      "data_files": 0,
+      "bytes": 23623451,
+      "bundles": 1,
+      "example_folders": [
+        "loadingbg_hx"
+      ]
+    },
+    {
+      "directory": "loadingbg_hx",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "加载背景（限定）",
+      "name_en": "Event loading backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/loadingbg_hx",
+      "images": 13,
+      "data_files": 0,
+      "bytes": 23623451,
+      "bundles": 1,
+      "example_folders": [
+        "loadingbg_hx"
+      ]
+    },
+    {
+      "directory": "loadingbg_hx",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "加载背景（限定）",
+      "name_en": "Event loading backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/loadingbg_hx",
+      "images": 13,
+      "data_files": 0,
+      "bytes": 13567273,
+      "bundles": 1,
+      "example_folders": [
+        "loadingbg_hx"
+      ]
+    },
+    {
+      "directory": "lotterybg",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "抽奖背景",
+      "name_en": "Lottery backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/lotterybg",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 6534500,
+      "bundles": 5,
+      "example_folders": [
+        "lotterybg",
+        "us_1",
+        "us_2"
+      ]
+    },
+    {
+      "directory": "lotterybg",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "抽奖背景",
+      "name_en": "Lottery backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/lotterybg",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 6534500,
+      "bundles": 5,
+      "example_folders": [
+        "lotterybg",
+        "us_1",
+        "us_2"
+      ]
+    },
+    {
+      "directory": "lotterybg",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "抽奖背景",
+      "name_en": "Lottery backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/lotterybg",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 6105642,
+      "bundles": 5,
+      "example_folders": [
+        "lotterybg",
+        "us_1",
+        "us_2"
+      ]
+    },
+    {
+      "directory": "shopbanner",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "商店横幅",
+      "name_en": "Shop banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/shopbanner",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 4880252,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner"
+      ]
+    },
+    {
+      "directory": "shopbanner",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "商店横幅",
+      "name_en": "Shop banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/shopbanner",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 4861981,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner"
+      ]
+    },
+    {
+      "directory": "shopbanner",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "商店横幅",
+      "name_en": "Shop banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/shopbanner",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 4738847,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner"
+      ]
+    },
+    {
+      "directory": "shopbanner",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "商店横幅",
+      "name_en": "Shop banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/shopbanner",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 4636386,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner"
+      ]
+    },
+    {
+      "directory": "actremasterbg",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "复刻活动背景",
+      "name_en": "Remaster backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/actremasterbg",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 12617328,
+      "bundles": 1,
+      "example_folders": [
+        "actremasterbg"
+      ]
+    },
+    {
+      "directory": "actremasterbg",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "复刻活动背景",
+      "name_en": "Remaster backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/actremasterbg",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 12109343,
+      "bundles": 1,
+      "example_folders": [
+        "actremasterbg"
+      ]
+    },
+    {
+      "directory": "actremasterbg",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "复刻活动背景",
+      "name_en": "Remaster backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/actremasterbg",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 11960164,
+      "bundles": 1,
+      "example_folders": [
+        "actremasterbg"
+      ]
+    },
+    {
+      "directory": "actremasterbg",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "复刻活动背景",
+      "name_en": "Remaster backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/actremasterbg",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 11604447,
+      "bundles": 1,
+      "example_folders": [
+        "actremasterbg"
+      ]
+    },
+    {
+      "directory": "buildingbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "建造背景",
+      "name_en": "Construction backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/buildingbg",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 8690431,
+      "bundles": 1,
+      "example_folders": [
+        "buildingbg"
+      ]
+    },
+    {
+      "directory": "buildingbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "建造背景",
+      "name_en": "Construction backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/buildingbg",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 8613195,
+      "bundles": 1,
+      "example_folders": [
+        "buildingbg"
+      ]
+    },
+    {
+      "directory": "buildingbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "建造背景",
+      "name_en": "Construction backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/buildingbg",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 8611248,
+      "bundles": 1,
+      "example_folders": [
+        "buildingbg"
+      ]
+    },
+    {
+      "directory": "buildingbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "建造背景",
+      "name_en": "Construction backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/buildingbg",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 8586187,
+      "bundles": 1,
+      "example_folders": [
+        "buildingbg"
+      ]
+    },
+    {
+      "directory": "lotterybg",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "抽奖背景",
+      "name_en": "Lottery backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/lotterybg",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 3361034,
+      "bundles": 5,
+      "example_folders": [
+        "lotterybg",
+        "us_1",
+        "us_2"
+      ]
+    },
+    {
+      "directory": "shopbanner_remaster",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "复刻商店横幅",
+      "name_en": "Remaster shop banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/shopbanner_remaster",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 1457319,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner_remaster"
+      ]
+    },
+    {
+      "directory": "shopbanner_remaster",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "复刻商店横幅",
+      "name_en": "Remaster shop banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/shopbanner_remaster",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 1457168,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner_remaster"
+      ]
+    },
+    {
+      "directory": "shopbanner_remaster",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "复刻商店横幅",
+      "name_en": "Remaster shop banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/shopbanner_remaster",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 1457168,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner_remaster"
+      ]
+    },
+    {
+      "directory": "shopbanner_remaster",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "复刻商店横幅",
+      "name_en": "Remaster shop banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/shopbanner_remaster",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 1457168,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner_remaster"
+      ]
+    },
+    {
+      "directory": "actremasterbg",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "复刻活动背景",
+      "name_en": "Remaster backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/actremasterbg",
+      "images": 7,
+      "data_files": 0,
+      "bytes": 10313944,
+      "bundles": 1,
+      "example_folders": [
+        "actremasterbg"
+      ]
+    },
+    {
+      "directory": "buildingbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "建造背景",
+      "name_en": "Construction backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/buildingbg",
+      "images": 7,
+      "data_files": 0,
+      "bytes": 7547163,
+      "bundles": 1,
+      "example_folders": [
+        "buildingbg"
+      ]
+    },
+    {
+      "directory": "shopbanner_remaster",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "复刻商店横幅",
+      "name_en": "Remaster shop banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/shopbanner_remaster",
+      "images": 7,
+      "data_files": 0,
+      "bytes": 1227913,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner_remaster"
+      ]
+    },
+    {
+      "directory": "shopbanner",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "商店横幅",
+      "name_en": "Shop banners",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/shopbanner",
+      "images": 6,
+      "data_files": 0,
+      "bytes": 3207743,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner"
+      ]
+    },
+    {
+      "directory": "backyardbg",
+      "content_type": "background",
+      "subject": "dorm",
+      "name_zh": "后宅背景",
+      "name_en": "Backyard backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "shared",
+      "client": "CN",
+      "shards": [
+        "shared-misc"
+      ],
+      "path": "shared/misc/backyardbg",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 583237,
+      "bundles": 1,
+      "example_folders": [
+        "backyardbg"
+      ]
+    },
+    {
+      "directory": "shopbanner_text",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "商店横幅文字",
+      "name_en": "Shop banner text",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/TW/shopbanner_text",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 9426,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner_text"
+      ]
+    },
+    {
+      "directory": "shopbanner_text",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "商店横幅文字",
+      "name_en": "Shop banner text",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/CN/shopbanner_text",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 9347,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner_text"
+      ]
+    },
+    {
+      "directory": "shopbanner_text",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "商店横幅文字",
+      "name_en": "Shop banner text",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/EN/shopbanner_text",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 8484,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner_text"
+      ]
+    },
+    {
+      "directory": "shopbanner_text",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "商店横幅文字",
+      "name_en": "Shop banner text",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/JP/shopbanner_text",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 6636,
+      "bundles": 1,
+      "example_folders": [
+        "shopbanner_text"
+      ]
+    },
+    {
+      "directory": "shopbanner_text",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "商店横幅文字",
+      "name_en": "Shop banner text",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/KR/shopbanner_text",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 6335,
+      "bundles": 2,
+      "example_folders": [
+        "activity",
+        "supply"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1781 @@
+{
+  "schema": "azurlane.category/1",
+  "description": "家具与宿舍：按来源服务器与题材分面列出的资源组",
+  "id": "furniture",
+  "name_zh": "家具与宿舍",
+  "name_en": "Furniture and dorm",
+  "generated_at": "2026-12-04T08:47:00.301744+00:00",
+  "summary": {
+    "collections": 74,
+    "images": 63967,
+    "data_files": 12326,
+    "bytes": 7189853437
+  },
+  "facets": {
+    "sources": [
+      "CN",
+      "EN",
+      "JP",
+      "KR",
+      "TW",
+      "shared"
+    ],
+    "subjects": [
+      "dorm",
+      "furniture"
+    ],
+    "derivations": [
+      "source"
+    ]
+  },
+  "collections": [
+    {
+      "directory": "dorm3d",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍 3D",
+      "name_en": "Dorm 3D",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "shared",
+      "client": "CN",
+      "shards": [
+        "shared-dorm"
+      ],
+      "path": "shared/dorm/dorm3d",
+      "images": 5496,
+      "data_files": 0,
+      "bytes": 1387040410,
+      "bundles": 1605,
+      "example_folders": [
+        "character/aijier_db",
+        "character/aijier_db/res/aijier_bunny",
+        "character/aijier_db/res/aijier_noshoes"
+      ]
+    },
+    {
+      "directory": "furnitureicon",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具图标",
+      "name_en": "Furniture icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/furnitureicon",
+      "images": 4134,
+      "data_files": 0,
+      "bytes": 58973385,
+      "bundles": 3917,
+      "example_folders": [
+        "furnitureicon",
+        "10bngicon",
+        "10caricon"
+      ]
+    },
+    {
+      "directory": "furnitureicon",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具图标",
+      "name_en": "Furniture icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/furnitureicon",
+      "images": 4122,
+      "data_files": 0,
+      "bytes": 58933223,
+      "bundles": 3931,
+      "example_folders": [
+        "furnitureicon",
+        "10bngicon",
+        "10caricon"
+      ]
+    },
+    {
+      "directory": "furnitureicon",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具图标",
+      "name_en": "Furniture icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/furnitureicon",
+      "images": 4101,
+      "data_files": 0,
+      "bytes": 58436042,
+      "bundles": 3885,
+      "example_folders": [
+        "furnitureicon",
+        "10bngicon",
+        "10caricon"
+      ]
+    },
+    {
+      "directory": "furnitureicon",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具图标",
+      "name_en": "Furniture icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/furnitureicon",
+      "images": 4097,
+      "data_files": 0,
+      "bytes": 58572321,
+      "bundles": 3907,
+      "example_folders": [
+        "furnitureicon",
+        "10bngicon",
+        "10caricon"
+      ]
+    },
+    {
+      "directory": "furnitureicon",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具图标",
+      "name_en": "Furniture icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/furnitureicon",
+      "images": 4093,
+      "data_files": 0,
+      "bytes": 58497000,
+      "bundles": 3877,
+      "example_folders": [
+        "furnitureicon",
+        "10bngicon",
+        "10caricon"
+      ]
+    },
+    {
+      "directory": "furnitrues",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具贴图",
+      "name_en": "Furniture textures",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/TW/furnitrues",
+      "images": 4012,
+      "data_files": 0,
+      "bytes": 351331703,
+      "bundles": 1738,
+      "example_folders": [
+        "aj",
+        "aj/chitangaj_mask",
+        "aj/chitangaj_using"
+      ]
+    },
+    {
+      "directory": "furnitrues",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具贴图",
+      "name_en": "Furniture textures",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/EN/furnitrues",
+      "images": 3995,
+      "data_files": 0,
+      "bytes": 351332450,
+      "bundles": 1745,
+      "example_folders": [
+        "aj",
+        "aj/chitangaj_mask",
+        "aj/chitangaj_using"
+      ]
+    },
+    {
+      "directory": "furnitrues",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具贴图",
+      "name_en": "Furniture textures",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/KR/furnitrues",
+      "images": 3991,
+      "data_files": 0,
+      "bytes": 350371130,
+      "bundles": 1726,
+      "example_folders": [
+        "aj",
+        "aj/chitangaj_mask",
+        "aj/chitangaj_using"
+      ]
+    },
+    {
+      "directory": "furnitrues",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具贴图",
+      "name_en": "Furniture textures",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/CN/furnitrues",
+      "images": 3970,
+      "data_files": 0,
+      "bytes": 345371434,
+      "bundles": 1747,
+      "example_folders": [
+        "aj",
+        "aj/chitangaj_mask",
+        "aj/chitangaj_using"
+      ]
+    },
+    {
+      "directory": "furnitrues",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具贴图",
+      "name_en": "Furniture textures",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/JP/furnitrues",
+      "images": 3911,
+      "data_files": 0,
+      "bytes": 341459592,
+      "bundles": 1703,
+      "example_folders": [
+        "aj",
+        "aj/chitangaj_mask",
+        "aj/chitangaj_using"
+      ]
+    },
+    {
+      "directory": "sfurniture",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍动态家具",
+      "name_en": "Dorm animated furniture",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/TW/sfurniture",
+      "images": 2658,
+      "data_files": 2488,
+      "bytes": 515986781,
+      "bundles": 1153,
+      "example_folders": [
+        "sfurniture",
+        "17car/spine",
+        "18car/spine"
+      ]
+    },
+    {
+      "directory": "sfurniture",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍动态家具",
+      "name_en": "Dorm animated furniture",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/EN/sfurniture",
+      "images": 2656,
+      "data_files": 2484,
+      "bytes": 512861538,
+      "bundles": 1149,
+      "example_folders": [
+        "sfurniture",
+        "12us3b/spine",
+        "12us3t/spine"
+      ]
+    },
+    {
+      "directory": "sfurniture",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍动态家具",
+      "name_en": "Dorm animated furniture",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/CN/sfurniture",
+      "images": 2633,
+      "data_files": 2462,
+      "bytes": 508990206,
+      "bundles": 1138,
+      "example_folders": [
+        "sfurniture",
+        "17car/spine",
+        "18car/spine"
+      ]
+    },
+    {
+      "directory": "sfurniture",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍动态家具",
+      "name_en": "Dorm animated furniture",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/JP/sfurniture",
+      "images": 2624,
+      "data_files": 2464,
+      "bytes": 509467262,
+      "bundles": 1138,
+      "example_folders": [
+        "sfurniture",
+        "17car/spine",
+        "18car/spine"
+      ]
+    },
+    {
+      "directory": "sfurniture",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍动态家具",
+      "name_en": "Dorm animated furniture",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/KR/sfurniture",
+      "images": 2599,
+      "data_files": 2428,
+      "bytes": 499070828,
+      "bundles": 1121,
+      "example_folders": [
+        "sfurniture",
+        "17car/spine",
+        "18car/spine"
+      ]
+    },
+    {
+      "directory": "backyardtheme",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "后宅主题",
+      "name_en": "Backyard themes",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/backyardtheme",
+      "images": 264,
+      "data_files": 0,
+      "bytes": 96334016,
+      "bundles": 133,
+      "example_folders": [
+        "backyardtheme",
+        "theme_1",
+        "theme_10"
+      ]
+    },
+    {
+      "directory": "backyardtheme",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "后宅主题",
+      "name_en": "Backyard themes",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/backyardtheme",
+      "images": 262,
+      "data_files": 0,
+      "bytes": 95973123,
+      "bundles": 131,
+      "example_folders": [
+        "backyardtheme",
+        "theme_1",
+        "theme_10"
+      ]
+    },
+    {
+      "directory": "backyardtheme",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "后宅主题",
+      "name_en": "Backyard themes",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/backyardtheme",
+      "images": 261,
+      "data_files": 0,
+      "bytes": 95851826,
+      "bundles": 132,
+      "example_folders": [
+        "backyardtheme",
+        "theme_1",
+        "theme_10"
+      ]
+    },
+    {
+      "directory": "backyardtheme",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "后宅主题",
+      "name_en": "Backyard themes",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/backyardtheme",
+      "images": 261,
+      "data_files": 0,
+      "bytes": 95593557,
+      "bundles": 132,
+      "example_folders": [
+        "backyardtheme",
+        "theme_1",
+        "theme_10"
+      ]
+    },
+    {
+      "directory": "dorm3dcollection",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍收藏",
+      "name_en": "Dorm collection",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/dorm3dcollection",
+      "images": 256,
+      "data_files": 0,
+      "bytes": 10936243,
+      "bundles": 256,
+      "example_folders": [
+        "3ddrom_aijier_item1",
+        "3ddrom_aijier_item10",
+        "3ddrom_aijier_item11"
+      ]
+    },
+    {
+      "directory": "dorm3dcollection",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍收藏",
+      "name_en": "Dorm collection",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/dorm3dcollection",
+      "images": 256,
+      "data_files": 0,
+      "bytes": 10936243,
+      "bundles": 256,
+      "example_folders": [
+        "3ddrom_aijier_item1",
+        "3ddrom_aijier_item10",
+        "3ddrom_aijier_item11"
+      ]
+    },
+    {
+      "directory": "dorm3dcollection",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍收藏",
+      "name_en": "Dorm collection",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/dorm3dcollection",
+      "images": 256,
+      "data_files": 0,
+      "bytes": 10936243,
+      "bundles": 256,
+      "example_folders": [
+        "3ddrom_aijier_item1",
+        "3ddrom_aijier_item10",
+        "3ddrom_aijier_item11"
+      ]
+    },
+    {
+      "directory": "dorm3dcollection",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍收藏",
+      "name_en": "Dorm collection",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/dorm3dcollection",
+      "images": 256,
+      "data_files": 0,
+      "bytes": 10936243,
+      "bundles": 256,
+      "example_folders": [
+        "3ddrom_aijier_item1",
+        "3ddrom_aijier_item10",
+        "3ddrom_aijier_item11"
+      ]
+    },
+    {
+      "directory": "clutter",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍摆件",
+      "name_en": "Dorm clutter",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/clutter",
+      "images": 136,
+      "data_files": 0,
+      "bytes": 88530374,
+      "bundles": 17,
+      "example_folders": [
+        "clutter",
+        "blhx_icon",
+        "cszz_icon"
+      ]
+    },
+    {
+      "directory": "dorm3dmemory",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍回忆",
+      "name_en": "Dorm memories",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/dorm3dmemory",
+      "images": 128,
+      "data_files": 0,
+      "bytes": 36984490,
+      "bundles": 8,
+      "example_folders": [
+        "dorm3dmemory",
+        "gift_03_info",
+        "gift_03_info_hx"
+      ]
+    },
+    {
+      "directory": "dorm3dmemory",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍回忆",
+      "name_en": "Dorm memories",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/dorm3dmemory",
+      "images": 128,
+      "data_files": 0,
+      "bytes": 36916951,
+      "bundles": 8,
+      "example_folders": [
+        "dorm3dmemory",
+        "gift_03_info",
+        "gift_03_info_hx"
+      ]
+    },
+    {
+      "directory": "dorm3dmemory",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍回忆",
+      "name_en": "Dorm memories",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/dorm3dmemory",
+      "images": 128,
+      "data_files": 0,
+      "bytes": 36916861,
+      "bundles": 8,
+      "example_folders": [
+        "dorm3dmemory",
+        "gift_03_info",
+        "gift_03_info_hx"
+      ]
+    },
+    {
+      "directory": "dorm3dmemory",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍回忆",
+      "name_en": "Dorm memories",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/dorm3dmemory",
+      "images": 128,
+      "data_files": 0,
+      "bytes": 36916110,
+      "bundles": 8,
+      "example_folders": [
+        "dorm3dmemory",
+        "gift_03_info",
+        "gift_03_info_hx"
+      ]
+    },
+    {
+      "directory": "clutter",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍摆件",
+      "name_en": "Dorm clutter",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/clutter",
+      "images": 124,
+      "data_files": 0,
+      "bytes": 97969757,
+      "bundles": 13,
+      "example_folders": [
+        "clutter",
+        "blueprint_button",
+        "encode_bg_1"
+      ]
+    },
+    {
+      "directory": "clutter",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍摆件",
+      "name_en": "Dorm clutter",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/clutter",
+      "images": 118,
+      "data_files": 0,
+      "bytes": 97953053,
+      "bundles": 23,
+      "example_folders": [
+        "clutter",
+        "blhx_icon",
+        "cszz_icon"
+      ]
+    },
+    {
+      "directory": "dorm3dselect",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍选择界面",
+      "name_en": "Dorm selection UI",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/dorm3dselect",
+      "images": 98,
+      "data_files": 0,
+      "bytes": 9987468,
+      "bundles": 47,
+      "example_folders": [
+        "dorm3dselect",
+        "apartment_skin_199032",
+        "apartment_skin_199032_hx"
+      ]
+    },
+    {
+      "directory": "dorm3dselect",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍选择界面",
+      "name_en": "Dorm selection UI",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/dorm3dselect",
+      "images": 98,
+      "data_files": 0,
+      "bytes": 9987085,
+      "bundles": 47,
+      "example_folders": [
+        "dorm3dselect",
+        "apartment_skin_199032",
+        "apartment_skin_199032_hx"
+      ]
+    },
+    {
+      "directory": "dorm3dselect",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍选择界面",
+      "name_en": "Dorm selection UI",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/dorm3dselect",
+      "images": 98,
+      "data_files": 0,
+      "bytes": 9986596,
+      "bundles": 47,
+      "example_folders": [
+        "dorm3dselect",
+        "apartment_skin_199032",
+        "apartment_skin_199032_hx"
+      ]
+    },
+    {
+      "directory": "dorm3dselect",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍选择界面",
+      "name_en": "Dorm selection UI",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/dorm3dselect",
+      "images": 98,
+      "data_files": 0,
+      "bytes": 9985183,
+      "bundles": 47,
+      "example_folders": [
+        "dorm3dselect",
+        "apartment_skin_199032",
+        "apartment_skin_199032_hx"
+      ]
+    },
+    {
+      "directory": "furniture",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具",
+      "name_en": "Furniture",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/JP/furniture",
+      "images": 97,
+      "data_files": 0,
+      "bytes": 10514387,
+      "bundles": 74,
+      "example_folders": [
+        "aj",
+        "ap/dieziap_using",
+        "bsk"
+      ]
+    },
+    {
+      "directory": "clutter",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍摆件",
+      "name_en": "Dorm clutter",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/clutter",
+      "images": 89,
+      "data_files": 0,
+      "bytes": 69859336,
+      "bundles": 15,
+      "example_folders": [
+        "clutter",
+        "blhx_icon",
+        "cszz_icon"
+      ]
+    },
+    {
+      "directory": "clutter",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍摆件",
+      "name_en": "Dorm clutter",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/clutter",
+      "images": 89,
+      "data_files": 0,
+      "bytes": 69688644,
+      "bundles": 14,
+      "example_folders": [
+        "clutter",
+        "blhx_icon",
+        "cszz_icon"
+      ]
+    },
+    {
+      "directory": "furnitures",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具（备用）",
+      "name_en": "Furniture (alt)",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/CN/furnitures",
+      "images": 75,
+      "data_files": 0,
+      "bytes": 10711834,
+      "bundles": 14,
+      "example_folders": [
+        "lj2",
+        "lj2/penzailj2",
+        "lj2/punilj2"
+      ]
+    },
+    {
+      "directory": "furnitures",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具（备用）",
+      "name_en": "Furniture (alt)",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/EN/furnitures",
+      "images": 75,
+      "data_files": 0,
+      "bytes": 10711834,
+      "bundles": 14,
+      "example_folders": [
+        "lj2",
+        "lj2/penzailj2",
+        "lj2/punilj2"
+      ]
+    },
+    {
+      "directory": "furnitures",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具（备用）",
+      "name_en": "Furniture (alt)",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/JP/furnitures",
+      "images": 75,
+      "data_files": 0,
+      "bytes": 10711834,
+      "bundles": 14,
+      "example_folders": [
+        "lj2",
+        "lj2/penzailj2",
+        "lj2/punilj2"
+      ]
+    },
+    {
+      "directory": "furnitures",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具（备用）",
+      "name_en": "Furniture (alt)",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/TW/furnitures",
+      "images": 75,
+      "data_files": 0,
+      "bytes": 10711834,
+      "bundles": 14,
+      "example_folders": [
+        "lj2",
+        "lj2/penzailj2",
+        "lj2/punilj2"
+      ]
+    },
+    {
+      "directory": "dorm3dcucoloris",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍涂色",
+      "name_en": "Dorm colouring",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/dorm3dcucoloris",
+      "images": 74,
+      "data_files": 0,
+      "bytes": 6013930,
+      "bundles": 38,
+      "example_folders": [
+        "dorm3dcucoloris",
+        "aijier_cucoloros1_outline",
+        "aijier_cucoloros2_outline"
+      ]
+    },
+    {
+      "directory": "dorm3dcucoloris",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍涂色",
+      "name_en": "Dorm colouring",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/dorm3dcucoloris",
+      "images": 74,
+      "data_files": 0,
+      "bytes": 6013930,
+      "bundles": 38,
+      "example_folders": [
+        "dorm3dcucoloris",
+        "aijier_cucoloros1_outline",
+        "aijier_cucoloros2_outline"
+      ]
+    },
+    {
+      "directory": "dorm3dcucoloris",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍涂色",
+      "name_en": "Dorm colouring",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/dorm3dcucoloris",
+      "images": 74,
+      "data_files": 0,
+      "bytes": 6013930,
+      "bundles": 38,
+      "example_folders": [
+        "dorm3dcucoloris",
+        "aijier_cucoloros1_outline",
+        "aijier_cucoloros2_outline"
+      ]
+    },
+    {
+      "directory": "dorm3dcucoloris",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍涂色",
+      "name_en": "Dorm colouring",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/dorm3dcucoloris",
+      "images": 74,
+      "data_files": 0,
+      "bytes": 6013930,
+      "bundles": 38,
+      "example_folders": [
+        "dorm3dcucoloris",
+        "aijier_cucoloros1_outline",
+        "aijier_cucoloros2_outline"
+      ]
+    },
+    {
+      "directory": "dorm3dmemory",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍回忆",
+      "name_en": "Dorm memories",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/dorm3dmemory",
+      "images": 68,
+      "data_files": 0,
+      "bytes": 21226464,
+      "bundles": 2,
+      "example_folders": [
+        "dorm3dmemory",
+        "gift_03_info_hx"
+      ]
+    },
+    {
+      "directory": "dorm3dphoto",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍照片",
+      "name_en": "Dorm photos",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/dorm3dphoto",
+      "images": 67,
+      "data_files": 0,
+      "bytes": 7911430,
+      "bundles": 49,
+      "example_folders": [
+        "dorm3dphoto",
+        "camera_action1",
+        "camera_action10"
+      ]
+    },
+    {
+      "directory": "dorm3dphoto",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍照片",
+      "name_en": "Dorm photos",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/dorm3dphoto",
+      "images": 67,
+      "data_files": 0,
+      "bytes": 7907963,
+      "bundles": 50,
+      "example_folders": [
+        "dorm3dphoto",
+        "camera_action1",
+        "camera_action10"
+      ]
+    },
+    {
+      "directory": "dorm3dphoto",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍照片",
+      "name_en": "Dorm photos",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/dorm3dphoto",
+      "images": 67,
+      "data_files": 0,
+      "bytes": 7906154,
+      "bundles": 50,
+      "example_folders": [
+        "dorm3dphoto",
+        "camera_action1",
+        "camera_action10"
+      ]
+    },
+    {
+      "directory": "dorm3dphoto",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍照片",
+      "name_en": "Dorm photos",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/dorm3dphoto",
+      "images": 67,
+      "data_files": 0,
+      "bytes": 7903274,
+      "bundles": 49,
+      "example_folders": [
+        "dorm3dphoto",
+        "camera_action1",
+        "camera_action10"
+      ]
+    },
+    {
+      "directory": "dorm3dcollection",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍收藏",
+      "name_en": "Dorm collection",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/dorm3dcollection",
+      "images": 60,
+      "data_files": 0,
+      "bytes": 2317616,
+      "bundles": 60,
+      "example_folders": [
+        "3ddrom_carwash_item1",
+        "3ddrom_carwash_item10",
+        "3ddrom_carwash_item2"
+      ]
+    },
+    {
+      "directory": "dorm3dselect",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍选择界面",
+      "name_en": "Dorm selection UI",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/dorm3dselect",
+      "images": 45,
+      "data_files": 0,
+      "bytes": 4702691,
+      "bundles": 31,
+      "example_folders": [
+        "dorm3dselect",
+        "apartment_skin_199032_hx",
+        "apartment_skin_202201_hx"
+      ]
+    },
+    {
+      "directory": "dorm3dins",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍内景",
+      "name_en": "Dorm interiors",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/dorm3dins",
+      "images": 21,
+      "data_files": 0,
+      "bytes": 5995461,
+      "bundles": 1,
+      "example_folders": [
+        "dorm3dins"
+      ]
+    },
+    {
+      "directory": "dorm3dins",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍内景",
+      "name_en": "Dorm interiors",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/dorm3dins",
+      "images": 21,
+      "data_files": 0,
+      "bytes": 5995038,
+      "bundles": 1,
+      "example_folders": [
+        "dorm3dins"
+      ]
+    },
+    {
+      "directory": "dorm3dins",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍内景",
+      "name_en": "Dorm interiors",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/dorm3dins",
+      "images": 21,
+      "data_files": 0,
+      "bytes": 5994592,
+      "bundles": 1,
+      "example_folders": [
+        "dorm3dins"
+      ]
+    },
+    {
+      "directory": "backyardtheme",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "后宅主题",
+      "name_en": "Backyard themes",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/backyardtheme",
+      "images": 18,
+      "data_files": 0,
+      "bytes": 9602345,
+      "bundles": 7,
+      "example_folders": [
+        "backyardtheme",
+        "theme_136",
+        "theme_137"
+      ]
+    },
+    {
+      "directory": "dorm3dins",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍内景",
+      "name_en": "Dorm interiors",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/dorm3dins",
+      "images": 18,
+      "data_files": 0,
+      "bytes": 5586833,
+      "bundles": 1,
+      "example_folders": [
+        "dorm3dins"
+      ]
+    },
+    {
+      "directory": "dorm3daccompany",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍陪伴",
+      "name_en": "Dorm companion",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/dorm3daccompany",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 1496130,
+      "bundles": 1,
+      "example_folders": [
+        "dorm3daccompany"
+      ]
+    },
+    {
+      "directory": "dorm3daccompany",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍陪伴",
+      "name_en": "Dorm companion",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/dorm3daccompany",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 1490369,
+      "bundles": 1,
+      "example_folders": [
+        "dorm3daccompany"
+      ]
+    },
+    {
+      "directory": "dorm3daccompany",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍陪伴",
+      "name_en": "Dorm companion",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/dorm3daccompany",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 1490067,
+      "bundles": 1,
+      "example_folders": [
+        "dorm3daccompany"
+      ]
+    },
+    {
+      "directory": "dorm3daccompany",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍陪伴",
+      "name_en": "Dorm companion",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/dorm3daccompany",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 1483402,
+      "bundles": 1,
+      "example_folders": [
+        "dorm3daccompany"
+      ]
+    },
+    {
+      "directory": "dorm3dphoto",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍照片",
+      "name_en": "Dorm photos",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/dorm3dphoto",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 1486721,
+      "bundles": 5,
+      "example_folders": [
+        "dorm3dphoto",
+        "photo_drawframe_small",
+        "photo_film2frame_small"
+      ]
+    },
+    {
+      "directory": "dorm3dholylight",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍光效",
+      "name_en": "Dorm lighting",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "shared",
+      "client": "CN",
+      "shards": [
+        "shared-gallery"
+      ],
+      "path": "shared/gallery/dorm3dholylight",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 118507,
+      "bundles": 6,
+      "example_folders": [
+        "dorm3dholylight",
+        "eff_smoke_114",
+        "eff_smoke_115"
+      ]
+    },
+    {
+      "directory": "dorm3dskinpart",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍皮肤部件",
+      "name_en": "Dorm skin parts",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/dorm3dskinpart",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 46569,
+      "bundles": 3,
+      "example_folders": [
+        "dorm3dskinpart",
+        "tsuno",
+        "tsuno_close"
+      ]
+    },
+    {
+      "directory": "dorm3dskinpart",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍皮肤部件",
+      "name_en": "Dorm skin parts",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/dorm3dskinpart",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 46569,
+      "bundles": 3,
+      "example_folders": [
+        "dorm3dskinpart",
+        "tsuno",
+        "tsuno_close"
+      ]
+    },
+    {
+      "directory": "dorm3dskinpart",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍皮肤部件",
+      "name_en": "Dorm skin parts",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/dorm3dskinpart",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 46569,
+      "bundles": 3,
+      "example_folders": [
+        "dorm3dskinpart",
+        "tsuno",
+        "tsuno_close"
+      ]
+    },
+    {
+      "directory": "dorm3dskinpart",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍皮肤部件",
+      "name_en": "Dorm skin parts",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/dorm3dskinpart",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 46535,
+      "bundles": 3,
+      "example_folders": [
+        "dorm3dskinpart",
+        "tsuno",
+        "tsuno_close"
+      ]
+    },
+    {
+      "directory": "dorm3dins",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍内景",
+      "name_en": "Dorm interiors",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/dorm3dins",
+      "images": 6,
+      "data_files": 0,
+      "bytes": 2009542,
+      "bundles": 1,
+      "example_folders": [
+        "dorm3dins"
+      ]
+    },
+    {
+      "directory": "dorm3daccompany",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍陪伴",
+      "name_en": "Dorm companion",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/dorm3daccompany",
+      "images": 3,
+      "data_files": 0,
+      "bytes": 411773,
+      "bundles": 1,
+      "example_folders": [
+        "dorm3daccompany"
+      ]
+    },
+    {
+      "directory": "dorm3dskinpart",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍皮肤部件",
+      "name_en": "Dorm skin parts",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/dorm3dskinpart",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 9135,
+      "bundles": 2,
+      "example_folders": [
+        "tsuno",
+        "tsuno_close"
+      ]
+    },
+    {
+      "directory": "furniture",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具",
+      "name_en": "Furniture",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/CN/furniture",
+      "images": 1,
+      "data_files": 0,
+      "bytes": 1109846,
+      "bundles": 1,
+      "example_folders": [
+        "aj"
+      ]
+    },
+    {
+      "directory": "furniture",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具",
+      "name_en": "Furniture",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/EN/furniture",
+      "images": 1,
+      "data_files": 0,
+      "bytes": 1109846,
+      "bundles": 1,
+      "example_folders": [
+        "aj"
+      ]
+    },
+    {
+      "directory": "furniture",
+      "content_type": "furniture",
+      "subject": "furniture",
+      "name_zh": "家具",
+      "name_en": "Furniture",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/TW/furniture",
+      "images": 1,
+      "data_files": 0,
+      "bytes": 1109846,
+      "bundles": 1,
+      "example_folders": [
+        "aj"
+      ]
+    }
+  ]
+}

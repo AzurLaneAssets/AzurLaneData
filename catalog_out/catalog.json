@@ -1,0 +1,477 @@
+{
+  "schema": "azurlane.catalog/1",
+  "description": "碧蓝航线美术资源总目录：受控词表 + 分类统计 + 查询入口",
+  "generated_at": "2026-12-04T08:47:00.301744+00:00",
+  "reading_guide": {
+    "content_type": "资源是什么（12 个互斥的受控值）",
+    "subject": "资源关于什么（与类型正交）",
+    "source": "来自哪个服务器的构建；shared 表示语言无关、统一取 CN",
+    "derivation": "原始贴图 / 图集切片 / 碎片还原 / 姿势渲染 / 音频转码",
+    "declared": "yes 表示该目录已在词表中登记；fallback 表示尚未人工确认"
+  },
+  "controlled_vocabulary": {
+    "content_type": [
+      {
+        "id": "painting",
+        "name_zh": "立绘",
+        "name_en": "Character paintings",
+        "description": "舰娘与角色全身立绘，含按 mesh UV 还原的碎片"
+      },
+      {
+        "id": "chibi",
+        "name_zh": "Q 版小人",
+        "name_en": "Chibi characters",
+        "description": "战斗/界面中的 SD 角色，Spine 骨架 + 图集 + 站立姿势渲染"
+      },
+      {
+        "id": "dynamic",
+        "name_zh": "动态立绘",
+        "name_en": "Dynamic illustrations",
+        "description": "Spine / Live2D 动态角色演出"
+      },
+      {
+        "id": "portrait",
+        "name_zh": "头像与肖像",
+        "name_en": "Portraits",
+        "description": "舰娘头像、方形头像、横条头像、指挥喵头像"
+      },
+      {
+        "id": "icon",
+        "name_zh": "图标",
+        "name_en": "Icons",
+        "description": "装备、道具、技能、勋章、稀有度等功能性图标"
+      },
+      {
+        "id": "ui",
+        "name_zh": "界面图集",
+        "name_en": "UI atlases",
+        "description": "界面页面、按钮、边框、活动页，按 SpriteAtlas 切片"
+      },
+      {
+        "id": "background",
+        "name_zh": "背景",
+        "name_en": "Backgrounds",
+        "description": "加载、商店、活动、帮助等场景背景与横幅"
+      },
+      {
+        "id": "scene",
+        "name_zh": "场景与地图",
+        "name_en": "Scenes and maps",
+        "description": "关卡地图、大世界、战场元素、敌方单位"
+      },
+      {
+        "id": "furniture",
+        "name_zh": "家具与宿舍",
+        "name_en": "Furniture and dorm",
+        "description": "后宅 / 宿舍 3D、家具、宿舍主题与收藏"
+      },
+      {
+        "id": "island",
+        "name_zh": "岛屿",
+        "name_en": "Island",
+        "description": "岛屿玩法的场景、道具与照片"
+      },
+      {
+        "id": "audio",
+        "name_zh": "音频",
+        "name_en": "Audio",
+        "description": "BGM 与语音，CRI ACB → Ogg Vorbis"
+      },
+      {
+        "id": "other",
+        "name_zh": "其他",
+        "name_en": "Other",
+        "description": "预制体、字体、配置等无法归入上述类型的内容"
+      }
+    ],
+    "subject": [
+      {
+        "id": "ship",
+        "name_zh": "舰娘",
+        "name_en": "Ship girls"
+      },
+      {
+        "id": "equipment",
+        "name_zh": "装备",
+        "name_en": "Equipment"
+      },
+      {
+        "id": "commander",
+        "name_zh": "指挥喵",
+        "name_en": "Meowfficer"
+      },
+      {
+        "id": "furniture",
+        "name_zh": "家具",
+        "name_en": "Furniture"
+      },
+      {
+        "id": "dorm",
+        "name_zh": "宿舍/后宅",
+        "name_en": "Dorm"
+      },
+      {
+        "id": "island",
+        "name_zh": "岛屿",
+        "name_en": "Island"
+      },
+      {
+        "id": "story",
+        "name_zh": "剧情",
+        "name_en": "Story"
+      },
+      {
+        "id": "event",
+        "name_zh": "活动",
+        "name_en": "Event"
+      },
+      {
+        "id": "map",
+        "name_zh": "关卡地图",
+        "name_en": "Maps"
+      },
+      {
+        "id": "battle",
+        "name_zh": "战斗",
+        "name_en": "Battle"
+      },
+      {
+        "id": "system",
+        "name_zh": "系统界面",
+        "name_en": "System UI"
+      },
+      {
+        "id": "other",
+        "name_zh": "其他",
+        "name_en": "Other"
+      }
+    ],
+    "source": [
+      {
+        "id": "shared",
+        "name_zh": "跨服通用（CN 源）",
+        "name_en": "Shared (CN)"
+      },
+      {
+        "id": "EN",
+        "name_zh": "国际服",
+        "name_en": "EN"
+      },
+      {
+        "id": "CN",
+        "name_zh": "国服",
+        "name_en": "CN"
+      },
+      {
+        "id": "JP",
+        "name_zh": "日服",
+        "name_en": "JP"
+      },
+      {
+        "id": "KR",
+        "name_zh": "韩服",
+        "name_en": "KR"
+      },
+      {
+        "id": "TW",
+        "name_zh": "台服",
+        "name_en": "TW"
+      }
+    ],
+    "derivation": [
+      {
+        "id": "source",
+        "name_zh": "原始贴图",
+        "name_en": "Source texture"
+      },
+      {
+        "id": "sliced",
+        "name_zh": "图集切片",
+        "name_en": "Sliced sprite"
+      },
+      {
+        "id": "reconstructed",
+        "name_zh": "碎片还原",
+        "name_en": "Mesh reconstructed"
+      },
+      {
+        "id": "rendered",
+        "name_zh": "姿势渲染",
+        "name_en": "Rendered pose"
+      },
+      {
+        "id": "decoded",
+        "name_zh": "音频转码",
+        "name_en": "Decoded audio"
+      }
+    ]
+  },
+  "summary": {
+    "collections": 713,
+    "images": 523533,
+    "data_files": 25871,
+    "bytes": 77486244946,
+    "undeclared_collections": 53
+  },
+  "by_content_type": [
+    {
+      "id": "painting",
+      "name_zh": "立绘",
+      "name_en": "Character paintings",
+      "description": "舰娘与角色全身立绘，含按 mesh UV 还原的碎片",
+      "path": "index/by-category/painting.json",
+      "collections": 11,
+      "images": 20610,
+      "data_files": 0,
+      "bytes": 13736145124,
+      "sources": [
+        "shared"
+      ]
+    },
+    {
+      "id": "chibi",
+      "name_zh": "Q 版小人",
+      "name_en": "Chibi characters",
+      "description": "战斗/界面中的 SD 角色，Spine 骨架 + 图集 + 站立姿势渲染",
+      "path": "index/by-category/chibi.json",
+      "collections": 4,
+      "images": 9996,
+      "data_files": 6626,
+      "bytes": 3419550170,
+      "sources": [
+        "shared"
+      ]
+    },
+    {
+      "id": "dynamic",
+      "name_zh": "动态立绘",
+      "name_en": "Dynamic illustrations",
+      "description": "Spine / Live2D 动态角色演出",
+      "path": "index/by-category/dynamic.json",
+      "collections": 3,
+      "images": 1477,
+      "data_files": 643,
+      "bytes": 9189523567,
+      "sources": [
+        "shared"
+      ]
+    },
+    {
+      "id": "portrait",
+      "name_zh": "头像与肖像",
+      "name_en": "Portraits",
+      "description": "舰娘头像、方形头像、横条头像、指挥喵头像",
+      "path": "index/by-category/portrait.json",
+      "collections": 34,
+      "images": 45467,
+      "data_files": 0,
+      "bytes": 2085389821,
+      "sources": [
+        "CN",
+        "EN",
+        "JP",
+        "KR",
+        "TW"
+      ]
+    },
+    {
+      "id": "icon",
+      "name_zh": "图标",
+      "name_en": "Icons",
+      "description": "装备、道具、技能、勋章、稀有度等功能性图标",
+      "path": "index/by-category/icon.json",
+      "collections": 133,
+      "images": 42404,
+      "data_files": 1798,
+      "bytes": 2488667673,
+      "sources": [
+        "CN",
+        "EN",
+        "JP",
+        "KR",
+        "TW"
+      ]
+    },
+    {
+      "id": "ui",
+      "name_zh": "界面图集",
+      "name_en": "UI atlases",
+      "description": "界面页面、按钮、边框、活动页，按 SpriteAtlas 切片",
+      "path": "index/by-category/ui.json",
+      "collections": 240,
+      "images": 261841,
+      "data_files": 4415,
+      "bytes": 19349845271,
+      "sources": [
+        "CN",
+        "EN",
+        "JP",
+        "KR",
+        "TW",
+        "shared"
+      ]
+    },
+    {
+      "id": "background",
+      "name_zh": "背景",
+      "name_en": "Backgrounds",
+      "description": "加载、商店、活动、帮助等场景背景与横幅",
+      "path": "index/by-category/background.json",
+      "collections": 87,
+      "images": 12947,
+      "data_files": 0,
+      "bytes": 12030707349,
+      "sources": [
+        "CN",
+        "EN",
+        "JP",
+        "KR",
+        "TW",
+        "shared"
+      ]
+    },
+    {
+      "id": "scene",
+      "name_zh": "场景与地图",
+      "name_en": "Scenes and maps",
+      "description": "关卡地图、大世界、战场元素、敌方单位",
+      "path": "index/by-category/scene.json",
+      "collections": 59,
+      "images": 37540,
+      "data_files": 0,
+      "bytes": 4931061633,
+      "sources": [
+        "CN",
+        "EN",
+        "JP",
+        "KR",
+        "TW",
+        "shared"
+      ]
+    },
+    {
+      "id": "furniture",
+      "name_zh": "家具与宿舍",
+      "name_en": "Furniture and dorm",
+      "description": "后宅 / 宿舍 3D、家具、宿舍主题与收藏",
+      "path": "index/by-category/furniture.json",
+      "collections": 74,
+      "images": 63967,
+      "data_files": 12326,
+      "bytes": 7189853437,
+      "sources": [
+        "CN",
+        "EN",
+        "JP",
+        "KR",
+        "TW",
+        "shared"
+      ]
+    },
+    {
+      "id": "island",
+      "name_zh": "岛屿",
+      "name_en": "Island",
+      "description": "岛屿玩法的场景、道具与照片",
+      "path": "index/by-category/island.json",
+      "collections": 6,
+      "images": 7189,
+      "data_files": 0,
+      "bytes": 1089115531,
+      "sources": [
+        "CN",
+        "EN",
+        "JP",
+        "KR",
+        "TW",
+        "shared"
+      ]
+    },
+    {
+      "id": "audio",
+      "name_zh": "音频",
+      "name_en": "Audio",
+      "description": "BGM 与语音，CRI ACB → Ogg Vorbis",
+      "path": "index/by-category/audio.json",
+      "collections": 0,
+      "images": 0,
+      "data_files": 0,
+      "bytes": 0,
+      "sources": []
+    },
+    {
+      "id": "other",
+      "name_zh": "其他",
+      "name_en": "Other",
+      "description": "预制体、字体、配置等无法归入上述类型的内容",
+      "path": "index/by-category/other.json",
+      "collections": 62,
+      "images": 20095,
+      "data_files": 63,
+      "bytes": 1976385370,
+      "sources": [
+        "CN",
+        "EN",
+        "JP",
+        "KR",
+        "TW",
+        "shared"
+      ]
+    }
+  ],
+  "by_source": [
+    {
+      "id": "shared",
+      "name_zh": "跨服通用（CN 源）",
+      "name_en": "Shared (CN)",
+      "collections": 41,
+      "images": 49286,
+      "bytes": 29155601116
+    },
+    {
+      "id": "EN",
+      "name_zh": "国际服",
+      "name_en": "EN",
+      "collections": 147,
+      "images": 101739,
+      "bytes": 10271045285
+    },
+    {
+      "id": "CN",
+      "name_zh": "国服",
+      "name_en": "CN",
+      "collections": 146,
+      "images": 100008,
+      "bytes": 9985892953
+    },
+    {
+      "id": "JP",
+      "name_zh": "日服",
+      "name_en": "JP",
+      "collections": 146,
+      "images": 100897,
+      "bytes": 10065938245
+    },
+    {
+      "id": "KR",
+      "name_zh": "韩服",
+      "name_en": "KR",
+      "collections": 86,
+      "images": 71766,
+      "bytes": 7684815045
+    },
+    {
+      "id": "TW",
+      "name_zh": "台服",
+      "name_en": "TW",
+      "collections": 147,
+      "images": 99837,
+      "bytes": 10322952302
+    }
+  ],
+  "query": {
+    "by_category": "index/by-category/<content_type>.json",
+    "by_shard": "index/<CLIENT>-<SHARD>.json",
+    "file_listing": "https://huggingface.co/api/datasets/w3cww/AzurLaneData/tree/main/<path>"
+  }
+}

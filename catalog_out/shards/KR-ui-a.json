@@ -1,0 +1,1797 @@
+{
+  "schema": "azurlane.shard-index/2",
+  "description": "分片索引：collections 是分类后的资源组，folders 是紧凑的明细数组",
+  "client": "KR",
+  "shard": "ui-a",
+  "server_version": "",
+  "generated_at": "2026-12-04T08:47:00.301744+00:00",
+  "facets": {
+    "content_type": [
+      {
+        "id": "portrait",
+        "name_zh": "头像与肖像",
+        "name_en": "Portraits",
+        "description": "舰娘头像、方形头像、横条头像、指挥喵头像"
+      },
+      {
+        "id": "icon",
+        "name_zh": "图标",
+        "name_en": "Icons",
+        "description": "装备、道具、技能、勋章、稀有度等功能性图标"
+      },
+      {
+        "id": "ui",
+        "name_zh": "界面图集",
+        "name_en": "UI atlases",
+        "description": "界面页面、按钮、边框、活动页，按 SpriteAtlas 切片"
+      },
+      {
+        "id": "background",
+        "name_zh": "背景",
+        "name_en": "Backgrounds",
+        "description": "加载、商店、活动、帮助等场景背景与横幅"
+      },
+      {
+        "id": "scene",
+        "name_zh": "场景与地图",
+        "name_en": "Scenes and maps",
+        "description": "关卡地图、大世界、战场元素、敌方单位"
+      },
+      {
+        "id": "furniture",
+        "name_zh": "家具与宿舍",
+        "name_en": "Furniture and dorm",
+        "description": "后宅 / 宿舍 3D、家具、宿舍主题与收藏"
+      }
+    ],
+    "subject": [
+      {
+        "id": "ship",
+        "name_zh": "舰娘",
+        "name_en": "Ship girls"
+      },
+      {
+        "id": "equipment",
+        "name_zh": "装备",
+        "name_en": "Equipment"
+      },
+      {
+        "id": "commander",
+        "name_zh": "指挥喵",
+        "name_en": "Meowfficer"
+      },
+      {
+        "id": "dorm",
+        "name_zh": "宿舍/后宅",
+        "name_en": "Dorm"
+      },
+      {
+        "id": "event",
+        "name_zh": "活动",
+        "name_en": "Event"
+      },
+      {
+        "id": "map",
+        "name_zh": "关卡地图",
+        "name_en": "Maps"
+      },
+      {
+        "id": "battle",
+        "name_zh": "战斗",
+        "name_en": "Battle"
+      },
+      {
+        "id": "system",
+        "name_zh": "系统界面",
+        "name_en": "System UI"
+      }
+    ],
+    "source": "KR"
+  },
+  "summary": {
+    "collections": 23,
+    "bundles": 259,
+    "images": 2008,
+    "data_files": 36,
+    "bytes": 1955867645
+  },
+  "collections": [
+    {
+      "directory": "bg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "通用背景",
+      "name_en": "Backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 1299,
+      "data_files": 0,
+      "bytes": 1635253041,
+      "bundles": 8,
+      "example_folders": [
+        "bg",
+        "bg_livingarea_night",
+        "bg_story_star0"
+      ]
+    },
+    {
+      "directory": "activitymedal",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "活动勋章",
+      "name_en": "Event medals",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 154,
+      "data_files": 0,
+      "bytes": 5148056,
+      "bundles": 47,
+      "example_folders": [
+        "activitymedal",
+        "5048201",
+        "5048201_l"
+      ]
+    },
+    {
+      "directory": "clutter",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "宿舍摆件",
+      "name_en": "Dorm clutter",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 124,
+      "data_files": 0,
+      "bytes": 97969757,
+      "bundles": 13,
+      "example_folders": [
+        "clutter",
+        "blueprint_button",
+        "encode_bg_1"
+      ]
+    },
+    {
+      "directory": "commonbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "公共背景",
+      "name_en": "Common backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 93,
+      "data_files": 0,
+      "bytes": 161608625,
+      "bundles": 2,
+      "example_folders": [
+        "commonbg",
+        "bg_newyearfestival2023"
+      ]
+    },
+    {
+      "directory": "coreactivityuitable",
+      "content_type": "ui",
+      "subject": "event",
+      "name_zh": "核心活动界面",
+      "name_en": "Core event UI",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 70,
+      "data_files": 0,
+      "bytes": 873821,
+      "bundles": 33,
+      "example_folders": [
+        "coreactivityuitable",
+        "hurricanetreasurecoreactivityui_subtitle_1_text",
+        "rapidseasidecoreactivityui_subtitle_3_text"
+      ]
+    },
+    {
+      "directory": "chargo",
+      "content_type": "ui",
+      "subject": "ship",
+      "name_zh": "角色资源",
+      "name_en": "Character resources",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 66,
+      "data_files": 36,
+      "bytes": 3557471,
+      "bundles": 33,
+      "example_folders": [
+        "chargo",
+        "feiji_anyingjiu/spine",
+        "feiji_bayinhejiu"
+      ]
+    },
+    {
+      "directory": "activityuitable",
+      "content_type": "ui",
+      "subject": "event",
+      "name_zh": "活动界面",
+      "name_en": "Event UI",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 44,
+      "data_files": 0,
+      "bytes": 790304,
+      "bundles": 44,
+      "example_folders": [
+        "aersasi_main_text",
+        "aersasi_main_text_selected",
+        "aersasi_pt_text"
+      ]
+    },
+    {
+      "directory": "chargeicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "体力图标",
+      "name_en": "Charge icons",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 24,
+      "data_files": 0,
+      "bytes": 1475759,
+      "bundles": 23,
+      "example_folders": [
+        "chargeicon",
+        "battlepass_winter_1",
+        "fengfanv4_day1"
+      ]
+    },
+    {
+      "directory": "activitybanner",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "活动横幅",
+      "name_en": "Event banners",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 23,
+      "data_files": 0,
+      "bytes": 3365157,
+      "bundles": 1,
+      "example_folders": [
+        "activitybanner"
+      ]
+    },
+    {
+      "directory": "backyardtheme",
+      "content_type": "furniture",
+      "subject": "dorm",
+      "name_zh": "后宅主题",
+      "name_en": "Backyard themes",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 18,
+      "data_files": 0,
+      "bytes": 9602345,
+      "bundles": 7,
+      "example_folders": [
+        "backyardtheme",
+        "theme_136",
+        "theme_137"
+      ]
+    },
+    {
+      "directory": "activityremaster",
+      "content_type": "ui",
+      "subject": "event",
+      "name_zh": "活动资源",
+      "name_en": "Event assets",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 14,
+      "data_files": 0,
+      "bytes": 1929745,
+      "bundles": 7,
+      "example_folders": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "directory": "combatuistyle",
+      "content_type": "ui",
+      "subject": "battle",
+      "name_zh": "战斗 UI 风格",
+      "name_en": "Combat UI styles",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 3677389,
+      "bundles": 1,
+      "example_folders": [
+        "combatuistyle"
+      ]
+    },
+    {
+      "directory": "actgiftpackages",
+      "content_type": "ui",
+      "subject": "event",
+      "name_zh": "活动礼包",
+      "name_en": "Event gift packs",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 2023854,
+      "bundles": 9,
+      "example_folders": [
+        "actgiftpackages",
+        "skin_card_605082",
+        "skin_card_806021"
+      ]
+    },
+    {
+      "directory": "aircrafticon",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "舰载机图标",
+      "name_en": "Aircraft icons",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 40564,
+      "bundles": 12,
+      "example_folders": [
+        "feiji_dujiajiu1",
+        "feiji_emotion",
+        "feiji_haorenlichade_m"
+      ]
+    },
+    {
+      "directory": "actremastermapbtn",
+      "content_type": "ui",
+      "subject": "event",
+      "name_zh": "活动复刻",
+      "name_en": "Event remaster",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 9,
+      "data_files": 0,
+      "bytes": 291317,
+      "bundles": 9,
+      "example_folders": [
+        "actremastermapbtn",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "directory": "actremastermapbtn_mellow",
+      "content_type": "ui",
+      "subject": "event",
+      "name_zh": "活动复刻",
+      "name_en": "Event remaster",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 295359,
+      "bundles": 1,
+      "example_folders": [
+        "actremastermapbtn_mellow"
+      ]
+    },
+    {
+      "directory": "actremasterbg",
+      "content_type": "background",
+      "subject": "event",
+      "name_zh": "复刻活动背景",
+      "name_en": "Remaster backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 7,
+      "data_files": 0,
+      "bytes": 10313944,
+      "bundles": 1,
+      "example_folders": [
+        "actremasterbg"
+      ]
+    },
+    {
+      "directory": "buildingbg",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "建造背景",
+      "name_en": "Construction backgrounds",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 7,
+      "data_files": 0,
+      "bytes": 7547163,
+      "bundles": 1,
+      "example_folders": [
+        "buildingbg"
+      ]
+    },
+    {
+      "directory": "crusingwindow",
+      "content_type": "scene",
+      "subject": "map",
+      "name_zh": "巡航玩法",
+      "name_en": "Cruising mode",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 5,
+      "data_files": 0,
+      "bytes": 9928780,
+      "bundles": 1,
+      "example_folders": [
+        "crusingwindow"
+      ]
+    },
+    {
+      "directory": "commandericon",
+      "content_type": "portrait",
+      "subject": "commander",
+      "name_zh": "指挥喵头像",
+      "name_en": "Meowfficer portraits",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 65473,
+      "bundles": 2,
+      "example_folders": [
+        "aolafumiao",
+        "yalishandamiao"
+      ]
+    },
+    {
+      "directory": "commanderskillicon",
+      "content_type": "icon",
+      "subject": "commander",
+      "name_zh": "指挥喵技能图标",
+      "name_en": "Meowfficer skills",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 50619,
+      "bundles": 1,
+      "example_folders": [
+        "commanderskillicon"
+      ]
+    },
+    {
+      "directory": "commanderhrz",
+      "content_type": "portrait",
+      "subject": "commander",
+      "name_zh": "指挥喵横条头像",
+      "name_en": "Meowfficer banners",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 49271,
+      "bundles": 2,
+      "example_folders": [
+        "aolafumiao",
+        "yalishandamiao"
+      ]
+    },
+    {
+      "directory": "boxprefab",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "补给箱",
+      "name_en": "Supply boxes",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 1,
+      "data_files": 0,
+      "bytes": 9831,
+      "bundles": 1,
+      "example_folders": [
+        "event10"
+      ]
+    }
+  ],
+  "folder_columns": [
+    "images",
+    "data_files",
+    "bytes"
+  ],
+  "folders": {
+    "actgiftpackages": [
+      4,
+      0,
+      972048
+    ],
+    "actgiftpackages/skin_card_605082": [
+      1,
+      0,
+      359053
+    ],
+    "actgiftpackages/skin_card_806021": [
+      1,
+      0,
+      301202
+    ],
+    "actgiftpackages/skin_card_818011": [
+      1,
+      0,
+      330885
+    ],
+    "actgiftpackages/skin_card_name_103122": [
+      1,
+      0,
+      3123
+    ],
+    "actgiftpackages/skin_card_name_605082": [
+      1,
+      0,
+      26874
+    ],
+    "actgiftpackages/skin_card_name_699022": [
+      1,
+      0,
+      2331
+    ],
+    "actgiftpackages/skin_card_name_807023": [
+      1,
+      0,
+      2109
+    ],
+    "actgiftpackages/skin_card_name_818011": [
+      1,
+      0,
+      26229
+    ],
+    "activitybanner": [
+      23,
+      0,
+      3365157
+    ],
+    "activitymedal": [
+      108,
+      0,
+      3529146
+    ],
+    "activitymedal/5048201": [
+      1,
+      0,
+      45492
+    ],
+    "activitymedal/5048201_l": [
+      1,
+      0,
+      38874
+    ],
+    "activitymedal/5048202": [
+      1,
+      0,
+      27921
+    ],
+    "activitymedal/5048202_l": [
+      1,
+      0,
+      22505
+    ],
+    "activitymedal/5048203": [
+      1,
+      0,
+      27387
+    ],
+    "activitymedal/5048203_l": [
+      1,
+      0,
+      21532
+    ],
+    "activitymedal/5048204": [
+      1,
+      0,
+      27978
+    ],
+    "activitymedal/5048204_l": [
+      1,
+      0,
+      21767
+    ],
+    "activitymedal/5048205": [
+      1,
+      0,
+      23995
+    ],
+    "activitymedal/5048205_l": [
+      1,
+      0,
+      19069
+    ],
+    "activitymedal/5048206": [
+      1,
+      0,
+      27928
+    ],
+    "activitymedal/5048206_l": [
+      1,
+      0,
+      22355
+    ],
+    "activitymedal/5048207": [
+      1,
+      0,
+      27709
+    ],
+    "activitymedal/5048207_l": [
+      1,
+      0,
+      22005
+    ],
+    "activitymedal/5048208": [
+      1,
+      0,
+      27185
+    ],
+    "activitymedal/5048208_l": [
+      1,
+      0,
+      21727
+    ],
+    "activitymedal/5111001": [
+      1,
+      0,
+      35449
+    ],
+    "activitymedal/5111001_l": [
+      1,
+      0,
+      28743
+    ],
+    "activitymedal/5111002": [
+      1,
+      0,
+      23945
+    ],
+    "activitymedal/5111002_l": [
+      1,
+      0,
+      19580
+    ],
+    "activitymedal/5111003": [
+      1,
+      0,
+      23698
+    ],
+    "activitymedal/5111003_l": [
+      1,
+      0,
+      19013
+    ],
+    "activitymedal/5111004": [
+      1,
+      0,
+      26888
+    ],
+    "activitymedal/5111004_l": [
+      1,
+      0,
+      21780
+    ],
+    "activitymedal/5111005": [
+      1,
+      0,
+      24680
+    ],
+    "activitymedal/5111005_l": [
+      1,
+      0,
+      19715
+    ],
+    "activitymedal/5111006": [
+      1,
+      0,
+      24202
+    ],
+    "activitymedal/5111006_l": [
+      1,
+      0,
+      19497
+    ],
+    "activitymedal/5111007": [
+      1,
+      0,
+      25157
+    ],
+    "activitymedal/5111007_l": [
+      1,
+      0,
+      21090
+    ],
+    "activitymedal/5111008": [
+      1,
+      0,
+      24715
+    ],
+    "activitymedal/5111008_l": [
+      1,
+      0,
+      20551
+    ],
+    "activitymedal/5111301": [
+      1,
+      0,
+      59073
+    ],
+    "activitymedal/5111301_l": [
+      1,
+      0,
+      58969
+    ],
+    "activitymedal/5111302": [
+      1,
+      0,
+      60891
+    ],
+    "activitymedal/5111302_l": [
+      1,
+      0,
+      59679
+    ],
+    "activitymedal/5111303": [
+      1,
+      0,
+      59704
+    ],
+    "activitymedal/5111303_l": [
+      1,
+      0,
+      60250
+    ],
+    "activitymedal/5111304": [
+      1,
+      0,
+      58533
+    ],
+    "activitymedal/5111304_l": [
+      1,
+      0,
+      57763
+    ],
+    "activitymedal/5111305": [
+      1,
+      0,
+      53073
+    ],
+    "activitymedal/5111305_l": [
+      1,
+      0,
+      51948
+    ],
+    "activitymedal/5111306": [
+      1,
+      0,
+      59272
+    ],
+    "activitymedal/5111306_l": [
+      1,
+      0,
+      58873
+    ],
+    "activitymedal/5111307": [
+      1,
+      0,
+      58572
+    ],
+    "activitymedal/5111307_l": [
+      1,
+      0,
+      58178
+    ],
+    "activityremaster/1": [
+      2,
+      0,
+      281472
+    ],
+    "activityremaster/2": [
+      2,
+      0,
+      299544
+    ],
+    "activityremaster/3": [
+      2,
+      0,
+      252190
+    ],
+    "activityremaster/4": [
+      2,
+      0,
+      297769
+    ],
+    "activityremaster/5": [
+      2,
+      0,
+      284341
+    ],
+    "activityremaster/6": [
+      2,
+      0,
+      260322
+    ],
+    "activityremaster/7": [
+      2,
+      0,
+      254107
+    ],
+    "activityuitable/aersasi_main_text": [
+      1,
+      0,
+      20704
+    ],
+    "activityuitable/aersasi_main_text_selected": [
+      1,
+      0,
+      18933
+    ],
+    "activityuitable/aersasi_pt_text": [
+      1,
+      0,
+      20704
+    ],
+    "activityuitable/aersasi_pt_text_selected": [
+      1,
+      0,
+      18933
+    ],
+    "activityuitable/bifangzhiyin_text": [
+      1,
+      0,
+      21096
+    ],
+    "activityuitable/bifangzhiyin_text_selected": [
+      1,
+      0,
+      19223
+    ],
+    "activityuitable/consumption_gem_text": [
+      1,
+      0,
+      14696
+    ],
+    "activityuitable/consumption_gem_text_selected": [
+      1,
+      0,
+      12738
+    ],
+    "activityuitable/doa_preview_text": [
+      1,
+      0,
+      16212
+    ],
+    "activityuitable/doa_preview_text_selected": [
+      1,
+      0,
+      14552
+    ],
+    "activityuitable/doa_pt_text": [
+      1,
+      0,
+      16212
+    ],
+    "activityuitable/doa_pt_text_selected": [
+      1,
+      0,
+      14552
+    ],
+    "activityuitable/dormsignthree_text": [
+      1,
+      0,
+      21326
+    ],
+    "activityuitable/dormsignthree_text_selected": [
+      1,
+      0,
+      19584
+    ],
+    "activityuitable/dormtask_text": [
+      1,
+      0,
+      14060
+    ],
+    "activityuitable/dormtask_text_selected": [
+      1,
+      0,
+      12734
+    ],
+    "activityuitable/dormtasktwo_text": [
+      1,
+      0,
+      14052
+    ],
+    "activityuitable/dormtasktwo_text_selected": [
+      1,
+      0,
+      12729
+    ],
+    "activityuitable/helansp_main_text": [
+      1,
+      0,
+      18881
+    ],
+    "activityuitable/helansp_main_text_selected": [
+      1,
+      0,
+      17786
+    ],
+    "activityuitable/lemarsreskin_permanent_text": [
+      1,
+      0,
+      20863
+    ],
+    "activityuitable/lemarsreskin_permanent_text_selected": [
+      1,
+      0,
+      19518
+    ],
+    "activityuitable/little_musashi_text": [
+      1,
+      0,
+      23836
+    ],
+    "activityuitable/little_musashi_text_selected": [
+      1,
+      0,
+      21059
+    ],
+    "activityuitable/maoxiv4_main_text": [
+      1,
+      0,
+      14386
+    ],
+    "activityuitable/maoxiv4_main_text_selected": [
+      1,
+      0,
+      13038
+    ],
+    "activityuitable/maoxiv4_pt_text": [
+      1,
+      0,
+      14386
+    ],
+    "activityuitable/maoxiv4_pt_text_selected": [
+      1,
+      0,
+      13038
+    ],
+    "activityuitable/niconico_subtitle_text": [
+      1,
+      0,
+      20427
+    ],
+    "activityuitable/niconico_subtitle_text_selected": [
+      1,
+      0,
+      17634
+    ],
+    "activityuitable/sleeplesscity_text": [
+      1,
+      0,
+      15842
+    ],
+    "activityuitable/sleeplesscity_text_selected": [
+      1,
+      0,
+      14228
+    ],
+    "activityuitable/veritasacademycoreactivity_subtitle_4_text": [
+      1,
+      0,
+      20879
+    ],
+    "activityuitable/veritasacademycoreactivity_subtitle_4_text_selected": [
+      1,
+      0,
+      18416
+    ],
+    "activityuitable/votingaward_text": [
+      1,
+      0,
+      20044
+    ],
+    "activityuitable/votingaward_text_selected": [
+      1,
+      0,
+      18798
+    ],
+    "activityuitable/xiangshanerxing_text": [
+      1,
+      0,
+      22531
+    ],
+    "activityuitable/xiangshanerxing_text_selected": [
+      1,
+      0,
+      20588
+    ],
+    "activityuitable/xiaodadi_pt_text": [
+      1,
+      0,
+      22370
+    ],
+    "activityuitable/xiaodadi_pt_text_selected": [
+      1,
+      0,
+      20679
+    ],
+    "activityuitable/xiaoxinnong_text": [
+      1,
+      0,
+      20428
+    ],
+    "activityuitable/xiaoxinnong_text_selected": [
+      1,
+      0,
+      18970
+    ],
+    "activityuitable/xiaoyunxian_text": [
+      1,
+      0,
+      20038
+    ],
+    "activityuitable/xiaoyunxian_text_selected": [
+      1,
+      0,
+      18601
+    ],
+    "actremasterbg": [
+      7,
+      0,
+      10313944
+    ],
+    "actremastermapbtn": [
+      1,
+      0,
+      36978
+    ],
+    "actremastermapbtn/1": [
+      1,
+      0,
+      38771
+    ],
+    "actremastermapbtn/2": [
+      1,
+      0,
+      40112
+    ],
+    "actremastermapbtn/4": [
+      1,
+      0,
+      35372
+    ],
+    "actremastermapbtn/5": [
+      1,
+      0,
+      31468
+    ],
+    "actremastermapbtn/6": [
+      1,
+      0,
+      30057
+    ],
+    "actremastermapbtn/7": [
+      1,
+      0,
+      36935
+    ],
+    "actremastermapbtn/8": [
+      1,
+      0,
+      33519
+    ],
+    "actremastermapbtn/text_event_map": [
+      1,
+      0,
+      8105
+    ],
+    "actremastermapbtn_mellow": [
+      8,
+      0,
+      295359
+    ],
+    "aircrafticon/feiji_dujiajiu1": [
+      1,
+      0,
+      3642
+    ],
+    "aircrafticon/feiji_emotion": [
+      1,
+      0,
+      2514
+    ],
+    "aircrafticon/feiji_haorenlichade_m": [
+      1,
+      0,
+      2785
+    ],
+    "aircrafticon/feiji_jiushengquan": [
+      1,
+      0,
+      3584
+    ],
+    "aircrafticon/feiji_tegongtu": [
+      1,
+      0,
+      4618
+    ],
+    "aircrafticon/fw190f8": [
+      1,
+      0,
+      3586
+    ],
+    "aircrafticon/i15": [
+      1,
+      0,
+      3010
+    ],
+    "aircrafticon/ta152cr14": [
+      1,
+      0,
+      3741
+    ],
+    "aircrafticon/unknownv_mal_feiji": [
+      1,
+      0,
+      3000
+    ],
+    "aircrafticon/yak1": [
+      1,
+      0,
+      3251
+    ],
+    "aircrafticon/yak3": [
+      1,
+      0,
+      3620
+    ],
+    "aircrafticon/yak7": [
+      1,
+      0,
+      3213
+    ],
+    "backyardtheme": [
+      12,
+      0,
+      4434200
+    ],
+    "backyardtheme/theme_136": [
+      1,
+      0,
+      1102306
+    ],
+    "backyardtheme/theme_137": [
+      1,
+      0,
+      901067
+    ],
+    "backyardtheme/theme_139": [
+      1,
+      0,
+      1096406
+    ],
+    "backyardtheme/theme_143": [
+      1,
+      0,
+      480892
+    ],
+    "backyardtheme/theme_144": [
+      1,
+      0,
+      1222115
+    ],
+    "backyardtheme/theme_145": [
+      1,
+      0,
+      365359
+    ],
+    "bg": [
+      1292,
+      0,
+      1632760586
+    ],
+    "bg/bg_livingarea_night": [
+      1,
+      0,
+      1695174
+    ],
+    "bg/bg_story_star0": [
+      1,
+      0,
+      86728
+    ],
+    "bg/bg_worldcruise_12_tip": [
+      1,
+      0,
+      63418
+    ],
+    "bg/bg_worldcruise_9_tip": [
+      1,
+      0,
+      66670
+    ],
+    "bg/bg_youyingmicheng_5": [
+      1,
+      0,
+      25228
+    ],
+    "bg/qiyuanxiademimi": [
+      1,
+      0,
+      126472
+    ],
+    "bg/story_logo_conglingkaishidemowang": [
+      1,
+      0,
+      428765
+    ],
+    "boxprefab/event10": [
+      1,
+      0,
+      9831
+    ],
+    "buildingbg": [
+      7,
+      0,
+      7547163
+    ],
+    "chargeicon": [
+      2,
+      0,
+      132258
+    ],
+    "chargeicon/battlepass_winter_1": [
+      1,
+      0,
+      57429
+    ],
+    "chargeicon/fengfanv4_day1": [
+      1,
+      0,
+      63926
+    ],
+    "chargeicon/fengfanv4_day2": [
+      1,
+      0,
+      64054
+    ],
+    "chargeicon/fengfanv4_day3": [
+      1,
+      0,
+      64010
+    ],
+    "chargeicon/fengfanv4_day4": [
+      1,
+      0,
+      63990
+    ],
+    "chargeicon/fengfanv4_day5": [
+      1,
+      0,
+      64002
+    ],
+    "chargeicon/fengfanv4_day6": [
+      1,
+      0,
+      64002
+    ],
+    "chargeicon/fengfanv4_day7": [
+      1,
+      0,
+      63984
+    ],
+    "chargeicon/fengfanv4_free": [
+      1,
+      0,
+      48732
+    ],
+    "chargeicon/fudai34": [
+      1,
+      0,
+      52806
+    ],
+    "chargeicon/fudai35": [
+      1,
+      0,
+      57444
+    ],
+    "chargeicon/fudai36": [
+      1,
+      0,
+      57228
+    ],
+    "chargeicon/fudai37": [
+      1,
+      0,
+      63084
+    ],
+    "chargeicon/fudai38": [
+      1,
+      0,
+      75608
+    ],
+    "chargeicon/fudai39": [
+      1,
+      0,
+      74645
+    ],
+    "chargeicon/tech6_display": [
+      1,
+      0,
+      69684
+    ],
+    "chargeicon/tech_random_1": [
+      1,
+      0,
+      53706
+    ],
+    "chargeicon/ui10": [
+      1,
+      0,
+      46784
+    ],
+    "chargeicon/ui11": [
+      1,
+      0,
+      63404
+    ],
+    "chargeicon/ui12": [
+      1,
+      0,
+      44899
+    ],
+    "chargeicon/ui7": [
+      1,
+      0,
+      58863
+    ],
+    "chargeicon/ui9": [
+      1,
+      0,
+      71217
+    ],
+    "chargo": [
+      18,
+      0,
+      1185884
+    ],
+    "chargo/feiji_anyingjiu/spine": [
+      1,
+      2,
+      96067
+    ],
+    "chargo/feiji_bayinhejiu": [
+      3,
+      0,
+      83904
+    ],
+    "chargo/feiji_feitianjiche/spine": [
+      1,
+      2,
+      71079
+    ],
+    "chargo/feiji_gouwujiu/spine": [
+      1,
+      2,
+      64191
+    ],
+    "chargo/feiji_guaidaojiu/spine": [
+      1,
+      2,
+      110417
+    ],
+    "chargo/feiji_guanglunjiu/spine": [
+      1,
+      2,
+      149990
+    ],
+    "chargo/feiji_guiguaijiu/spine": [
+      1,
+      2,
+      50122
+    ],
+    "chargo/feiji_haochejiu/spine": [
+      1,
+      2,
+      30288
+    ],
+    "chargo/feiji_haorenlichade_m": [
+      1,
+      0,
+      32640
+    ],
+    "chargo/feiji_heguanjiu": [
+      2,
+      0,
+      58528
+    ],
+    "chargo/feiji_heibaiqihuangji/spine": [
+      1,
+      2,
+      42598
+    ],
+    "chargo/feiji_huahuanjiu_doa": [
+      4,
+      0,
+      202282
+    ],
+    "chargo/feiji_hujingjiu_doa": [
+      4,
+      0,
+      202282
+    ],
+    "chargo/feiji_lihewurenji/spine": [
+      1,
+      2,
+      48690
+    ],
+    "chargo/feiji_longzi/spine": [
+      1,
+      2,
+      78800
+    ],
+    "chargo/feiji_peiyangmin/spine": [
+      1,
+      2,
+      92596
+    ],
+    "chargo/feiji_qidianjiu_doa": [
+      4,
+      0,
+      199493
+    ],
+    "chargo/feiji_saichejiu/spine": [
+      1,
+      2,
+      115614
+    ],
+    "chargo/feiji_shoushuchuang/spine": [
+      1,
+      2,
+      45274
+    ],
+    "chargo/feiji_taiyangqiqiu/spine": [
+      1,
+      2,
+      129331
+    ],
+    "chargo/feiji_tianshichibangl": [
+      2,
+      0,
+      39989
+    ],
+    "chargo/feiji_tianshichibangl/spine": [
+      2,
+      2,
+      43891
+    ],
+    "chargo/feiji_tianshichibangm": [
+      2,
+      0,
+      40284
+    ],
+    "chargo/feiji_tianshichibangm/spine": [
+      2,
+      2,
+      44186
+    ],
+    "chargo/feiji_youlingjiu/spine": [
+      1,
+      2,
+      44793
+    ],
+    "chargo/feiji_zhubaojiu/spine": [
+      1,
+      2,
+      67647
+    ],
+    "chargo/fw190f8": [
+      1,
+      0,
+      34982
+    ],
+    "chargo/i15": [
+      1,
+      0,
+      26982
+    ],
+    "chargo/ta152cr14": [
+      1,
+      0,
+      34569
+    ],
+    "chargo/yak1": [
+      1,
+      0,
+      27551
+    ],
+    "chargo/yak3": [
+      1,
+      0,
+      33509
+    ],
+    "chargo/yak7": [
+      1,
+      0,
+      29018
+    ],
+    "clutter": [
+      112,
+      0,
+      88766886
+    ],
+    "clutter/blueprint_button": [
+      1,
+      0,
+      149274
+    ],
+    "clutter/encode_bg_1": [
+      1,
+      0,
+      1638586
+    ],
+    "clutter/fivea1": [
+      1,
+      0,
+      1538743
+    ],
+    "clutter/fivea2": [
+      1,
+      0,
+      899014
+    ],
+    "clutter/fivea4": [
+      1,
+      0,
+      827735
+    ],
+    "clutter/fivea5": [
+      1,
+      0,
+      864664
+    ],
+    "clutter/fivea7": [
+      1,
+      0,
+      972838
+    ],
+    "clutter/fivea8": [
+      1,
+      0,
+      995188
+    ],
+    "clutter/mainui_calibration_mellow": [
+      1,
+      0,
+      240103
+    ],
+    "clutter/minigame_music_help1": [
+      1,
+      0,
+      528756
+    ],
+    "clutter/minigame_music_help2": [
+      1,
+      0,
+      389356
+    ],
+    "clutter/technology_button": [
+      1,
+      0,
+      158614
+    ],
+    "combatuistyle": [
+      12,
+      0,
+      3677389
+    ],
+    "commanderhrz/aolafumiao": [
+      1,
+      0,
+      16344
+    ],
+    "commanderhrz/yalishandamiao": [
+      1,
+      0,
+      32927
+    ],
+    "commandericon/aolafumiao": [
+      1,
+      0,
+      26466
+    ],
+    "commandericon/yalishandamiao": [
+      1,
+      0,
+      39007
+    ],
+    "commanderskillicon": [
+      2,
+      0,
+      50619
+    ],
+    "commonbg": [
+      92,
+      0,
+      158859403
+    ],
+    "commonbg/bg_newyearfestival2023": [
+      1,
+      0,
+      2749222
+    ],
+    "coreactivityuitable": [
+      38,
+      0,
+      629403
+    ],
+    "coreactivityuitable/hurricanetreasurecoreactivityui_subtitle_1_text": [
+      1,
+      0,
+      6760
+    ],
+    "coreactivityuitable/rapidseasidecoreactivityui_subtitle_3_text": [
+      1,
+      0,
+      4442
+    ],
+    "coreactivityuitable/shadowcitycoreactivityui_subtitle_1_text": [
+      1,
+      0,
+      4425
+    ],
+    "coreactivityuitable/shadowcitycoreactivityui_subtitle_2_text": [
+      1,
+      0,
+      4946
+    ],
+    "coreactivityuitable/shadowcitycoreactivityui_subtitle_3_text": [
+      1,
+      0,
+      3521
+    ],
+    "coreactivityuitable/shadowcitycoreactivityui_subtitle_4_text": [
+      1,
+      0,
+      4156
+    ],
+    "coreactivityuitable/shadowcitycoreactivityui_subtitle_5_text": [
+      1,
+      0,
+      8737
+    ],
+    "coreactivityuitable/shadowcitycoreactivityui_subtitle_6_text": [
+      1,
+      0,
+      7743
+    ],
+    "coreactivityuitable/shiningmagiccoreactivityui_subtitle_1_text": [
+      1,
+      0,
+      7660
+    ],
+    "coreactivityuitable/shiningmagiccoreactivityui_subtitle_2_text": [
+      1,
+      0,
+      5684
+    ],
+    "coreactivityuitable/shiningmagiccoreactivityui_subtitle_3_text": [
+      1,
+      0,
+      3043
+    ],
+    "coreactivityuitable/shiningmagiccoreactivityui_subtitle_4_text": [
+      1,
+      0,
+      3928
+    ],
+    "coreactivityuitable/shiningmagiccoreactivityui_subtitle_5_text": [
+      1,
+      0,
+      2366
+    ],
+    "coreactivityuitable/shiningmagiccoreactivityui_subtitle_6_text": [
+      1,
+      0,
+      2826
+    ],
+    "coreactivityuitable/starscitycoreactivityui_subtitle_2_text": [
+      1,
+      0,
+      6137
+    ],
+    "coreactivityuitable/starscitycoreactivityui_subtitle_4_text": [
+      1,
+      0,
+      8294
+    ],
+    "coreactivityuitable/starscitycoreactivityui_subtitle_6_text": [
+      1,
+      0,
+      3971
+    ],
+    "coreactivityuitable/twopointfivecoreactivityui_subtitle_1_text": [
+      1,
+      0,
+      13655
+    ],
+    "coreactivityuitable/twopointfivecoreactivityui_subtitle_1_text_selected": [
+      1,
+      0,
+      17539
+    ],
+    "coreactivityuitable/twopointfivecoreactivityui_subtitle_2_text": [
+      1,
+      0,
+      5245
+    ],
+    "coreactivityuitable/twopointfivecoreactivityui_subtitle_2_text_selected": [
+      1,
+      0,
+      17021
+    ],
+    "coreactivityuitable/twopointfivecoreactivityui_subtitle_3_text": [
+      1,
+      0,
+      6387
+    ],
+    "coreactivityuitable/twopointfivecoreactivityui_subtitle_3_text_selected": [
+      1,
+      0,
+      17025
+    ],
+    "coreactivityuitable/twopointfivecoreactivityui_subtitle_4_text": [
+      1,
+      0,
+      5068
+    ],
+    "coreactivityuitable/twopointfivecoreactivityui_subtitle_4_text_selected": [
+      1,
+      0,
+      16810
+    ],
+    "coreactivityuitable/twopointfivecoreactivityui_subtitle_5_text": [
+      1,
+      0,
+      7342
+    ],
+    "coreactivityuitable/twopointfivecoreactivityui_subtitle_5_text_selected": [
+      1,
+      0,
+      17120
+    ],
+    "coreactivityuitable/windfogcorridorcoreactivityui_subtitle_1_text": [
+      1,
+      0,
+      6607
+    ],
+    "coreactivityuitable/windfogcorridorcoreactivityui_subtitle_3_text": [
+      1,
+      0,
+      8779
+    ],
+    "coreactivityuitable/windfogcorridorcoreactivityui_subtitle_4_text": [
+      1,
+      0,
+      4642
+    ],
+    "coreactivityuitable/windfogcorridorcoreactivityui_subtitle_5_text": [
+      1,
+      0,
+      7814
+    ],
+    "coreactivityuitable/windfogcorridorcoreactivityui_subtitle_6_text": [
+      1,
+      0,
+      4725
+    ],
+    "crusingwindow": [
+      5,
+      0,
+      9928780
+    ]
+  }
+}

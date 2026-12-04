@@ -1,0 +1,20 @@
+{
+  "schema": "azurlane.category/1",
+  "description": "音频：按来源服务器与题材分面列出的资源组",
+  "id": "audio",
+  "name_zh": "音频",
+  "name_en": "Audio",
+  "generated_at": "2026-12-04T08:47:00.301744+00:00",
+  "summary": {
+    "collections": 0,
+    "images": 0,
+    "data_files": 0,
+    "bytes": 0
+  },
+  "facets": {
+    "sources": [],
+    "subjects": [],
+    "derivations": []
+  },
+  "collections": []
+}

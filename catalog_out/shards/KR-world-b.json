@@ -1,0 +1,911 @@
+{
+  "schema": "azurlane.shard-index/2",
+  "description": "分片索引：collections 是分类后的资源组，folders 是紧凑的明细数组",
+  "client": "KR",
+  "shard": "world-b",
+  "server_version": "",
+  "generated_at": "2026-12-04T08:47:00.301744+00:00",
+  "facets": {
+    "content_type": [
+      {
+        "id": "icon",
+        "name_zh": "图标",
+        "name_en": "Icons",
+        "description": "装备、道具、技能、勋章、稀有度等功能性图标"
+      },
+      {
+        "id": "ui",
+        "name_zh": "界面图集",
+        "name_en": "UI atlases",
+        "description": "界面页面、按钮、边框、活动页，按 SpriteAtlas 切片"
+      },
+      {
+        "id": "background",
+        "name_zh": "背景",
+        "name_en": "Backgrounds",
+        "description": "加载、商店、活动、帮助等场景背景与横幅"
+      },
+      {
+        "id": "scene",
+        "name_zh": "场景与地图",
+        "name_en": "Scenes and maps",
+        "description": "关卡地图、大世界、战场元素、敌方单位"
+      },
+      {
+        "id": "other",
+        "name_zh": "其他",
+        "name_en": "Other",
+        "description": "预制体、字体、配置等无法归入上述类型的内容"
+      }
+    ],
+    "subject": [
+      {
+        "id": "map",
+        "name_zh": "关卡地图",
+        "name_en": "Maps"
+      },
+      {
+        "id": "system",
+        "name_zh": "系统界面",
+        "name_en": "System UI"
+      },
+      {
+        "id": "other",
+        "name_zh": "其他",
+        "name_en": "Other"
+      }
+    ],
+    "source": "KR"
+  },
+  "summary": {
+    "collections": 6,
+    "bundles": 146,
+    "images": 477,
+    "data_files": 12,
+    "bytes": 57587363
+  },
+  "collections": [
+    {
+      "directory": "newloading",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "新版加载图",
+      "name_en": "New loading screens",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 244,
+      "data_files": 0,
+      "bytes": 43998057,
+      "bundles": 9,
+      "example_folders": [
+        "loading_01",
+        "loading_02",
+        "loading_03"
+      ]
+    },
+    {
+      "directory": "auctionicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "拍卖行图标",
+      "name_en": "Auction icons",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 160,
+      "data_files": 0,
+      "bytes": 2673560,
+      "bundles": 121,
+      "example_folders": [
+        "auctionicon",
+        "1",
+        "10"
+      ]
+    },
+    {
+      "directory": "metaworldboss",
+      "content_type": "scene",
+      "subject": "map",
+      "name_zh": "META 世界",
+      "name_en": "META world",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 44,
+      "data_files": 0,
+      "bytes": 7667710,
+      "bundles": 4,
+      "example_folders": [
+        "970112",
+        "970211",
+        "970708"
+      ]
+    },
+    {
+      "directory": "chatframe",
+      "content_type": "ui",
+      "subject": "system",
+      "name_zh": "聊天气泡",
+      "name_en": "Chat frames",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 24,
+      "data_files": 12,
+      "bytes": 435225,
+      "bundles": 9,
+      "example_folders": [
+        "4th_pop",
+        "611_other",
+        "611_other/spine"
+      ]
+    },
+    {
+      "directory": "neweducatecommonbg",
+      "content_type": "other",
+      "subject": "other",
+      "name_zh": "neweducatecommonbg",
+      "name_en": "neweducatecommonbg",
+      "declared": "fallback",
+      "derivation": "source",
+      "images": 3,
+      "data_files": 0,
+      "bytes": 2806476,
+      "bundles": 1,
+      "example_folders": [
+        "neweducatecommonbg"
+      ]
+    },
+    {
+      "directory": "shopbanner_text",
+      "content_type": "background",
+      "subject": "system",
+      "name_zh": "商店横幅文字",
+      "name_en": "Shop banner text",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 6335,
+      "bundles": 2,
+      "example_folders": [
+        "activity",
+        "supply"
+      ]
+    }
+  ],
+  "folder_columns": [
+    "images",
+    "data_files",
+    "bytes"
+  ],
+  "folders": {
+    "auctionicon": [
+      40,
+      0,
+      486697
+    ],
+    "auctionicon/1": [
+      1,
+      0,
+      8416
+    ],
+    "auctionicon/10": [
+      1,
+      0,
+      10691
+    ],
+    "auctionicon/100": [
+      1,
+      0,
+      26897
+    ],
+    "auctionicon/101": [
+      1,
+      0,
+      26442
+    ],
+    "auctionicon/102": [
+      1,
+      0,
+      19377
+    ],
+    "auctionicon/103": [
+      1,
+      0,
+      14291
+    ],
+    "auctionicon/104": [
+      1,
+      0,
+      24925
+    ],
+    "auctionicon/105": [
+      1,
+      0,
+      30578
+    ],
+    "auctionicon/106": [
+      1,
+      0,
+      9622
+    ],
+    "auctionicon/107": [
+      1,
+      0,
+      7902
+    ],
+    "auctionicon/108": [
+      1,
+      0,
+      4750
+    ],
+    "auctionicon/109": [
+      1,
+      0,
+      7123
+    ],
+    "auctionicon/11": [
+      1,
+      0,
+      14387
+    ],
+    "auctionicon/110": [
+      1,
+      0,
+      13414
+    ],
+    "auctionicon/111": [
+      1,
+      0,
+      16768
+    ],
+    "auctionicon/112": [
+      1,
+      0,
+      14626
+    ],
+    "auctionicon/113": [
+      1,
+      0,
+      10544
+    ],
+    "auctionicon/114": [
+      1,
+      0,
+      9104
+    ],
+    "auctionicon/115": [
+      1,
+      0,
+      22108
+    ],
+    "auctionicon/116": [
+      1,
+      0,
+      25148
+    ],
+    "auctionicon/117": [
+      1,
+      0,
+      25025
+    ],
+    "auctionicon/118": [
+      1,
+      0,
+      21210
+    ],
+    "auctionicon/119": [
+      1,
+      0,
+      24231
+    ],
+    "auctionicon/12": [
+      1,
+      0,
+      15176
+    ],
+    "auctionicon/120": [
+      1,
+      0,
+      27419
+    ],
+    "auctionicon/13": [
+      1,
+      0,
+      9005
+    ],
+    "auctionicon/14": [
+      1,
+      0,
+      13912
+    ],
+    "auctionicon/15": [
+      1,
+      0,
+      24520
+    ],
+    "auctionicon/16": [
+      1,
+      0,
+      28422
+    ],
+    "auctionicon/17": [
+      1,
+      0,
+      19718
+    ],
+    "auctionicon/18": [
+      1,
+      0,
+      15740
+    ],
+    "auctionicon/19": [
+      1,
+      0,
+      22869
+    ],
+    "auctionicon/2": [
+      1,
+      0,
+      6910
+    ],
+    "auctionicon/20": [
+      1,
+      0,
+      19961
+    ],
+    "auctionicon/21": [
+      1,
+      0,
+      35529
+    ],
+    "auctionicon/22": [
+      1,
+      0,
+      20197
+    ],
+    "auctionicon/23": [
+      1,
+      0,
+      25625
+    ],
+    "auctionicon/24": [
+      1,
+      0,
+      27675
+    ],
+    "auctionicon/25": [
+      1,
+      0,
+      20425
+    ],
+    "auctionicon/26": [
+      1,
+      0,
+      21820
+    ],
+    "auctionicon/27": [
+      1,
+      0,
+      29635
+    ],
+    "auctionicon/28": [
+      1,
+      0,
+      25209
+    ],
+    "auctionicon/29": [
+      1,
+      0,
+      16046
+    ],
+    "auctionicon/3": [
+      1,
+      0,
+      10114
+    ],
+    "auctionicon/30": [
+      1,
+      0,
+      21405
+    ],
+    "auctionicon/31": [
+      1,
+      0,
+      35709
+    ],
+    "auctionicon/32": [
+      1,
+      0,
+      32544
+    ],
+    "auctionicon/33": [
+      1,
+      0,
+      34341
+    ],
+    "auctionicon/34": [
+      1,
+      0,
+      26205
+    ],
+    "auctionicon/35": [
+      1,
+      0,
+      26197
+    ],
+    "auctionicon/36": [
+      1,
+      0,
+      64048
+    ],
+    "auctionicon/37": [
+      1,
+      0,
+      68941
+    ],
+    "auctionicon/38": [
+      1,
+      0,
+      41697
+    ],
+    "auctionicon/39": [
+      1,
+      0,
+      54219
+    ],
+    "auctionicon/4": [
+      1,
+      0,
+      6366
+    ],
+    "auctionicon/40": [
+      1,
+      0,
+      41582
+    ],
+    "auctionicon/41": [
+      1,
+      0,
+      9931
+    ],
+    "auctionicon/42": [
+      1,
+      0,
+      7459
+    ],
+    "auctionicon/43": [
+      1,
+      0,
+      7103
+    ],
+    "auctionicon/44": [
+      1,
+      0,
+      3303
+    ],
+    "auctionicon/45": [
+      1,
+      0,
+      5460
+    ],
+    "auctionicon/46": [
+      1,
+      0,
+      12505
+    ],
+    "auctionicon/47": [
+      1,
+      0,
+      6170
+    ],
+    "auctionicon/48": [
+      1,
+      0,
+      8444
+    ],
+    "auctionicon/49": [
+      1,
+      0,
+      9844
+    ],
+    "auctionicon/5": [
+      1,
+      0,
+      6977
+    ],
+    "auctionicon/50": [
+      1,
+      0,
+      6939
+    ],
+    "auctionicon/51": [
+      1,
+      0,
+      10177
+    ],
+    "auctionicon/52": [
+      1,
+      0,
+      11614
+    ],
+    "auctionicon/53": [
+      1,
+      0,
+      8293
+    ],
+    "auctionicon/54": [
+      1,
+      0,
+      21166
+    ],
+    "auctionicon/55": [
+      1,
+      0,
+      10368
+    ],
+    "auctionicon/56": [
+      1,
+      0,
+      7483
+    ],
+    "auctionicon/57": [
+      1,
+      0,
+      11164
+    ],
+    "auctionicon/58": [
+      1,
+      0,
+      29319
+    ],
+    "auctionicon/59": [
+      1,
+      0,
+      21754
+    ],
+    "auctionicon/6": [
+      1,
+      0,
+      10497
+    ],
+    "auctionicon/60": [
+      1,
+      0,
+      37209
+    ],
+    "auctionicon/61": [
+      1,
+      0,
+      27636
+    ],
+    "auctionicon/62": [
+      1,
+      0,
+      24568
+    ],
+    "auctionicon/63": [
+      1,
+      0,
+      20328
+    ],
+    "auctionicon/64": [
+      1,
+      0,
+      7498
+    ],
+    "auctionicon/65": [
+      1,
+      0,
+      9588
+    ],
+    "auctionicon/66": [
+      1,
+      0,
+      8973
+    ],
+    "auctionicon/67": [
+      1,
+      0,
+      24690
+    ],
+    "auctionicon/68": [
+      1,
+      0,
+      20703
+    ],
+    "auctionicon/69": [
+      1,
+      0,
+      33066
+    ],
+    "auctionicon/7": [
+      1,
+      0,
+      7444
+    ],
+    "auctionicon/70": [
+      1,
+      0,
+      37738
+    ],
+    "auctionicon/71": [
+      1,
+      0,
+      7775
+    ],
+    "auctionicon/72": [
+      1,
+      0,
+      7323
+    ],
+    "auctionicon/73": [
+      1,
+      0,
+      9190
+    ],
+    "auctionicon/74": [
+      1,
+      0,
+      9638
+    ],
+    "auctionicon/75": [
+      1,
+      0,
+      10869
+    ],
+    "auctionicon/76": [
+      1,
+      0,
+      11970
+    ],
+    "auctionicon/77": [
+      1,
+      0,
+      16313
+    ],
+    "auctionicon/78": [
+      1,
+      0,
+      13005
+    ],
+    "auctionicon/79": [
+      1,
+      0,
+      30367
+    ],
+    "auctionicon/8": [
+      1,
+      0,
+      11783
+    ],
+    "auctionicon/80": [
+      1,
+      0,
+      24410
+    ],
+    "auctionicon/81": [
+      1,
+      0,
+      29814
+    ],
+    "auctionicon/82": [
+      1,
+      0,
+      21004
+    ],
+    "auctionicon/83": [
+      1,
+      0,
+      14142
+    ],
+    "auctionicon/84": [
+      1,
+      0,
+      17718
+    ],
+    "auctionicon/85": [
+      1,
+      0,
+      12738
+    ],
+    "auctionicon/86": [
+      1,
+      0,
+      7082
+    ],
+    "auctionicon/87": [
+      1,
+      0,
+      8969
+    ],
+    "auctionicon/88": [
+      1,
+      0,
+      18227
+    ],
+    "auctionicon/89": [
+      1,
+      0,
+      23947
+    ],
+    "auctionicon/9": [
+      1,
+      0,
+      7147
+    ],
+    "auctionicon/90": [
+      1,
+      0,
+      27689
+    ],
+    "auctionicon/91": [
+      1,
+      0,
+      8947
+    ],
+    "auctionicon/92": [
+      1,
+      0,
+      8809
+    ],
+    "auctionicon/93": [
+      1,
+      0,
+      5940
+    ],
+    "auctionicon/94": [
+      1,
+      0,
+      6530
+    ],
+    "auctionicon/95": [
+      1,
+      0,
+      11743
+    ],
+    "auctionicon/96": [
+      1,
+      0,
+      10266
+    ],
+    "auctionicon/97": [
+      1,
+      0,
+      6729
+    ],
+    "auctionicon/98": [
+      1,
+      0,
+      10566
+    ],
+    "auctionicon/99": [
+      1,
+      0,
+      14042
+    ],
+    "chatframe/4th_pop": [
+      10,
+      0,
+      41453
+    ],
+    "chatframe/611_other": [
+      1,
+      0,
+      16137
+    ],
+    "chatframe/611_other/spine": [
+      2,
+      2,
+      35816
+    ],
+    "chatframe/611_self": [
+      1,
+      0,
+      16137
+    ],
+    "chatframe/611_self/spine": [
+      2,
+      2,
+      35815
+    ],
+    "chatframe/612_other": [
+      1,
+      0,
+      49754
+    ],
+    "chatframe/612_other/spine": [
+      3,
+      4,
+      90718
+    ],
+    "chatframe/612_self": [
+      1,
+      0,
+      49754
+    ],
+    "chatframe/612_self/spine": [
+      3,
+      4,
+      99641
+    ],
+    "metaworldboss/970112": [
+      11,
+      0,
+      1755119
+    ],
+    "metaworldboss/970211": [
+      11,
+      0,
+      1961365
+    ],
+    "metaworldboss/970708": [
+      11,
+      0,
+      1961032
+    ],
+    "metaworldboss/970710": [
+      11,
+      0,
+      1990194
+    ],
+    "neweducatecommonbg": [
+      3,
+      0,
+      2806476
+    ],
+    "newloading/loading_01": [
+      27,
+      0,
+      4904766
+    ],
+    "newloading/loading_02": [
+      28,
+      0,
+      5942301
+    ],
+    "newloading/loading_03": [
+      27,
+      0,
+      5837620
+    ],
+    "newloading/loading_04": [
+      26,
+      0,
+      4569731
+    ],
+    "newloading/loading_05": [
+      27,
+      0,
+      5032912
+    ],
+    "newloading/loading_06": [
+      27,
+      0,
+      4589030
+    ],
+    "newloading/loading_07": [
+      28,
+      0,
+      4574535
+    ],
+    "newloading/loading_09": [
+      27,
+      0,
+      4375017
+    ],
+    "newloading/loading_10": [
+      27,
+      0,
+      4172145
+    ],
+    "shopbanner_text/activity": [
+      1,
+      0,
+      3367
+    ],
+    "shopbanner_text/supply": [
+      1,
+      0,
+      2968
+    ]
+  }
+}

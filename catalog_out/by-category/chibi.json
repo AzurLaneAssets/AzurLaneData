@@ -1,0 +1,123 @@
+{
+  "schema": "azurlane.category/1",
+  "description": "Q 版小人：按来源服务器与题材分面列出的资源组",
+  "id": "chibi",
+  "name_zh": "Q 版小人",
+  "name_en": "Chibi characters",
+  "generated_at": "2026-12-04T08:47:00.301744+00:00",
+  "summary": {
+    "collections": 4,
+    "images": 9996,
+    "data_files": 6626,
+    "bytes": 3419550170
+  },
+  "facets": {
+    "sources": [
+      "shared"
+    ],
+    "subjects": [
+      "dorm",
+      "event",
+      "ship"
+    ],
+    "derivations": [
+      "source"
+    ]
+  },
+  "collections": [
+    {
+      "directory": "char",
+      "content_type": "chibi",
+      "subject": "ship",
+      "name_zh": "Q 版战斗小人",
+      "name_en": "Chibi battle characters",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "shared",
+      "client": "CN",
+      "shards": [
+        "shared-char"
+      ],
+      "path": "shared/char/char",
+      "images": 9960,
+      "data_files": 6608,
+      "bytes": 3408541969,
+      "bundles": 6619,
+      "example_folders": [
+        "char",
+        "22/spine",
+        "22/spine/rendered"
+      ]
+    },
+    {
+      "directory": "feastchar",
+      "content_type": "chibi",
+      "subject": "event",
+      "name_zh": "宴会小人",
+      "name_en": "Feast characters",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "shared",
+      "client": "CN",
+      "shards": [
+        "shared-char"
+      ],
+      "path": "shared/char/feastchar",
+      "images": 21,
+      "data_files": 14,
+      "bytes": 9548356,
+      "bundles": 15,
+      "example_folders": [
+        "feastchar",
+        "afuleer/spine",
+        "afuleer/spine/rendered"
+      ]
+    },
+    {
+      "directory": "dorm3dchar",
+      "content_type": "chibi",
+      "subject": "dorm",
+      "name_zh": "宿舍 3D 小人",
+      "name_en": "Dorm 3D characters",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "shared",
+      "client": "CN",
+      "shards": [
+        "shared-char"
+      ],
+      "path": "shared/char/dorm3dchar",
+      "images": 8,
+      "data_files": 0,
+      "bytes": 192285,
+      "bundles": 1,
+      "example_folders": [
+        "dorm3dchar"
+      ]
+    },
+    {
+      "directory": "changeskin",
+      "content_type": "chibi",
+      "subject": "ship",
+      "name_zh": "换装小人",
+      "name_en": "Alternate skins",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "shared",
+      "client": "CN",
+      "shards": [
+        "shared-char"
+      ],
+      "path": "shared/char/changeskin",
+      "images": 7,
+      "data_files": 4,
+      "bytes": 1267560,
+      "bundles": 4,
+      "example_folders": [
+        "changeskin",
+        "changeasmr",
+        "jianwu3c/spine"
+      ]
+    }
+  ]
+}

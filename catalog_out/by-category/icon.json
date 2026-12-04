@@ -1,0 +1,3150 @@
+{
+  "schema": "azurlane.category/1",
+  "description": "图标：按来源服务器与题材分面列出的资源组",
+  "id": "icon",
+  "name_zh": "图标",
+  "name_en": "Icons",
+  "generated_at": "2026-12-04T08:47:00.301744+00:00",
+  "summary": {
+    "collections": 133,
+    "images": 42404,
+    "data_files": 1798,
+    "bytes": 2488667673
+  },
+  "facets": {
+    "sources": [
+      "CN",
+      "EN",
+      "JP",
+      "KR",
+      "TW"
+    ],
+    "subjects": [
+      "commander",
+      "dorm",
+      "equipment",
+      "event",
+      "ship",
+      "system"
+    ],
+    "derivations": [
+      "source"
+    ]
+  },
+  "collections": [
+    {
+      "directory": "item",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "道具图标",
+      "name_en": "Item icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/CN/item",
+      "images": 1871,
+      "data_files": 414,
+      "bytes": 68852807,
+      "bundles": 672,
+      "example_folders": [
+        "item",
+        "2b_slash/spine",
+        "2b_zhanji_all"
+      ]
+    },
+    {
+      "directory": "item",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "道具图标",
+      "name_en": "Item icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/JP/item",
+      "images": 1871,
+      "data_files": 414,
+      "bytes": 68845617,
+      "bundles": 673,
+      "example_folders": [
+        "item",
+        "2b_slash/spine",
+        "2b_zhanji_all"
+      ]
+    },
+    {
+      "directory": "item",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "道具图标",
+      "name_en": "Item icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/TW/item",
+      "images": 1869,
+      "data_files": 408,
+      "bytes": 68722817,
+      "bundles": 669,
+      "example_folders": [
+        "item",
+        "2b_slash/spine",
+        "2b_zhanji_all"
+      ]
+    },
+    {
+      "directory": "item",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "道具图标",
+      "name_en": "Item icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/EN/item",
+      "images": 1868,
+      "data_files": 416,
+      "bytes": 68725798,
+      "bundles": 671,
+      "example_folders": [
+        "item",
+        "2b_slash/spine",
+        "2b_zhanji_all"
+      ]
+    },
+    {
+      "directory": "skillicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "技能图标",
+      "name_en": "Skill icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/skillicon",
+      "images": 1866,
+      "data_files": 0,
+      "bytes": 51294620,
+      "bundles": 2,
+      "example_folders": [
+        "skillicon",
+        "15530"
+      ]
+    },
+    {
+      "directory": "skillicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "技能图标",
+      "name_en": "Skill icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/skillicon",
+      "images": 1866,
+      "data_files": 0,
+      "bytes": 51294615,
+      "bundles": 2,
+      "example_folders": [
+        "skillicon",
+        "15530"
+      ]
+    },
+    {
+      "directory": "skillicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "技能图标",
+      "name_en": "Skill icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/skillicon",
+      "images": 1866,
+      "data_files": 0,
+      "bytes": 51294583,
+      "bundles": 2,
+      "example_folders": [
+        "skillicon",
+        "15530"
+      ]
+    },
+    {
+      "directory": "skillicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "技能图标",
+      "name_en": "Skill icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/skillicon",
+      "images": 1866,
+      "data_files": 0,
+      "bytes": 51294583,
+      "bundles": 2,
+      "example_folders": [
+        "skillicon",
+        "15530"
+      ]
+    },
+    {
+      "directory": "equips",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "装备图标",
+      "name_en": "Equipment icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/equips",
+      "images": 1826,
+      "data_files": 0,
+      "bytes": 31923466,
+      "bundles": 1801,
+      "example_folders": [
+        "equips",
+        "1",
+        "1000"
+      ]
+    },
+    {
+      "directory": "equips",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "装备图标",
+      "name_en": "Equipment icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/equips",
+      "images": 1824,
+      "data_files": 0,
+      "bytes": 31930917,
+      "bundles": 1799,
+      "example_folders": [
+        "equips",
+        "1",
+        "1000"
+      ]
+    },
+    {
+      "directory": "equips",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "装备图标",
+      "name_en": "Equipment icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/equips",
+      "images": 1824,
+      "data_files": 0,
+      "bytes": 31900294,
+      "bundles": 1799,
+      "example_folders": [
+        "equips",
+        "1",
+        "1000"
+      ]
+    },
+    {
+      "directory": "equips",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "装备图标",
+      "name_en": "Equipment icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/equips",
+      "images": 1824,
+      "data_files": 0,
+      "bytes": 31826290,
+      "bundles": 1799,
+      "example_folders": [
+        "equips",
+        "1",
+        "1000"
+      ]
+    },
+    {
+      "directory": "props",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "场景道具",
+      "name_en": "Prop icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/props",
+      "images": 1638,
+      "data_files": 0,
+      "bytes": 41774659,
+      "bundles": 1455,
+      "example_folders": [
+        "props",
+        "100000",
+        "100001"
+      ]
+    },
+    {
+      "directory": "props",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "场景道具",
+      "name_en": "Prop icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/props",
+      "images": 1587,
+      "data_files": 0,
+      "bytes": 39185779,
+      "bundles": 1407,
+      "example_folders": [
+        "props",
+        "100000",
+        "100001"
+      ]
+    },
+    {
+      "directory": "props",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "场景道具",
+      "name_en": "Prop icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/props",
+      "images": 1571,
+      "data_files": 0,
+      "bytes": 38767439,
+      "bundles": 1390,
+      "example_folders": [
+        "props",
+        "100000",
+        "100001"
+      ]
+    },
+    {
+      "directory": "props",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "场景道具",
+      "name_en": "Prop icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/props",
+      "images": 1569,
+      "data_files": 0,
+      "bytes": 38746861,
+      "bundles": 1391,
+      "example_folders": [
+        "props",
+        "100000",
+        "100001"
+      ]
+    },
+    {
+      "directory": "item",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "道具图标",
+      "name_en": "Item icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "world-a"
+      ],
+      "path": "world/KR/item",
+      "images": 531,
+      "data_files": 146,
+      "bytes": 24869539,
+      "bundles": 176,
+      "example_folders": [
+        "item",
+        "2b_slash/spine",
+        "2b_zhanji_all"
+      ]
+    },
+    {
+      "directory": "activitymedal",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "活动勋章",
+      "name_en": "Event medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/activitymedal",
+      "images": 408,
+      "data_files": 0,
+      "bytes": 12578863,
+      "bundles": 61,
+      "example_folders": [
+        "activitymedal",
+        "5029502",
+        "5029502_l"
+      ]
+    },
+    {
+      "directory": "activitymedal",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "活动勋章",
+      "name_en": "Event medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/activitymedal",
+      "images": 408,
+      "data_files": 0,
+      "bytes": 12578863,
+      "bundles": 61,
+      "example_folders": [
+        "activitymedal",
+        "5029502",
+        "5029502_l"
+      ]
+    },
+    {
+      "directory": "activitymedal",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "活动勋章",
+      "name_en": "Event medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/activitymedal",
+      "images": 408,
+      "data_files": 0,
+      "bytes": 12578863,
+      "bundles": 61,
+      "example_folders": [
+        "activitymedal",
+        "5029502",
+        "5029502_l"
+      ]
+    },
+    {
+      "directory": "activitymedal",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "活动勋章",
+      "name_en": "Event medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/activitymedal",
+      "images": 408,
+      "data_files": 0,
+      "bytes": 12578863,
+      "bundles": 61,
+      "example_folders": [
+        "activitymedal",
+        "5029502",
+        "5029502_l"
+      ]
+    },
+    {
+      "directory": "metaship",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "META 舰图标",
+      "name_en": "META ship icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/metaship",
+      "images": 340,
+      "data_files": 0,
+      "bytes": 254048600,
+      "bundles": 162,
+      "example_folders": [
+        "metaship",
+        "970101_active",
+        "970101_disactive"
+      ]
+    },
+    {
+      "directory": "metaship",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "META 舰图标",
+      "name_en": "META ship icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/metaship",
+      "images": 339,
+      "data_files": 0,
+      "bytes": 254539397,
+      "bundles": 117,
+      "example_folders": [
+        "metaship",
+        "970101_active",
+        "970101_disactive"
+      ]
+    },
+    {
+      "directory": "metaship",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "META 舰图标",
+      "name_en": "META ship icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/metaship",
+      "images": 339,
+      "data_files": 0,
+      "bytes": 254252268,
+      "bundles": 118,
+      "example_folders": [
+        "metaship",
+        "970101_active",
+        "970101_disactive"
+      ]
+    },
+    {
+      "directory": "metaship",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "META 舰图标",
+      "name_en": "META ship icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/metaship",
+      "images": 339,
+      "data_files": 0,
+      "bytes": 254149535,
+      "bundles": 118,
+      "example_folders": [
+        "metaship",
+        "970101_active",
+        "970101_disactive"
+      ]
+    },
+    {
+      "directory": "metaship",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "META 舰图标",
+      "name_en": "META ship icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/metaship",
+      "images": 339,
+      "data_files": 0,
+      "bytes": 254094415,
+      "bundles": 168,
+      "example_folders": [
+        "metaship",
+        "970101_active",
+        "970101_disactive"
+      ]
+    },
+    {
+      "directory": "spweapon",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "特殊装备图标",
+      "name_en": "Special equipment icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/spweapon",
+      "images": 262,
+      "data_files": 0,
+      "bytes": 4361771,
+      "bundles": 240,
+      "example_folders": [
+        "spweapon",
+        "10020",
+        "10040"
+      ]
+    },
+    {
+      "directory": "spweapon",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "特殊装备图标",
+      "name_en": "Special equipment icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/spweapon",
+      "images": 262,
+      "data_files": 0,
+      "bytes": 4361761,
+      "bundles": 240,
+      "example_folders": [
+        "spweapon",
+        "10020",
+        "10040"
+      ]
+    },
+    {
+      "directory": "spweapon",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "特殊装备图标",
+      "name_en": "Special equipment icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/spweapon",
+      "images": 262,
+      "data_files": 0,
+      "bytes": 4361689,
+      "bundles": 240,
+      "example_folders": [
+        "spweapon",
+        "10020",
+        "10040"
+      ]
+    },
+    {
+      "directory": "spweapon",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "特殊装备图标",
+      "name_en": "Special equipment icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/spweapon",
+      "images": 262,
+      "data_files": 0,
+      "bytes": 4361644,
+      "bundles": 240,
+      "example_folders": [
+        "spweapon",
+        "10020",
+        "10040"
+      ]
+    },
+    {
+      "directory": "chargeicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "体力图标",
+      "name_en": "Charge icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/chargeicon",
+      "images": 261,
+      "data_files": 0,
+      "bytes": 17466733,
+      "bundles": 246,
+      "example_folders": [
+        "chargeicon",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "directory": "strategyicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "战术图标",
+      "name_en": "Strategy icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/strategyicon",
+      "images": 241,
+      "data_files": 0,
+      "bytes": 4467166,
+      "bundles": 23,
+      "example_folders": [
+        "strategyicon",
+        "200079",
+        "200080"
+      ]
+    },
+    {
+      "directory": "strategyicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "战术图标",
+      "name_en": "Strategy icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/strategyicon",
+      "images": 240,
+      "data_files": 0,
+      "bytes": 4456006,
+      "bundles": 22,
+      "example_folders": [
+        "strategyicon",
+        "200079",
+        "200080"
+      ]
+    },
+    {
+      "directory": "strategyicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "战术图标",
+      "name_en": "Strategy icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/strategyicon",
+      "images": 240,
+      "data_files": 0,
+      "bytes": 4456006,
+      "bundles": 22,
+      "example_folders": [
+        "strategyicon",
+        "200079",
+        "200080"
+      ]
+    },
+    {
+      "directory": "strategyicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "战术图标",
+      "name_en": "Strategy icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/strategyicon",
+      "images": 240,
+      "data_files": 0,
+      "bytes": 4388435,
+      "bundles": 22,
+      "example_folders": [
+        "strategyicon",
+        "200079",
+        "200080"
+      ]
+    },
+    {
+      "directory": "chargeicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "体力图标",
+      "name_en": "Charge icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/chargeicon",
+      "images": 210,
+      "data_files": 0,
+      "bytes": 12787517,
+      "bundles": 197,
+      "example_folders": [
+        "chargeicon",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "directory": "chargeicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "体力图标",
+      "name_en": "Charge icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/chargeicon",
+      "images": 204,
+      "data_files": 0,
+      "bytes": 12447291,
+      "bundles": 191,
+      "example_folders": [
+        "chargeicon",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "directory": "chargeicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "体力图标",
+      "name_en": "Charge icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/chargeicon",
+      "images": 204,
+      "data_files": 0,
+      "bytes": 12374970,
+      "bundles": 191,
+      "example_folders": [
+        "chargeicon",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "directory": "equips",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "装备图标",
+      "name_en": "Equipment icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/equips",
+      "images": 203,
+      "data_files": 0,
+      "bytes": 3343975,
+      "bundles": 202,
+      "example_folders": [
+        "equips",
+        "101604",
+        "101605"
+      ]
+    },
+    {
+      "directory": "aircrafticon",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "舰载机图标",
+      "name_en": "Aircraft icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/aircrafticon",
+      "images": 201,
+      "data_files": 0,
+      "bytes": 1009707,
+      "bundles": 114,
+      "example_folders": [
+        "aircrafticon",
+        "97jiangong",
+        "97jiangong1"
+      ]
+    },
+    {
+      "directory": "aircrafticon",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "舰载机图标",
+      "name_en": "Aircraft icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/aircrafticon",
+      "images": 201,
+      "data_files": 0,
+      "bytes": 1009135,
+      "bundles": 114,
+      "example_folders": [
+        "aircrafticon",
+        "97jiangong",
+        "97jiangong1"
+      ]
+    },
+    {
+      "directory": "aircrafticon",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "舰载机图标",
+      "name_en": "Aircraft icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/aircrafticon",
+      "images": 201,
+      "data_files": 0,
+      "bytes": 1009135,
+      "bundles": 114,
+      "example_folders": [
+        "aircrafticon",
+        "97jiangong",
+        "97jiangong1"
+      ]
+    },
+    {
+      "directory": "aircrafticon",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "舰载机图标",
+      "name_en": "Aircraft icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/aircrafticon",
+      "images": 201,
+      "data_files": 0,
+      "bytes": 1009135,
+      "bundles": 114,
+      "example_folders": [
+        "aircrafticon",
+        "97jiangong",
+        "97jiangong1"
+      ]
+    },
+    {
+      "directory": "medal",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章",
+      "name_en": "Medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/medal",
+      "images": 188,
+      "data_files": 0,
+      "bytes": 17719243,
+      "bundles": 164,
+      "example_folders": [
+        "medal",
+        "1011",
+        "1012"
+      ]
+    },
+    {
+      "directory": "medal",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章",
+      "name_en": "Medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/medal",
+      "images": 188,
+      "data_files": 0,
+      "bytes": 17698805,
+      "bundles": 155,
+      "example_folders": [
+        "medal",
+        "1011",
+        "1012"
+      ]
+    },
+    {
+      "directory": "medal",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章",
+      "name_en": "Medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/medal",
+      "images": 188,
+      "data_files": 0,
+      "bytes": 17688397,
+      "bundles": 163,
+      "example_folders": [
+        "medal",
+        "1011",
+        "1012"
+      ]
+    },
+    {
+      "directory": "medal",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章",
+      "name_en": "Medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/medal",
+      "images": 188,
+      "data_files": 0,
+      "bytes": 17566600,
+      "bundles": 167,
+      "example_folders": [
+        "medal",
+        "1011",
+        "1012"
+      ]
+    },
+    {
+      "directory": "educateprops",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "学院道具",
+      "name_en": "Training props",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/educateprops",
+      "images": 165,
+      "data_files": 0,
+      "bytes": 4514928,
+      "bundles": 88,
+      "example_folders": [
+        "educateprops",
+        "1",
+        "10001"
+      ]
+    },
+    {
+      "directory": "educateprops",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "学院道具",
+      "name_en": "Training props",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/educateprops",
+      "images": 165,
+      "data_files": 0,
+      "bytes": 4514928,
+      "bundles": 88,
+      "example_folders": [
+        "educateprops",
+        "1",
+        "10001"
+      ]
+    },
+    {
+      "directory": "educateprops",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "学院道具",
+      "name_en": "Training props",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/educateprops",
+      "images": 165,
+      "data_files": 0,
+      "bytes": 4514928,
+      "bundles": 88,
+      "example_folders": [
+        "educateprops",
+        "1",
+        "10001"
+      ]
+    },
+    {
+      "directory": "educateprops",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "学院道具",
+      "name_en": "Training props",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/educateprops",
+      "images": 165,
+      "data_files": 0,
+      "bytes": 4514928,
+      "bundles": 88,
+      "example_folders": [
+        "educateprops",
+        "1",
+        "10001"
+      ]
+    },
+    {
+      "directory": "boxprefab",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "补给箱",
+      "name_en": "Supply boxes",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/boxprefab",
+      "images": 163,
+      "data_files": 0,
+      "bytes": 5129672,
+      "bundles": 76,
+      "example_folders": [
+        "boxprefab",
+        "bingshan1",
+        "bossicon"
+      ]
+    },
+    {
+      "directory": "boxprefab",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "补给箱",
+      "name_en": "Supply boxes",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/boxprefab",
+      "images": 163,
+      "data_files": 0,
+      "bytes": 5129672,
+      "bundles": 76,
+      "example_folders": [
+        "boxprefab",
+        "bingshan1",
+        "bossicon"
+      ]
+    },
+    {
+      "directory": "boxprefab",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "补给箱",
+      "name_en": "Supply boxes",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/boxprefab",
+      "images": 163,
+      "data_files": 0,
+      "bytes": 5129672,
+      "bundles": 76,
+      "example_folders": [
+        "boxprefab",
+        "bingshan1",
+        "bossicon"
+      ]
+    },
+    {
+      "directory": "boxprefab",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "补给箱",
+      "name_en": "Supply boxes",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/boxprefab",
+      "images": 163,
+      "data_files": 0,
+      "bytes": 5129672,
+      "bundles": 76,
+      "example_folders": [
+        "boxprefab",
+        "bingshan1",
+        "bossicon"
+      ]
+    },
+    {
+      "directory": "auctionicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "拍卖行图标",
+      "name_en": "Auction icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/CN/auctionicon",
+      "images": 160,
+      "data_files": 0,
+      "bytes": 2673560,
+      "bundles": 121,
+      "example_folders": [
+        "auctionicon",
+        "1",
+        "10"
+      ]
+    },
+    {
+      "directory": "auctionicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "拍卖行图标",
+      "name_en": "Auction icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/EN/auctionicon",
+      "images": 160,
+      "data_files": 0,
+      "bytes": 2673560,
+      "bundles": 121,
+      "example_folders": [
+        "auctionicon",
+        "1",
+        "10"
+      ]
+    },
+    {
+      "directory": "auctionicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "拍卖行图标",
+      "name_en": "Auction icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/JP/auctionicon",
+      "images": 160,
+      "data_files": 0,
+      "bytes": 2673560,
+      "bundles": 121,
+      "example_folders": [
+        "auctionicon",
+        "1",
+        "10"
+      ]
+    },
+    {
+      "directory": "auctionicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "拍卖行图标",
+      "name_en": "Auction icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/KR/auctionicon",
+      "images": 160,
+      "data_files": 0,
+      "bytes": 2673560,
+      "bundles": 121,
+      "example_folders": [
+        "auctionicon",
+        "1",
+        "10"
+      ]
+    },
+    {
+      "directory": "auctionicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "拍卖行图标",
+      "name_en": "Auction icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/TW/auctionicon",
+      "images": 160,
+      "data_files": 0,
+      "bytes": 2673560,
+      "bundles": 121,
+      "example_folders": [
+        "auctionicon",
+        "1",
+        "10"
+      ]
+    },
+    {
+      "directory": "props",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "场景道具",
+      "name_en": "Prop icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/props",
+      "images": 158,
+      "data_files": 0,
+      "bytes": 3228416,
+      "bundles": 147,
+      "example_folders": [
+        "props",
+        "100101",
+        "100102"
+      ]
+    },
+    {
+      "directory": "activitymedal",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "活动勋章",
+      "name_en": "Event medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/activitymedal",
+      "images": 154,
+      "data_files": 0,
+      "bytes": 5148056,
+      "bundles": 47,
+      "example_folders": [
+        "activitymedal",
+        "5048201",
+        "5048201_l"
+      ]
+    },
+    {
+      "directory": "skillicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "技能图标",
+      "name_en": "Skill icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/skillicon",
+      "images": 151,
+      "data_files": 0,
+      "bytes": 4136501,
+      "bundles": 1,
+      "example_folders": [
+        "skillicon"
+      ]
+    },
+    {
+      "directory": "dorm3dicon",
+      "content_type": "icon",
+      "subject": "dorm",
+      "name_zh": "宿舍图标",
+      "name_en": "Dorm icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/dorm3dicon",
+      "images": 138,
+      "data_files": 0,
+      "bytes": 3339958,
+      "bundles": 113,
+      "example_folders": [
+        "dorm3dicon",
+        "3ddrom_aijier_commonfurniture1",
+        "3ddrom_aijier_commonfurniture2"
+      ]
+    },
+    {
+      "directory": "dorm3dicon",
+      "content_type": "icon",
+      "subject": "dorm",
+      "name_zh": "宿舍图标",
+      "name_en": "Dorm icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/dorm3dicon",
+      "images": 138,
+      "data_files": 0,
+      "bytes": 3339958,
+      "bundles": 113,
+      "example_folders": [
+        "dorm3dicon",
+        "3ddrom_aijier_commonfurniture1",
+        "3ddrom_aijier_commonfurniture2"
+      ]
+    },
+    {
+      "directory": "dorm3dicon",
+      "content_type": "icon",
+      "subject": "dorm",
+      "name_zh": "宿舍图标",
+      "name_en": "Dorm icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/dorm3dicon",
+      "images": 138,
+      "data_files": 0,
+      "bytes": 3339958,
+      "bundles": 113,
+      "example_folders": [
+        "dorm3dicon",
+        "3ddrom_aijier_commonfurniture1",
+        "3ddrom_aijier_commonfurniture2"
+      ]
+    },
+    {
+      "directory": "dorm3dicon",
+      "content_type": "icon",
+      "subject": "dorm",
+      "name_zh": "宿舍图标",
+      "name_en": "Dorm icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/dorm3dicon",
+      "images": 138,
+      "data_files": 0,
+      "bytes": 3339958,
+      "bundles": 113,
+      "example_folders": [
+        "dorm3dicon",
+        "3ddrom_aijier_commonfurniture1",
+        "3ddrom_aijier_commonfurniture2"
+      ]
+    },
+    {
+      "directory": "commandertalenticon",
+      "content_type": "icon",
+      "subject": "commander",
+      "name_zh": "指挥喵天赋图标",
+      "name_en": "Meowfficer talents",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/commandertalenticon",
+      "images": 106,
+      "data_files": 0,
+      "bytes": 1370718,
+      "bundles": 1,
+      "example_folders": [
+        "commandertalenticon"
+      ]
+    },
+    {
+      "directory": "commandertalenticon",
+      "content_type": "icon",
+      "subject": "commander",
+      "name_zh": "指挥喵天赋图标",
+      "name_en": "Meowfficer talents",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/commandertalenticon",
+      "images": 106,
+      "data_files": 0,
+      "bytes": 1370718,
+      "bundles": 1,
+      "example_folders": [
+        "commandertalenticon"
+      ]
+    },
+    {
+      "directory": "commandertalenticon",
+      "content_type": "icon",
+      "subject": "commander",
+      "name_zh": "指挥喵天赋图标",
+      "name_en": "Meowfficer talents",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/commandertalenticon",
+      "images": 106,
+      "data_files": 0,
+      "bytes": 1370718,
+      "bundles": 1,
+      "example_folders": [
+        "commandertalenticon"
+      ]
+    },
+    {
+      "directory": "commandertalenticon",
+      "content_type": "icon",
+      "subject": "commander",
+      "name_zh": "指挥喵天赋图标",
+      "name_en": "Meowfficer talents",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/commandertalenticon",
+      "images": 106,
+      "data_files": 0,
+      "bytes": 1370718,
+      "bundles": 1,
+      "example_folders": [
+        "commandertalenticon"
+      ]
+    },
+    {
+      "directory": "tecfateskillicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "科技技能图标",
+      "name_en": "Tech skill icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/tecfateskillicon",
+      "images": 78,
+      "data_files": 0,
+      "bytes": 430186,
+      "bundles": 59,
+      "example_folders": [
+        "tecfateskillicon",
+        "skill_180000",
+        "skill_18010"
+      ]
+    },
+    {
+      "directory": "tecfateskillicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "科技技能图标",
+      "name_en": "Tech skill icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/tecfateskillicon",
+      "images": 78,
+      "data_files": 0,
+      "bytes": 430186,
+      "bundles": 59,
+      "example_folders": [
+        "tecfateskillicon",
+        "skill_180000",
+        "skill_18010"
+      ]
+    },
+    {
+      "directory": "tecfateskillicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "科技技能图标",
+      "name_en": "Tech skill icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/tecfateskillicon",
+      "images": 78,
+      "data_files": 0,
+      "bytes": 430181,
+      "bundles": 59,
+      "example_folders": [
+        "tecfateskillicon",
+        "skill_180000",
+        "skill_18010"
+      ]
+    },
+    {
+      "directory": "tecfateskillicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "科技技能图标",
+      "name_en": "Tech skill icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/tecfateskillicon",
+      "images": 78,
+      "data_files": 0,
+      "bytes": 430181,
+      "bundles": 59,
+      "example_folders": [
+        "tecfateskillicon",
+        "skill_180000",
+        "skill_18010"
+      ]
+    },
+    {
+      "directory": "technologyshipicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "科技舰图标",
+      "name_en": "Technology ship icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/technologyshipicon",
+      "images": 61,
+      "data_files": 0,
+      "bytes": 5593220,
+      "bundles": 27,
+      "example_folders": [
+        "technologyshipicon",
+        "battle_1",
+        "battle_2"
+      ]
+    },
+    {
+      "directory": "technologyshipicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "科技舰图标",
+      "name_en": "Technology ship icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/technologyshipicon",
+      "images": 61,
+      "data_files": 0,
+      "bytes": 5593220,
+      "bundles": 27,
+      "example_folders": [
+        "technologyshipicon",
+        "battle_1",
+        "battle_2"
+      ]
+    },
+    {
+      "directory": "technologyshipicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "科技舰图标",
+      "name_en": "Technology ship icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/technologyshipicon",
+      "images": 61,
+      "data_files": 0,
+      "bytes": 5593220,
+      "bundles": 27,
+      "example_folders": [
+        "technologyshipicon",
+        "battle_1",
+        "battle_2"
+      ]
+    },
+    {
+      "directory": "technologyshipicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "科技舰图标",
+      "name_en": "Technology ship icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/technologyshipicon",
+      "images": 61,
+      "data_files": 0,
+      "bytes": 5593220,
+      "bundles": 27,
+      "example_folders": [
+        "technologyshipicon",
+        "battle_1",
+        "battle_2"
+      ]
+    },
+    {
+      "directory": "shipdesignicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "舰船图纸图标",
+      "name_en": "Ship blueprint icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/shipdesignicon",
+      "images": 56,
+      "data_files": 0,
+      "bytes": 2883931,
+      "bundles": 9,
+      "example_folders": [
+        "shipdesignicon",
+        "aijier",
+        "empty"
+      ]
+    },
+    {
+      "directory": "shipdesignicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "舰船图纸图标",
+      "name_en": "Ship blueprint icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/shipdesignicon",
+      "images": 51,
+      "data_files": 0,
+      "bytes": 2655701,
+      "bundles": 9,
+      "example_folders": [
+        "shipdesignicon",
+        "aijier",
+        "empty"
+      ]
+    },
+    {
+      "directory": "shipdesignicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "舰船图纸图标",
+      "name_en": "Ship blueprint icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/shipdesignicon",
+      "images": 51,
+      "data_files": 0,
+      "bytes": 2655701,
+      "bundles": 9,
+      "example_folders": [
+        "shipdesignicon",
+        "aijier",
+        "empty"
+      ]
+    },
+    {
+      "directory": "shipdesignicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "舰船图纸图标",
+      "name_en": "Ship blueprint icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/shipdesignicon",
+      "images": 51,
+      "data_files": 0,
+      "bytes": 2655701,
+      "bundles": 9,
+      "example_folders": [
+        "shipdesignicon",
+        "aijier",
+        "empty"
+      ]
+    },
+    {
+      "directory": "spweapon",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "特殊装备图标",
+      "name_en": "Special equipment icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/spweapon",
+      "images": 42,
+      "data_files": 0,
+      "bytes": 560800,
+      "bundles": 41,
+      "example_folders": [
+        "spweapon",
+        "15060",
+        "15080"
+      ]
+    },
+    {
+      "directory": "dorm3dicon",
+      "content_type": "icon",
+      "subject": "dorm",
+      "name_zh": "宿舍图标",
+      "name_en": "Dorm icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/dorm3dicon",
+      "images": 36,
+      "data_files": 0,
+      "bytes": 960379,
+      "bundles": 31,
+      "example_folders": [
+        "dorm3dicon",
+        "3ddrom_aijier_premiumfurniture2",
+        "3ddrom_aijier_premiumfurniture3"
+      ]
+    },
+    {
+      "directory": "lovelettermedal",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "情书勋章",
+      "name_en": "Love letter medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/CN/lovelettermedal",
+      "images": 35,
+      "data_files": 0,
+      "bytes": 821988,
+      "bundles": 7,
+      "example_folders": [
+        "default_0",
+        "default_1",
+        "default_2"
+      ]
+    },
+    {
+      "directory": "lovelettermedal",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "情书勋章",
+      "name_en": "Love letter medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/EN/lovelettermedal",
+      "images": 35,
+      "data_files": 0,
+      "bytes": 821988,
+      "bundles": 7,
+      "example_folders": [
+        "default_0",
+        "default_1",
+        "default_2"
+      ]
+    },
+    {
+      "directory": "lovelettermedal",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "情书勋章",
+      "name_en": "Love letter medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/JP/lovelettermedal",
+      "images": 35,
+      "data_files": 0,
+      "bytes": 821988,
+      "bundles": 7,
+      "example_folders": [
+        "default_0",
+        "default_1",
+        "default_2"
+      ]
+    },
+    {
+      "directory": "lovelettermedal",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "情书勋章",
+      "name_en": "Love letter medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/TW/lovelettermedal",
+      "images": 35,
+      "data_files": 0,
+      "bytes": 821988,
+      "bundles": 7,
+      "example_folders": [
+        "default_0",
+        "default_1",
+        "default_2"
+      ]
+    },
+    {
+      "directory": "commanderskillicon",
+      "content_type": "icon",
+      "subject": "commander",
+      "name_zh": "指挥喵技能图标",
+      "name_en": "Meowfficer skills",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/CN/commanderskillicon",
+      "images": 32,
+      "data_files": 0,
+      "bytes": 714822,
+      "bundles": 1,
+      "example_folders": [
+        "commanderskillicon"
+      ]
+    },
+    {
+      "directory": "commanderskillicon",
+      "content_type": "icon",
+      "subject": "commander",
+      "name_zh": "指挥喵技能图标",
+      "name_en": "Meowfficer skills",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/EN/commanderskillicon",
+      "images": 32,
+      "data_files": 0,
+      "bytes": 714822,
+      "bundles": 1,
+      "example_folders": [
+        "commanderskillicon"
+      ]
+    },
+    {
+      "directory": "commanderskillicon",
+      "content_type": "icon",
+      "subject": "commander",
+      "name_zh": "指挥喵技能图标",
+      "name_en": "Meowfficer skills",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/JP/commanderskillicon",
+      "images": 32,
+      "data_files": 0,
+      "bytes": 714822,
+      "bundles": 1,
+      "example_folders": [
+        "commanderskillicon"
+      ]
+    },
+    {
+      "directory": "commanderskillicon",
+      "content_type": "icon",
+      "subject": "commander",
+      "name_zh": "指挥喵技能图标",
+      "name_en": "Meowfficer skills",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/TW/commanderskillicon",
+      "images": 32,
+      "data_files": 0,
+      "bytes": 714822,
+      "bundles": 1,
+      "example_folders": [
+        "commanderskillicon"
+      ]
+    },
+    {
+      "directory": "medal",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章",
+      "name_en": "Medals",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/medal",
+      "images": 30,
+      "data_files": 0,
+      "bytes": 2695544,
+      "bundles": 27,
+      "example_folders": [
+        "medal",
+        "9151",
+        "9161"
+      ]
+    },
+    {
+      "directory": "medalalbum",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章册",
+      "name_en": "Medal album",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/medalalbum",
+      "images": 26,
+      "data_files": 0,
+      "bytes": 3727260,
+      "bundles": 1,
+      "example_folders": [
+        "medalalbum"
+      ]
+    },
+    {
+      "directory": "medalalbum",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章册",
+      "name_en": "Medal album",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/medalalbum",
+      "images": 26,
+      "data_files": 0,
+      "bytes": 3724986,
+      "bundles": 1,
+      "example_folders": [
+        "medalalbum"
+      ]
+    },
+    {
+      "directory": "medalalbum",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章册",
+      "name_en": "Medal album",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/medalalbum",
+      "images": 26,
+      "data_files": 0,
+      "bytes": 3717046,
+      "bundles": 1,
+      "example_folders": [
+        "medalalbum"
+      ]
+    },
+    {
+      "directory": "medalalbum",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章册",
+      "name_en": "Medal album",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/medalalbum",
+      "images": 26,
+      "data_files": 0,
+      "bytes": 3701082,
+      "bundles": 1,
+      "example_folders": [
+        "medalalbum"
+      ]
+    },
+    {
+      "directory": "chargeicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "体力图标",
+      "name_en": "Charge icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/chargeicon",
+      "images": 24,
+      "data_files": 0,
+      "bytes": 1475759,
+      "bundles": 23,
+      "example_folders": [
+        "chargeicon",
+        "battlepass_winter_1",
+        "fengfanv4_day1"
+      ]
+    },
+    {
+      "directory": "gamehallicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "游戏大厅图标",
+      "name_en": "Game hall icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/CN/gamehallicon",
+      "images": 23,
+      "data_files": 0,
+      "bytes": 6419712,
+      "bundles": 1,
+      "example_folders": [
+        "gamehallicon"
+      ]
+    },
+    {
+      "directory": "gamehallicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "游戏大厅图标",
+      "name_en": "Game hall icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/JP/gamehallicon",
+      "images": 23,
+      "data_files": 0,
+      "bytes": 6417595,
+      "bundles": 1,
+      "example_folders": [
+        "gamehallicon"
+      ]
+    },
+    {
+      "directory": "gamehallicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "游戏大厅图标",
+      "name_en": "Game hall icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/TW/gamehallicon",
+      "images": 23,
+      "data_files": 0,
+      "bytes": 6411701,
+      "bundles": 1,
+      "example_folders": [
+        "gamehallicon"
+      ]
+    },
+    {
+      "directory": "gamehallicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "游戏大厅图标",
+      "name_en": "Game hall icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/EN/gamehallicon",
+      "images": 23,
+      "data_files": 0,
+      "bytes": 6268379,
+      "bundles": 1,
+      "example_folders": [
+        "gamehallicon"
+      ]
+    },
+    {
+      "directory": "holidayicon",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "节日图标",
+      "name_en": "Holiday icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/holidayicon",
+      "images": 23,
+      "data_files": 0,
+      "bytes": 4704082,
+      "bundles": 1,
+      "example_folders": [
+        "holidayicon"
+      ]
+    },
+    {
+      "directory": "holidayicon",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "节日图标",
+      "name_en": "Holiday icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/holidayicon",
+      "images": 23,
+      "data_files": 0,
+      "bytes": 4704082,
+      "bundles": 1,
+      "example_folders": [
+        "holidayicon"
+      ]
+    },
+    {
+      "directory": "holidayicon",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "节日图标",
+      "name_en": "Holiday icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/holidayicon",
+      "images": 23,
+      "data_files": 0,
+      "bytes": 4704082,
+      "bundles": 1,
+      "example_folders": [
+        "holidayicon"
+      ]
+    },
+    {
+      "directory": "holidayicon",
+      "content_type": "icon",
+      "subject": "event",
+      "name_zh": "节日图标",
+      "name_en": "Holiday icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/holidayicon",
+      "images": 23,
+      "data_files": 0,
+      "bytes": 4704082,
+      "bundles": 1,
+      "example_folders": [
+        "holidayicon"
+      ]
+    },
+    {
+      "directory": "shiprarity",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "稀有度底框",
+      "name_en": "Rarity frames",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/shiprarity",
+      "images": 22,
+      "data_files": 0,
+      "bytes": 1436830,
+      "bundles": 20,
+      "example_folders": [
+        "shiprarity",
+        "05m",
+        "05s"
+      ]
+    },
+    {
+      "directory": "shiprarity",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "稀有度底框",
+      "name_en": "Rarity frames",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/shiprarity",
+      "images": 22,
+      "data_files": 0,
+      "bytes": 1155788,
+      "bundles": 11,
+      "example_folders": [
+        "shiprarity",
+        "05s",
+        "06s"
+      ]
+    },
+    {
+      "directory": "shiprarity",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "稀有度底框",
+      "name_en": "Rarity frames",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/shiprarity",
+      "images": 22,
+      "data_files": 0,
+      "bytes": 1150581,
+      "bundles": 14,
+      "example_folders": [
+        "shiprarity",
+        "05s",
+        "06m"
+      ]
+    },
+    {
+      "directory": "shiprarity",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "稀有度底框",
+      "name_en": "Rarity frames",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/shiprarity",
+      "images": 22,
+      "data_files": 0,
+      "bytes": 1086875,
+      "bundles": 11,
+      "example_folders": [
+        "shiprarity",
+        "05s",
+        "06s"
+      ]
+    },
+    {
+      "directory": "numbericon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "数字图标",
+      "name_en": "Number glyphs",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/TW/numbericon",
+      "images": 21,
+      "data_files": 0,
+      "bytes": 56897,
+      "bundles": 21,
+      "example_folders": [
+        "t1/1",
+        "t1/10",
+        "t1/2"
+      ]
+    },
+    {
+      "directory": "xunzhang",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章（其他）",
+      "name_en": "Medals (alt)",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/xunzhang",
+      "images": 18,
+      "data_files": 0,
+      "bytes": 2161725,
+      "bundles": 1,
+      "example_folders": [
+        "xunzhang"
+      ]
+    },
+    {
+      "directory": "xunzhang",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章（其他）",
+      "name_en": "Medals (alt)",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/xunzhang",
+      "images": 18,
+      "data_files": 0,
+      "bytes": 2161725,
+      "bundles": 1,
+      "example_folders": [
+        "xunzhang"
+      ]
+    },
+    {
+      "directory": "xunzhang",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章（其他）",
+      "name_en": "Medals (alt)",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/xunzhang",
+      "images": 18,
+      "data_files": 0,
+      "bytes": 2161725,
+      "bundles": 1,
+      "example_folders": [
+        "xunzhang"
+      ]
+    },
+    {
+      "directory": "xunzhang",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章（其他）",
+      "name_en": "Medals (alt)",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/xunzhang",
+      "images": 18,
+      "data_files": 0,
+      "bytes": 2161725,
+      "bundles": 1,
+      "example_folders": [
+        "xunzhang"
+      ]
+    },
+    {
+      "directory": "strategyicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "战术图标",
+      "name_en": "Strategy icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/strategyicon",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 242293,
+      "bundles": 1,
+      "example_folders": [
+        "strategyicon"
+      ]
+    },
+    {
+      "directory": "aircrafticon",
+      "content_type": "icon",
+      "subject": "equipment",
+      "name_zh": "舰载机图标",
+      "name_en": "Aircraft icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/aircrafticon",
+      "images": 12,
+      "data_files": 0,
+      "bytes": 40564,
+      "bundles": 12,
+      "example_folders": [
+        "feiji_dujiajiu1",
+        "feiji_emotion",
+        "feiji_haorenlichade_m"
+      ]
+    },
+    {
+      "directory": "numbericon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "数字图标",
+      "name_en": "Number glyphs",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/CN/numbericon",
+      "images": 11,
+      "data_files": 0,
+      "bytes": 15821,
+      "bundles": 11,
+      "example_folders": [
+        "t2/0",
+        "t2/1",
+        "t2/10"
+      ]
+    },
+    {
+      "directory": "numbericon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "数字图标",
+      "name_en": "Number glyphs",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/EN/numbericon",
+      "images": 11,
+      "data_files": 0,
+      "bytes": 15821,
+      "bundles": 11,
+      "example_folders": [
+        "t2/0",
+        "t2/1",
+        "t2/10"
+      ]
+    },
+    {
+      "directory": "numbericon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "数字图标",
+      "name_en": "Number glyphs",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "world-b"
+      ],
+      "path": "world/JP/numbericon",
+      "images": 11,
+      "data_files": 0,
+      "bytes": 15821,
+      "bundles": 11,
+      "example_folders": [
+        "t2/0",
+        "t2/1",
+        "t2/10"
+      ]
+    },
+    {
+      "directory": "medalalbum",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章册",
+      "name_en": "Medal album",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/medalalbum",
+      "images": 10,
+      "data_files": 0,
+      "bytes": 1440452,
+      "bundles": 1,
+      "example_folders": [
+        "medalalbum"
+      ]
+    },
+    {
+      "directory": "xunzhang",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "勋章（其他）",
+      "name_en": "Medals (alt)",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/xunzhang",
+      "images": 10,
+      "data_files": 0,
+      "bytes": 1412154,
+      "bundles": 1,
+      "example_folders": [
+        "xunzhang"
+      ]
+    },
+    {
+      "directory": "tecfateskillicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "科技技能图标",
+      "name_en": "Tech skill icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/tecfateskillicon",
+      "images": 10,
+      "data_files": 0,
+      "bytes": 56998,
+      "bundles": 10,
+      "example_folders": [
+        "tecfateskillicon",
+        "skill_180000",
+        "skill_18410"
+      ]
+    },
+    {
+      "directory": "technologyshipicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "科技舰图标",
+      "name_en": "Technology ship icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/technologyshipicon",
+      "images": 5,
+      "data_files": 0,
+      "bytes": 517181,
+      "bundles": 1,
+      "example_folders": [
+        "technologyshipicon"
+      ]
+    },
+    {
+      "directory": "shipdesignicon",
+      "content_type": "icon",
+      "subject": "ship",
+      "name_zh": "舰船图纸图标",
+      "name_en": "Ship blueprint icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/KR/shipdesignicon",
+      "images": 5,
+      "data_files": 0,
+      "bytes": 261909,
+      "bundles": 1,
+      "example_folders": [
+        "shipdesignicon"
+      ]
+    },
+    {
+      "directory": "gamehallicon",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "游戏大厅图标",
+      "name_en": "Game hall icons",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-b"
+      ],
+      "path": "ui/KR/gamehallicon",
+      "images": 3,
+      "data_files": 0,
+      "bytes": 703650,
+      "bundles": 1,
+      "example_folders": [
+        "gamehallicon"
+      ]
+    },
+    {
+      "directory": "commanderskillicon",
+      "content_type": "icon",
+      "subject": "commander",
+      "name_zh": "指挥喵技能图标",
+      "name_en": "Meowfficer skills",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/commanderskillicon",
+      "images": 2,
+      "data_files": 0,
+      "bytes": 50619,
+      "bundles": 1,
+      "example_folders": [
+        "commanderskillicon"
+      ]
+    },
+    {
+      "directory": "icondesc",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "图标说明",
+      "name_en": "Icon descriptions",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "CN",
+      "client": "CN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/CN/icondesc",
+      "images": 1,
+      "data_files": 0,
+      "bytes": 16220,
+      "bundles": 1,
+      "example_folders": [
+        "icondesc"
+      ]
+    },
+    {
+      "directory": "icondesc",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "图标说明",
+      "name_en": "Icon descriptions",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "EN",
+      "client": "EN",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/EN/icondesc",
+      "images": 1,
+      "data_files": 0,
+      "bytes": 16220,
+      "bundles": 1,
+      "example_folders": [
+        "icondesc"
+      ]
+    },
+    {
+      "directory": "icondesc",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "图标说明",
+      "name_en": "Icon descriptions",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "JP",
+      "client": "JP",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/JP/icondesc",
+      "images": 1,
+      "data_files": 0,
+      "bytes": 16220,
+      "bundles": 1,
+      "example_folders": [
+        "icondesc"
+      ]
+    },
+    {
+      "directory": "icondesc",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "图标说明",
+      "name_en": "Icon descriptions",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "TW",
+      "client": "TW",
+      "shards": [
+        "ui-c"
+      ],
+      "path": "ui/TW/icondesc",
+      "images": 1,
+      "data_files": 0,
+      "bytes": 16220,
+      "bundles": 1,
+      "example_folders": [
+        "icondesc"
+      ]
+    },
+    {
+      "directory": "boxprefab",
+      "content_type": "icon",
+      "subject": "system",
+      "name_zh": "补给箱",
+      "name_en": "Supply boxes",
+      "declared": "yes",
+      "derivation": "source",
+      "source": "KR",
+      "client": "KR",
+      "shards": [
+        "ui-a"
+      ],
+      "path": "ui/KR/boxprefab",
+      "images": 1,
+      "data_files": 0,
+      "bytes": 9831,
+      "bundles": 1,
+      "example_folders": [
+        "event10"
+      ]
+    }
+  ]
+}

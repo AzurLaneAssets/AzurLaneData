@@ -1,0 +1,10610 @@
+{
+  "schema": "azurlane.shard-index/2",
+  "description": "分片索引：collections 是分类后的资源组，folders 是紧凑的明细数组",
+  "client": "CN",
+  "shard": "ui-extra",
+  "server_version": "",
+  "generated_at": "2026-12-04T08:47:00.301744+00:00",
+  "facets": {
+    "content_type": [
+      {
+        "id": "ui",
+        "name_zh": "界面图集",
+        "name_en": "UI atlases",
+        "description": "界面页面、按钮、边框、活动页，按 SpriteAtlas 切片"
+      }
+    ],
+    "subject": [
+      {
+        "id": "system",
+        "name_zh": "系统界面",
+        "name_en": "System UI"
+      }
+    ],
+    "source": "CN"
+  },
+  "summary": {
+    "collections": 1,
+    "bundles": 2110,
+    "images": 47745,
+    "data_files": 487,
+    "bytes": 3078855265
+  },
+  "collections": [
+    {
+      "directory": "ui",
+      "content_type": "ui",
+      "subject": "system",
+      "name_zh": "界面图集（按页切片）",
+      "name_en": "UI atlases by page",
+      "declared": "yes",
+      "derivation": "source",
+      "images": 47745,
+      "data_files": 487,
+      "bytes": 3078855265,
+      "bundles": 2110,
+      "example_folders": [
+        "120days",
+        "240days",
+        "300days"
+      ]
+    }
+  ],
+  "folder_columns": [
+    "images",
+    "data_files",
+    "bytes"
+  ],
+  "folders": {
+    "ui/120days": [
+      10,
+      0,
+      135762
+    ],
+    "ui/240days": [
+      11,
+      0,
+      162167
+    ],
+    "ui/300days": [
+      16,
+      0,
+      435922
+    ],
+    "ui/30days": [
+      5,
+      0,
+      26906
+    ],
+    "ui/3dd_collection_atlas": [
+      31,
+      0,
+      180733
+    ],
+    "ui/3dd_gift_atlas": [
+      40,
+      0,
+      329415
+    ],
+    "ui/3dd_ik_atlas": [
+      21,
+      0,
+      164011
+    ],
+    "ui/3dd_level_atlas": [
+      21,
+      0,
+      527597
+    ],
+    "ui/3dd_loading_atlas": [
+      14,
+      0,
+      59414
+    ],
+    "ui/3dd_main_atlas": [
+      23,
+      0,
+      148014
+    ],
+    "ui/3dd_minigame_atlas": [
+      2,
+      0,
+      153465
+    ],
+    "ui/3dd_select_atlas": [
+      66,
+      0,
+      531437
+    ],
+    "ui/3dd_skinwindow_atlas": [
+      6,
+      0,
+      180275
+    ],
+    "ui/3dd_timewindow_atlas": [
+      11,
+      0,
+      48598
+    ],
+    "ui/3dd_touch_atlas": [
+      4,
+      0,
+      11306
+    ],
+    "ui/3dd_walk_atlas": [
+      2,
+      0,
+      57126
+    ],
+    "ui/60days": [
+      8,
+      0,
+      97227
+    ],
+    "ui/activestarlighthomerepage": [
+      9,
+      0,
+      1522529
+    ],
+    "ui/activitybossaisaikesi_atlas": [
+      34,
+      0,
+      5367732
+    ],
+    "ui/activitybossalbionui": [
+      2,
+      0,
+      248197
+    ],
+    "ui/activitybossalbionui_atlas": [
+      28,
+      0,
+      4126576
+    ],
+    "ui/activitybossamatsukazebuffselectui": [
+      13,
+      0,
+      3230982
+    ],
+    "ui/activitybossamatsukazeui": [
+      27,
+      0,
+      3005254
+    ],
+    "ui/activitybossbristolui_atlas": [
+      21,
+      0,
+      3202257
+    ],
+    "ui/activitybossbuffselectui_atlas": [
+      24,
+      0,
+      3774708
+    ],
+    "ui/activitybosscommonui_atlas": [
+      6,
+      0,
+      17286
+    ],
+    "ui/activitybossgoriziaui": [
+      2,
+      0,
+      251828
+    ],
+    "ui/activitybossgoriziaui_atlas": [
+      27,
+      0,
+      4889096
+    ],
+    "ui/activitybosshuanchangbuffselectui_atlas": [
+      20,
+      0,
+      1695295
+    ],
+    "ui/activitybosshuanchangui": [
+      3,
+      0,
+      503124
+    ],
+    "ui/activitybosshuanchangui_atlas": [
+      31,
+      0,
+      2910657
+    ],
+    "ui/activitybossjianwubuffselectui_atlas": [
+      18,
+      0,
+      4574414
+    ],
+    "ui/activitybossjianwuui_atlas": [
+      29,
+      0,
+      2538697
+    ],
+    "ui/activitybossjoffreui": [
+      1,
+      0,
+      197698
+    ],
+    "ui/activitybossjoffreui_atlas": [
+      25,
+      0,
+      2720038
+    ],
+    "ui/activitybosskuybyshevui": [
+      7,
+      0,
+      1412566
+    ],
+    "ui/activitybosskuybyshevui_atlas": [
+      24,
+      0,
+      3874998
+    ],
+    "ui/activitybossspfui_atlas": [
+      30,
+      0,
+      2675982
+    ],
+    "ui/activitybossui_atlas": [
+      24,
+      0,
+      3624012
+    ],
+    "ui/activitybosszhangwubuffselectui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/activitybosszhangwuui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/activitypreviewmorananimui_atlas": [
+      6,
+      0,
+      1526605
+    ],
+    "ui/activityremastercoreactivityadaptui": [
+      11,
+      0,
+      1009698
+    ],
+    "ui/activityremasterloginpage": [
+      1,
+      0,
+      1999
+    ],
+    "ui/activityremasterui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/activityremasterui_atlas": [
+      9,
+      0,
+      72899
+    ],
+    "ui/activityselectui_atlas": [
+      15,
+      0,
+      19799
+    ],
+    "ui/activityui_atlas": [
+      16,
+      0,
+      82503
+    ],
+    "ui/activityuipage/14days_atlas": [
+      3,
+      0,
+      7509
+    ],
+    "ui/activityuipage/4days_login_atlas": [
+      5,
+      0,
+      24000
+    ],
+    "ui/activityuipage/americaniiptpage_atlas": [
+      7,
+      0,
+      1729124
+    ],
+    "ui/activityuipage/americaniiskinpage_atlas": [
+      6,
+      0,
+      1366348
+    ],
+    "ui/activityuipage/anchorageteccatchuppage_atlas": [
+      1,
+      0,
+      708425
+    ],
+    "ui/activityuipage/animeend_atlas": [
+      13,
+      0,
+      359689
+    ],
+    "ui/activityuipage/animemidtermloginpage_atlas": [
+      4,
+      0,
+      283990
+    ],
+    "ui/activityuipage/augustteccatchuppage_atlas": [
+      1,
+      0,
+      636580
+    ],
+    "ui/activityuipage/baileyhalloween_atlas": [
+      5,
+      0,
+      680820
+    ],
+    "ui/activityuipage/banai_daily_atlas": [
+      4,
+      0,
+      15976
+    ],
+    "ui/activityuipage/banai_main_atlas": [
+      6,
+      0,
+      379931
+    ],
+    "ui/activityuipage/bisimaiframerepage_atlas": [
+      7,
+      0,
+      1896988
+    ],
+    "ui/activityuipage/bisimaistoryactrepage_atlas": [
+      5,
+      0,
+      1179440
+    ],
+    "ui/activityuipage/blackfridaypage_atlas": [
+      27,
+      0,
+      2667110
+    ],
+    "ui/activityuipage/bobing_atlas": [
+      33,
+      0,
+      3935924
+    ],
+    "ui/activityuipage/buildloginrepag_atlas": [
+      1,
+      0,
+      1606913
+    ],
+    "ui/activityuipage/chaozhiptpage_atlas": [
+      6,
+      0,
+      889182
+    ],
+    "ui/activityuipage/charge_award_atlas": [
+      4,
+      0,
+      798519
+    ],
+    "ui/activityuipage/chocolateworkshopskinpage_atlas": [
+      13,
+      0,
+      787871
+    ],
+    "ui/activityuipage/chongyingframepage_atlas": [
+      9,
+      0,
+      1087804
+    ],
+    "ui/activityuipage/chongyingframerepage_atlas": [
+      6,
+      0,
+      1689673
+    ],
+    "ui/activityuipage/chuchunskinpage_atlas": [
+      6,
+      0,
+      1511390
+    ],
+    "ui/activityuipage/chuixue7dayskinpage_atlas": [
+      7,
+      0,
+      2580763
+    ],
+    "ui/activityuipage/cravencheeringskinpage_atlas": [
+      5,
+      0,
+      571792
+    ],
+    "ui/activityuipage/crusingdisplayactpage13_atlas": [
+      5,
+      0,
+      2016473
+    ],
+    "ui/activityuipage/crusingdisplayactpage14_atlas": [
+      5,
+      0,
+      1884252
+    ],
+    "ui/activityuipage/crusingdisplayactpage15_atlas": [
+      5,
+      0,
+      1872929
+    ],
+    "ui/activityuipage/crusingdisplayactpage16_atlas": [
+      5,
+      0,
+      1795274
+    ],
+    "ui/activityuipage/crusingdisplayactpage17_atlas": [
+      5,
+      0,
+      1860038
+    ],
+    "ui/activityuipage/crusingdisplayactpage18_atlas": [
+      5,
+      0,
+      1724696
+    ],
+    "ui/activityuipage/crusingdisplayactpage19_atlas": [
+      5,
+      0,
+      1966995
+    ],
+    "ui/activityuipage/crusingdisplayactpage21_atlas": [
+      6,
+      0,
+      3457039
+    ],
+    "ui/activityuipage/crusingdisplayactpage22_atlas": [
+      6,
+      0,
+      3664855
+    ],
+    "ui/activityuipage/crusingdisplayactpage23_atlas": [
+      6,
+      0,
+      3858390
+    ],
+    "ui/activityuipage/crusingdisplayactpage24_atlas": [
+      6,
+      0,
+      3672846
+    ],
+    "ui/activityuipage/crusingdisplayactpage25_atlas": [
+      6,
+      0,
+      3742286
+    ],
+    "ui/activityuipage/crusingdisplayactpage26_atlas": [
+      7,
+      0,
+      7684127
+    ],
+    "ui/activityuipage/dachaolifuskinpage_atlas": [
+      4,
+      0,
+      689958
+    ],
+    "ui/activityuipage/dailylevelpage_atlas": [
+      1,
+      0,
+      1285526
+    ],
+    "ui/activityuipage/daofengptrepage_atlas": [
+      6,
+      0,
+      704023
+    ],
+    "ui/activityuipage/daofengv2loginpage_atlas": [
+      1,
+      0,
+      1421338
+    ],
+    "ui/activityuipage/day7_login_atlas": [
+      26,
+      0,
+      776663
+    ],
+    "ui/activityuipage/dexiv4framerepage_atlas": [
+      10,
+      0,
+      933205
+    ],
+    "ui/activityuipage/dexiv7ptrepage_atlas": [
+      8,
+      0,
+      1415647
+    ],
+    "ui/activityuipage/doamainrepage_atlas": [
+      15,
+      0,
+      4289973
+    ],
+    "ui/activityuipage/dormsignpage_atlas": [
+      7,
+      0,
+      1246275
+    ],
+    "ui/activityuipage/dormsignthirdpage_atlas": [
+      11,
+      0,
+      2323064
+    ],
+    "ui/activityuipage/dormsigntwopage_atlas": [
+      13,
+      0,
+      1252284
+    ],
+    "ui/activityuipage/dormtaskpage_atlas": [
+      6,
+      0,
+      1085826
+    ],
+    "ui/activityuipage/dormtasktwopage_atlas": [
+      6,
+      0,
+      1216540
+    ],
+    "ui/activityuipage/expotickettaskpage_atlas": [
+      5,
+      0,
+      1226029
+    ],
+    "ui/activityuipage/expotickettaskrepage_atlas": [
+      6,
+      0,
+      2481958
+    ],
+    "ui/activityuipage/fifthinvitepage_atlas": [
+      6,
+      0,
+      1416355
+    ],
+    "ui/activityuipage/frame_atlas": [
+      6,
+      0,
+      693833
+    ],
+    "ui/activityuipage/fulankelinptpage_atlas": [
+      7,
+      0,
+      1363065
+    ],
+    "ui/activityuipage/georgiateccatchuppage_atlas": [
+      1,
+      0,
+      644999
+    ],
+    "ui/activityuipage/gonghaiptpage_atlas": [
+      7,
+      0,
+      1756108
+    ],
+    "ui/activityuipage/hakuryuuteccatchuppage_atlas": [
+      1,
+      0,
+      798001
+    ],
+    "ui/activityuipage/hamaniitaskskinpage_atlas": [
+      13,
+      0,
+      821769
+    ],
+    "ui/activityuipage/helanptpage_atlas": [
+      7,
+      0,
+      994068
+    ],
+    "ui/activityuipage/i56skinpage_atlas": [
+      5,
+      0,
+      689427
+    ],
+    "ui/activityuipage/icecreamsharepage_atlas": [
+      2,
+      0,
+      1830532
+    ],
+    "ui/activityuipage/japansixthloginpage_atlas": [
+      2,
+      0,
+      711720
+    ],
+    "ui/activityuipage/japanv2framerepage_atlas": [
+      11,
+      0,
+      1377818
+    ],
+    "ui/activityuipage/javelincomicpage_atlas": [
+      16,
+      0,
+      1811074
+    ],
+    "ui/activityuipage/javelindressskinpage_atlas": [
+      5,
+      0,
+      857906
+    ],
+    "ui/activityuipage/jiqilifuskinpermanentpage_atlas": [
+      5,
+      0,
+      755444
+    ],
+    "ui/activityuipage/kearsargeteccatchuppage_atlas": [
+      1,
+      0,
+      1539720
+    ],
+    "ui/activityuipage/kurskspptrepage_atlas": [
+      6,
+      0,
+      1017430
+    ],
+    "ui/activityuipage/lafeiurexchangetemplatepage_atlas": [
+      12,
+      0,
+      1438900
+    ],
+    "ui/activityuipage/level_award_atlas": [
+      12,
+      0,
+      773657
+    ],
+    "ui/activityuipage/mabuerheideshengdanrepage_atlas": [
+      7,
+      0,
+      1701421
+    ],
+    "ui/activityuipage/manchaoskinpage_atlas": [
+      6,
+      0,
+      1612840
+    ],
+    "ui/activityuipage/marseillaisesppage_atlas": [
+      7,
+      0,
+      728586
+    ],
+    "ui/activityuipage/marseillaisesprepage_atlas": [
+      7,
+      0,
+      695279
+    ],
+    "ui/activityuipage/meixit2framepage_atlas": [
+      10,
+      0,
+      922861
+    ],
+    "ui/activityuipage/memphishalloween_atlas": [
+      6,
+      0,
+      1021480
+    ],
+    "ui/activityuipage/month_sign_atlas": [
+      8,
+      0,
+      1242319
+    ],
+    "ui/activityuipage/nagaraskinpage_atlas": [
+      5,
+      0,
+      1671807
+    ],
+    "ui/activityuipage/neihuadaskinpage_atlas": [
+      5,
+      0,
+      774364
+    ],
+    "ui/activityuipage/neoskingelidelipage_atlas": [
+      5,
+      0,
+      732500
+    ],
+    "ui/activityuipage/newserverloginpage_atlas": [
+      10,
+      0,
+      785673
+    ],
+    "ui/activityuipage/newservermainpage_atlas": [
+      4,
+      0,
+      729288
+    ],
+    "ui/activityuipage/newyear_overview_atlas": [
+      1,
+      0,
+      9661
+    ],
+    "ui/activityuipage/newyearskinmagazinepage03_atlas": [
+      9,
+      0,
+      3524090
+    ],
+    "ui/activityuipage/permanentyamashiroskinpage_atlas": [
+      5,
+      0,
+      765755
+    ],
+    "ui/activityuipage/pirateptpage_atlas": [
+      6,
+      0,
+      810251
+    ],
+    "ui/activityuipage/preview_aoerliang_re_atlas": [
+      5,
+      0,
+      41329
+    ],
+    "ui/activityuipage/preview_moran_re_atlas": [
+      4,
+      0,
+      116769
+    ],
+    "ui/activityuipage/preview_narvik_atlas": [
+      9,
+      0,
+      61441
+    ],
+    "ui/activityuipage/preview_xiaojiajia_atlas": [
+      3,
+      0,
+      25514
+    ],
+    "ui/activityuipage/pt_page_hunter_atlas": [
+      11,
+      0,
+      155784
+    ],
+    "ui/activityuipage/pt_page_moran_re_atlas": [
+      6,
+      0,
+      70016
+    ],
+    "ui/activityuipage/return_award_4_returner_atlas": [
+      9,
+      0,
+      124876
+    ],
+    "ui/activityuipage/return_award_atlas": [
+      14,
+      0,
+      102622
+    ],
+    "ui/activityuipage/sadingframepage_atlas": [
+      11,
+      0,
+      1089203
+    ],
+    "ui/activityuipage/sadingframerepage_atlas": [
+      7,
+      0,
+      1432519
+    ],
+    "ui/activityuipage/sadingptpage_atlas": [
+      6,
+      0,
+      804418
+    ],
+    "ui/activityuipage/sadingptrepage_atlas": [
+      10,
+      0,
+      1268902
+    ],
+    "ui/activityuipage/sanli_main_atlas": [
+      2,
+      0,
+      37146
+    ],
+    "ui/activityuipage/saratogapermanentskinpage_atlas": [
+      6,
+      0,
+      605768
+    ],
+    "ui/activityuipage/senrankaguraptpage_atlas": [
+      12,
+      0,
+      2333133
+    ],
+    "ui/activityuipage/senrankaguraptpage_atlas/spine": [
+      2,
+      2,
+      3180440
+    ],
+    "ui/activityuipage/shioskinrepage_atlas": [
+      5,
+      0,
+      666447
+    ],
+    "ui/activityuipage/sign_aoerliang_re_atlas": [
+      4,
+      0,
+      46056
+    ],
+    "ui/activityuipage/sixyearustaskpage_atlas": [
+      10,
+      0,
+      1161064
+    ],
+    "ui/activityuipage/skinencoreloginpage_atlas": [
+      7,
+      0,
+      1208382
+    ],
+    "ui/activityuipage/skinencoreloginrepage_atlas": [
+      7,
+      0,
+      1394227
+    ],
+    "ui/activityuipage/skinmagazinepage1_atlas": [
+      11,
+      0,
+      3618155
+    ],
+    "ui/activityuipage/skinmagazinepage2_atlas": [
+      10,
+      0,
+      3386326
+    ],
+    "ui/activityuipage/skinmagazinepage3_atlas": [
+      14,
+      0,
+      4501004
+    ],
+    "ui/activityuipage/sleeplesscityrepage_atlas": [
+      6,
+      0,
+      1538538
+    ],
+    "ui/activityuipage/springmagazinepage_atlas": [
+      9,
+      0,
+      2740844
+    ],
+    "ui/activityuipage/starseafacilitypage_atlas": [
+      5,
+      0,
+      1329547
+    ],
+    "ui/activityuipage/starseaframepage_atlas": [
+      10,
+      0,
+      877841
+    ],
+    "ui/activityuipage/starseamainrepage_atlas": [
+      4,
+      0,
+      920279
+    ],
+    "ui/activityuipage/starseaptpage_atlas": [
+      5,
+      0,
+      1768493
+    ],
+    "ui/activityuipage/starseaptrepage_atlas": [
+      8,
+      0,
+      1720710
+    ],
+    "ui/activityuipage/storyawardpage_atlas": [
+      5,
+      0,
+      672728
+    ],
+    "ui/activityuipage/surveypage_atlas": [
+      5,
+      0,
+      3126540
+    ],
+    "ui/activityuipage/u410victoryptpage_atlas": [
+      7,
+      0,
+      1650520
+    ],
+    "ui/activityuipage/u73skinrepage_atlas": [
+      6,
+      0,
+      1222188
+    ],
+    "ui/activityuipage/urexchangeitempage_atlas": [
+      6,
+      0,
+      51499
+    ],
+    "ui/activityuipage/urexchangetaskpage_atlas": [
+      11,
+      0,
+      75488
+    ],
+    "ui/activityuipage/wakabachrisskinpage_atlas": [
+      5,
+      0,
+      894264
+    ],
+    "ui/activityuipage/xiaoaijierpage_atlas": [
+      18,
+      0,
+      1337875
+    ],
+    "ui/activityuipage/xiaotianeswimsuitskinpage_atlas": [
+      17,
+      0,
+      422279
+    ],
+    "ui/activityuipage/xingdengbaoteccatchuppage_atlas": [
+      4,
+      0,
+      1510841
+    ],
+    "ui/activityuipage/xixueguiskinpagere_atlas": [
+      5,
+      0,
+      754552
+    ],
+    "ui/activityuipage/xuyuwangyuechaoptrepage_atlas": [
+      10,
+      0,
+      1487888
+    ],
+    "ui/activityuipage/yamashiroskin_atlas": [
+      4,
+      0,
+      985273
+    ],
+    "ui/activityuipage/yingxiv4framepage_atlas": [
+      9,
+      0,
+      1140291
+    ],
+    "ui/activityuipage/yingxiv4ptrepage_atlas": [
+      7,
+      0,
+      963087
+    ],
+    "ui/activityuipage/yueyeweiyangpage_atlas": [
+      5,
+      0,
+      873872
+    ],
+    "ui/activityuipage/yueyeweiyangrepage_atlas": [
+      5,
+      0,
+      1542799
+    ],
+    "ui/activityuipage/yunxianmainpage_atlas": [
+      4,
+      0,
+      1635321
+    ],
+    "ui/activityuipage/yunxianmainrepage_atlas": [
+      4,
+      0,
+      1634817
+    ],
+    "ui/activityuipage/z23skinpage_atlas": [
+      6,
+      0,
+      673125
+    ],
+    "ui/activityuipage/zengkeptpage_atlas": [
+      16,
+      0,
+      4304858
+    ],
+    "ui/admiralui_atlas": [
+      72,
+      0,
+      925221
+    ],
+    "ui/aebcsawardpage_atlas": [
+      22,
+      0,
+      4041718
+    ],
+    "ui/aebcscoreactivityui_atlas": [
+      22,
+      0,
+      1652077
+    ],
+    "ui/aebcshestiapage_atlas": [
+      10,
+      0,
+      4513535
+    ],
+    "ui/aebcsmainpage_atlas": [
+      5,
+      0,
+      1962328
+    ],
+    "ui/aebcsptpage_atlas": [
+      10,
+      0,
+      4670713
+    ],
+    "ui/aimeffectui_atlas": [
+      5,
+      0,
+      5434
+    ],
+    "ui/airforceofdragonemperyui_atlas": [
+      35,
+      0,
+      8999903
+    ],
+    "ui/airstrikebanai": [
+      5,
+      0,
+      121462
+    ],
+    "ui/airstrikebar_atlas": [
+      1,
+      0,
+      63910
+    ],
+    "ui/airstrikelava_atlas": [
+      2,
+      0,
+      410975
+    ],
+    "ui/akibastreetui_atlas": [
+      36,
+      0,
+      3437919
+    ],
+    "ui/al_bg01": [
+      1,
+      0,
+      1019
+    ],
+    "ui/al_xiguayouxi": [
+      1,
+      0,
+      169487
+    ],
+    "ui/alyateliercompositepage_atlas": [
+      8,
+      0,
+      4049511
+    ],
+    "ui/alyawardpage_atlas": [
+      31,
+      0,
+      1416598
+    ],
+    "ui/alycoreactivityui": [
+      17,
+      0,
+      1484333
+    ],
+    "ui/alycoreactivityui_atlas": [
+      37,
+      0,
+      630090
+    ],
+    "ui/alymainpage_atlas": [
+      8,
+      0,
+      3035029
+    ],
+    "ui/alyptpage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/alyptpage_atlas": [
+      18,
+      0,
+      1447485
+    ],
+    "ui/amagiactaskrepage": [
+      5,
+      0,
+      1858900
+    ],
+    "ui/ambushwarnui_atlas": [
+      18,
+      0,
+      381440
+    ],
+    "ui/amusementparkshoppage_atlas": [
+      46,
+      0,
+      738621
+    ],
+    "ui/amusementparkui2_atlas": [
+      33,
+      0,
+      9830297
+    ],
+    "ui/amusementparkui_atlas": [
+      37,
+      0,
+      3157995
+    ],
+    "ui/animemidtermloginpage": [
+      16,
+      0,
+      2049390
+    ],
+    "ui/anjinbuyecheng": [
+      2,
+      0,
+      138944
+    ],
+    "ui/anniv5framerepage": [
+      13,
+      0,
+      2917660
+    ],
+    "ui/anniversaryeightcoreactivityui_atlas": [
+      4,
+      0,
+      27641
+    ],
+    "ui/anniversaryeightinvitepage": [
+      3,
+      0,
+      25899
+    ],
+    "ui/anniversaryeightinvitepage_atlas": [
+      10,
+      0,
+      3958402
+    ],
+    "ui/anniversaryeightloginjppage": [
+      3,
+      0,
+      733771
+    ],
+    "ui/anniversaryeightloginjppage_atlas": [
+      19,
+      0,
+      4869821
+    ],
+    "ui/anniversaryeightmainpage": [
+      5,
+      0,
+      494877
+    ],
+    "ui/anniversaryeightmainpage_atlas": [
+      8,
+      0,
+      5085728
+    ],
+    "ui/anniversaryeightreturnawardpage_atlas": [
+      26,
+      0,
+      4792100
+    ],
+    "ui/anniversaryisland2023ui_atlas": [
+      26,
+      0,
+      746094
+    ],
+    "ui/anniversaryisland2023ui_level1": [
+      4,
+      0,
+      2336079
+    ],
+    "ui/anniversaryisland2023ui_level2": [
+      4,
+      0,
+      2461905
+    ],
+    "ui/anniversaryisland2023ui_level3": [
+      4,
+      0,
+      2493721
+    ],
+    "ui/anniversaryisland2023ui_level4": [
+      4,
+      0,
+      2593100
+    ],
+    "ui/anniversaryislandbuildingupgrade2023window_atlas": [
+      19,
+      0,
+      638046
+    ],
+    "ui/anniversaryislandcomposite2023ui_atlas": [
+      36,
+      0,
+      3850953
+    ],
+    "ui/anniversaryislandspringtask2023ui_atlas": [
+      26,
+      0,
+      3313274
+    ],
+    "ui/anniversaryislandspringtasksubmitwindow": [
+      9,
+      0,
+      25736
+    ],
+    "ui/anniversaryislandstorehouse2023window_atlas": [
+      7,
+      0,
+      529281
+    ],
+    "ui/anniversaryninecoreactivityui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/anniversarynineevertsenskinpage": [
+      18,
+      0,
+      6014884
+    ],
+    "ui/anniversaryninegamepage_atlas": [
+      28,
+      0,
+      476707
+    ],
+    "ui/anniversaryninehwahjahskinpage": [
+      21,
+      0,
+      6888258
+    ],
+    "ui/anniversaryninehwahjahtaskwindow": [
+      29,
+      0,
+      7291214
+    ],
+    "ui/anniversarynineinvitationpage": [
+      15,
+      0,
+      4048049
+    ],
+    "ui/anniversarynineloginpage_atlas": [
+      7,
+      0,
+      5837324
+    ],
+    "ui/anniversaryninemainpage_atlas": [
+      14,
+      0,
+      6134434
+    ],
+    "ui/anniversaryninthreturnaward4retrunerpage": [
+      1,
+      0,
+      3975430
+    ],
+    "ui/anniversaryninthreturnawardpage": [
+      1,
+      0,
+      3975430
+    ],
+    "ui/anniversaryui_atlas": [
+      68,
+      0,
+      475735
+    ],
+    "ui/anttffcoreactivityui": [
+      15,
+      0,
+      1044767
+    ],
+    "ui/anttffstorycollectionpage": [
+      35,
+      0,
+      5606906
+    ],
+    "ui/appricatepicfullscreenui_atlas": [
+      1,
+      0,
+      252
+    ],
+    "ui/appricatepicviewui_atlas": [
+      11,
+      0,
+      98791
+    ],
+    "ui/aprilfooldiscovery2026page": [
+      19,
+      0,
+      1164862
+    ],
+    "ui/aprilfooldiscovery2026page_atlas": [
+      33,
+      0,
+      6728659
+    ],
+    "ui/aprilfooldiscovery2026ui": [
+      15,
+      0,
+      1044767
+    ],
+    "ui/asks": [
+      11,
+      0,
+      118043
+    ],
+    "ui/assignedshipui2": [
+      1,
+      0,
+      915117
+    ],
+    "ui/assignedshipui6": [
+      1,
+      0,
+      692642
+    ],
+    "ui/atelierbuffui": [
+      2,
+      0,
+      16986
+    ],
+    "ui/atelierbuffui_atlas": [
+      20,
+      0,
+      302129
+    ],
+    "ui/ateliercommonui_atlas": [
+      14,
+      0,
+      263306
+    ],
+    "ui/ateliercommonyumiaui_atlas": [
+      21,
+      0,
+      72294
+    ],
+    "ui/ateliercompositeui_atlas": [
+      81,
+      0,
+      3426151
+    ],
+    "ui/ateliercompositeyumiaui": [
+      20,
+      0,
+      1519485
+    ],
+    "ui/ateliercompositeyumiaui_atlas": [
+      62,
+      0,
+      5411211
+    ],
+    "ui/ateliermaterialdetailui_atlas": [
+      11,
+      0,
+      219170
+    ],
+    "ui/aterialyumiacorebufflayer": [
+      3,
+      0,
+      41290
+    ],
+    "ui/aterialyumiacorebufflayer_atlas": [
+      16,
+      0,
+      3328664
+    ],
+    "ui/attireui_atlas": [
+      64,
+      0,
+      824822
+    ],
+    "ui/auctiongamecoreactivityui": [
+      52,
+      0,
+      6908590
+    ],
+    "ui/auctiongameloginpage": [
+      27,
+      0,
+      4946484
+    ],
+    "ui/auctiongameptpage": [
+      47,
+      0,
+      10047421
+    ],
+    "ui/auctiongameui_atlas": [
+      193,
+      0,
+      21807000
+    ],
+    "ui/awakencompletewindows_atlas": [
+      16,
+      0,
+      486050
+    ],
+    "ui/awardinfoui_atlas": [
+      29,
+      0,
+      410132
+    ],
+    "ui/backchargeui_atlas": [
+      15,
+      0,
+      192557
+    ],
+    "ui/backhillcampusfestivalui_atlas": [
+      36,
+      0,
+      4379248
+    ],
+    "ui/backhillcommonui_atlas": [
+      1,
+      0,
+      9127
+    ],
+    "ui/backhillfifthanniversaryui": [
+      18,
+      0,
+      2800767
+    ],
+    "ui/backhillsummerparkui_atlas": [
+      15,
+      0,
+      1612749
+    ],
+    "ui/backyardfeedui_atlas": [
+      10,
+      0,
+      136190
+    ],
+    "ui/backyardstatisticsui_atlas": [
+      10,
+      0,
+      14968
+    ],
+    "ui/banai_cj01_1": [
+      1,
+      0,
+      11674
+    ],
+    "ui/banai_cj02_1": [
+      1,
+      0,
+      12185
+    ],
+    "ui/banai_cj03_1": [
+      1,
+      0,
+      12341
+    ],
+    "ui/banai_dian01": [
+      1,
+      0,
+      42042
+    ],
+    "ui/basetotalrewardpanel_atlas": [
+      12,
+      0,
+      6457
+    ],
+    "ui/battlefailtipui": [
+      15,
+      0,
+      1155250
+    ],
+    "ui/battleresult_atlas": [
+      86,
+      0,
+      920672
+    ],
+    "ui/battleresultbossrushalvitexui_atlas": [
+      6,
+      0,
+      434114
+    ],
+    "ui/battleresultbossrushescapemanorexui_atlas": [
+      9,
+      0,
+      5383370
+    ],
+    "ui/battleresultbossrushexui_atlas": [
+      8,
+      0,
+      794174
+    ],
+    "ui/battleresultbossrushsardiniaexui_atlas": [
+      10,
+      0,
+      400299
+    ],
+    "ui/battleresultbossrushveritasacademyexui_atlas": [
+      8,
+      0,
+      1342141
+    ],
+    "ui/battleresultbossrushverzenkerexui": [
+      1,
+      0,
+      9579
+    ],
+    "ui/battleresultbossrushverzenkerexui_atlas": [
+      8,
+      0,
+      2138619
+    ],
+    "ui/battleresultmetaexpui_atlas": [
+      14,
+      0,
+      14312
+    ],
+    "ui/bayardteccatchuppage": [
+      1,
+      0,
+      1142052
+    ],
+    "ui/bg_mask_atlas": [
+      6,
+      0,
+      864083
+    ],
+    "ui/biaoqiang_line": [
+      1,
+      0,
+      24457
+    ],
+    "ui/biaoqiang_puzzle": [
+      3,
+      0,
+      78748
+    ],
+    "ui/biaoqiang_puzzle_line": [
+      4,
+      0,
+      103205
+    ],
+    "ui/biaoqiang_puzzle_whole": [
+      3,
+      0,
+      78748
+    ],
+    "ui/bihaiguanglin": [
+      5,
+      0,
+      213059
+    ],
+    "ui/billboardui_atlas": [
+      21,
+      0,
+      139599
+    ],
+    "ui/binghu_huoyan": [
+      1,
+      0,
+      56438
+    ],
+    "ui/bisimaiframerepage": [
+      11,
+      0,
+      1131305
+    ],
+    "ui/bisimarck_shangxing": [
+      1,
+      0,
+      6373
+    ],
+    "ui/bisimarck_xiaxing": [
+      1,
+      0,
+      6123
+    ],
+    "ui/bismarck_levels": [
+      2,
+      0,
+      12496
+    ],
+    "ui/bismarck_levels_atlas": [
+      19,
+      0,
+      853455
+    ],
+    "ui/blackfriday2026awardpage": [
+      2,
+      0,
+      176180
+    ],
+    "ui/blackfriday2026coreactivityui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/blackfriday2026discountpage": [
+      24,
+      0,
+      4912543
+    ],
+    "ui/blackfriday2026page": [
+      1,
+      0,
+      54188
+    ],
+    "ui/blackfriday2026returnpage_atlas": [
+      22,
+      0,
+      5560104
+    ],
+    "ui/blackfriday2026returntaskwindow": [
+      32,
+      0,
+      1454789
+    ],
+    "ui/blackfriday2026skinmagazinepage": [
+      43,
+      0,
+      12105866
+    ],
+    "ui/blackfriday2026ui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/blackfridaysalesgiftpage": [
+      58,
+      0,
+      1818476
+    ],
+    "ui/blackfridaysalesshoppage": [
+      58,
+      0,
+      1818476
+    ],
+    "ui/blackfridaysalestaskpage": [
+      58,
+      0,
+      1818476
+    ],
+    "ui/blackfridaysalesui": [
+      58,
+      0,
+      1818476
+    ],
+    "ui/blackwhitegrid_atlas": [
+      40,
+      0,
+      383660
+    ],
+    "ui/blackwhitegridui": [
+      1,
+      0,
+      24597
+    ],
+    "ui/boatadgameui": [
+      325,
+      0,
+      9719701
+    ],
+    "ui/bossrushalvitfleetselectui_atlas": [
+      9,
+      0,
+      1085470
+    ],
+    "ui/bossrushalvitpassedui_atlas": [
+      7,
+      0,
+      22332
+    ],
+    "ui/bossrushalvitui_atlas": [
+      27,
+      0,
+      492918
+    ],
+    "ui/bossrushdalcollabui": [
+      16,
+      0,
+      947598
+    ],
+    "ui/bossrushescapemanorfleetselectui_atlas": [
+      5,
+      0,
+      1884029
+    ],
+    "ui/bossrushescapemanorpassedui_atlas": [
+      14,
+      0,
+      3802994
+    ],
+    "ui/bossrushescapemanorui": [
+      3,
+      0,
+      24221
+    ],
+    "ui/bossrushescapemanorui_atlas": [
+      40,
+      0,
+      1762151
+    ],
+    "ui/bossrushfleetselectui_atlas": [
+      10,
+      0,
+      90344
+    ],
+    "ui/bossrushkurskui_atlas": [
+      44,
+      0,
+      6526743
+    ],
+    "ui/bossrushprecombatui_atlas": [
+      5,
+      0,
+      2774
+    ],
+    "ui/bossrushsardiniafleetselectui_atlas": [
+      4,
+      0,
+      408757
+    ],
+    "ui/bossrushsardiniapassedui_atlas": [
+      19,
+      0,
+      1604063
+    ],
+    "ui/bossrushveritasacademyfleetselectui_atlas": [
+      11,
+      0,
+      425707
+    ],
+    "ui/bossrushveritasacademypassedui_atlas": [
+      14,
+      0,
+      2755283
+    ],
+    "ui/bossrushveritasacademyui_atlas": [
+      46,
+      0,
+      1756866
+    ],
+    "ui/bossrushversardiniaspui_atlas": [
+      50,
+      0,
+      16321518
+    ],
+    "ui/bossrushverzenkerfleetselectui_atlas": [
+      5,
+      0,
+      852687
+    ],
+    "ui/bossrushverzenkerpassedui_atlas": [
+      19,
+      0,
+      4067841
+    ],
+    "ui/bossrushverzenkerui": [
+      3,
+      0,
+      2774310
+    ],
+    "ui/bossrushverzenkerui_atlas": [
+      46,
+      0,
+      3815234
+    ],
+    "ui/brscoreactivityui_atlas": [
+      14,
+      0,
+      4497111
+    ],
+    "ui/btn_help": [
+      1,
+      0,
+      12926
+    ],
+    "ui/buildshipdetailui1_atlas": [
+      21,
+      0,
+      862183
+    ],
+    "ui/buildshipregularexchangeui_atlas": [
+      15,
+      0,
+      325395
+    ],
+    "ui/buildshipui_atlas": [
+      63,
+      0,
+      670082
+    ],
+    "ui/bulletinboardui_atlas": [
+      6,
+      0,
+      86448
+    ],
+    "ui/cagerepage": [
+      6,
+      0,
+      2007880
+    ],
+    "ui/caidantexiao": [
+      6,
+      0,
+      86485
+    ],
+    "ui/cangshanrenfatie": [
+      4,
+      0,
+      127286
+    ],
+    "ui/cardpairsui_atlas": [
+      22,
+      0,
+      1519534
+    ],
+    "ui/cardtowercarddeckcombat": [
+      18,
+      0,
+      243982
+    ],
+    "ui/cardtowercarddeckui": [
+      18,
+      0,
+      243982
+    ],
+    "ui/cardtowercarddetailui": [
+      5,
+      0,
+      17452
+    ],
+    "ui/cardtowercardview_atlas": [
+      16,
+      0,
+      873977
+    ],
+    "ui/cardtowercombatpause": [
+      18,
+      0,
+      243982
+    ],
+    "ui/cardtowergiftdeckcombat": [
+      2,
+      0,
+      160
+    ],
+    "ui/cardtowergiftdeckui": [
+      2,
+      0,
+      160
+    ],
+    "ui/cardtowergiftdetailui": [
+      4,
+      0,
+      316716
+    ],
+    "ui/castlemainui": [
+      10,
+      0,
+      292977
+    ],
+    "ui/castlemainui_atlas": [
+      46,
+      0,
+      2149274
+    ],
+    "ui/castlemainui_atlas/spine": [
+      25,
+      2,
+      8731968
+    ],
+    "ui/catterydescpage_atlas": [
+      28,
+      0,
+      150741
+    ],
+    "ui/catteryopanimui_atlas": [
+      15,
+      0,
+      155343
+    ],
+    "ui/catterysettlementui_atlas": [
+      11,
+      0,
+      41087
+    ],
+    "ui/challengemainui_atlas": [
+      36,
+      0,
+      645886
+    ],
+    "ui/challengeshareui": [
+      6,
+      0,
+      50965
+    ],
+    "ui/changeshipskinpage": [
+      9,
+      0,
+      20617
+    ],
+    "ui/changeskintoggleui": [
+      9,
+      0,
+      20617
+    ],
+    "ui/chapterautoui_atlas": [
+      24,
+      0,
+      82979
+    ],
+    "ui/chaptertipui_atlas": [
+      24,
+      0,
+      641281
+    ],
+    "ui/chargebattleuiselllayer": [
+      11,
+      0,
+      379197
+    ],
+    "ui/chargeiactgiftui_atlas": [
+      9,
+      0,
+      154784
+    ],
+    "ui/chargeitempanelui_atlas": [
+      10,
+      0,
+      20857
+    ],
+    "ui/chargemenuui_atlas": [
+      24,
+      0,
+      1583988
+    ],
+    "ui/chargetecshipgiftselllayer": [
+      7,
+      0,
+      226370
+    ],
+    "ui/chargetipwindow_atlas": [
+      4,
+      0,
+      3795
+    ],
+    "ui/chargeui_atlas": [
+      36,
+      0,
+      1252755
+    ],
+    "ui/chatui_atlas": [
+      9,
+      0,
+      16407
+    ],
+    "ui/chengbao_penquan": [
+      1,
+      0,
+      7293
+    ],
+    "ui/childishnessschoolptpage": [
+      22,
+      0,
+      553474
+    ],
+    "ui/childishnessschooltaskpage": [
+      22,
+      0,
+      553474
+    ],
+    "ui/chongyingloginrepage_atlas": [
+      1,
+      0,
+      1606543
+    ],
+    "ui/chufang_prefect": [
+      1,
+      0,
+      7517
+    ],
+    "ui/chunmankezhan": [
+      14,
+      0,
+      719601
+    ],
+    "ui/cityrebuildbookui": [
+      40,
+      0,
+      2443890
+    ],
+    "ui/cityrebuildgameui": [
+      55,
+      0,
+      3633095
+    ],
+    "ui/cityrebuildmapui": [
+      22,
+      0,
+      9399152
+    ],
+    "ui/cityrebuildstoryui": [
+      15,
+      0,
+      2105353
+    ],
+    "ui/cityrebuildtasksui": [
+      13,
+      0,
+      1796661
+    ],
+    "ui/classui_atlas": [
+      13,
+      0,
+      121729
+    ],
+    "ui/clemenceaumainrepage_atlas": [
+      4,
+      0,
+      1669333
+    ],
+    "ui/clickeffectdorm": [
+      5,
+      0,
+      25468
+    ],
+    "ui/cluebookui": [
+      90,
+      0,
+      17304239
+    ],
+    "ui/cluebuffselectui": [
+      90,
+      0,
+      17304239
+    ],
+    "ui/cluebuffselectui_atlas": [
+      28,
+      0,
+      1422998
+    ],
+    "ui/cluegroupsingleui": [
+      90,
+      0,
+      17304239
+    ],
+    "ui/cluemapui": [
+      90,
+      0,
+      17304239
+    ],
+    "ui/cluetasksui": [
+      100,
+      0,
+      17060500
+    ],
+    "ui/collectionbookui_atlas": [
+      37,
+      0,
+      741916
+    ],
+    "ui/collectioneventptpage": [
+      4,
+      0,
+      1612576
+    ],
+    "ui/collectionui_atlas": [
+      59,
+      0,
+      559188
+    ],
+    "ui/coloring_atlas": [
+      27,
+      0,
+      115270
+    ],
+    "ui/coloringanshanui": [
+      1,
+      0,
+      10776
+    ],
+    "ui/coloringanshanui_atlas": [
+      10,
+      0,
+      1187423
+    ],
+    "ui/coloringillustriousui": [
+      1,
+      0,
+      10776
+    ],
+    "ui/coloringillustriousui_atlas": [
+      10,
+      0,
+      1101639
+    ],
+    "ui/coloringjupiterui": [
+      1,
+      0,
+      10776
+    ],
+    "ui/coloringjupiterui_atlas": [
+      11,
+      0,
+      824131
+    ],
+    "ui/coloringmingui": [
+      1,
+      0,
+      10776
+    ],
+    "ui/coloringmingui_atlas": [
+      10,
+      0,
+      982977
+    ],
+    "ui/coloringui": [
+      1,
+      0,
+      10776
+    ],
+    "ui/combathpbarskinelite_20250327": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinelite_20250520": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinelite_20250912": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinelite_20251218": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinelite_20260226": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinelite_20260520": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinelite_20260715": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinelite_20260908": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinelite_20261112": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20240701": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20240912": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20240913": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20241107": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20241209": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20250123": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20250227": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20250327": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20250529": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20250724": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20250925": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20251113": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20251120": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20251211": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20260129": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20260326": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20260528": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20260730": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20260924": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20261119": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarskinnormal_20261203": [
+      4,
+      0,
+      3166
+    ],
+    "ui/combathpbarstandard": [
+      2,
+      0,
+      2312
+    ],
+    "ui/combathppopskinelite_20250327": [
+      4,
+      0,
+      19643
+    ],
+    "ui/combathppopskinelite_20250520": [
+      1,
+      0,
+      25054
+    ],
+    "ui/combathppopskinelite_20250912": [
+      2,
+      0,
+      23617
+    ],
+    "ui/combathppopskinelite_20251218": [
+      4,
+      0,
+      14929
+    ],
+    "ui/combathppopskinelite_20260226": [
+      13,
+      0,
+      349760
+    ],
+    "ui/combathppopskinelite_20260520": [
+      3,
+      0,
+      51569
+    ],
+    "ui/combathppopskinelite_20260715": [
+      3,
+      0,
+      8613
+    ],
+    "ui/combathppopskinelite_20260908": [
+      2,
+      0,
+      48946
+    ],
+    "ui/combathppopskinelite_20261112": [
+      4,
+      0,
+      35029
+    ],
+    "ui/combathppopskinnormal_20240913": [
+      6,
+      0,
+      23729
+    ],
+    "ui/combathppopskinnormal_20241209": [
+      5,
+      0,
+      30213
+    ],
+    "ui/combathppopskinnormal_20250227": [
+      5,
+      0,
+      37982
+    ],
+    "ui/combatskinrare": [
+      14,
+      0,
+      27926
+    ],
+    "ui/combatui": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatui_atlas": [
+      51,
+      0,
+      575290
+    ],
+    "ui/combatuiskinelite_20250327": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinelite_20250327/spine": [
+      99,
+      2,
+      2903735
+    ],
+    "ui/combatuiskinelite_20250520": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinelite_20250520/spine": [
+      133,
+      2,
+      6529876
+    ],
+    "ui/combatuiskinelite_20250912": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinelite_20250912/spine": [
+      126,
+      2,
+      6101794
+    ],
+    "ui/combatuiskinelite_20251218": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinelite_20251218/spine": [
+      161,
+      2,
+      4661290
+    ],
+    "ui/combatuiskinelite_20260226": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinelite_20260226/spine": [
+      191,
+      2,
+      5315866
+    ],
+    "ui/combatuiskinelite_20260520": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinelite_20260520/spine": [
+      140,
+      2,
+      7578245
+    ],
+    "ui/combatuiskinelite_20260715": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinelite_20260715/spine": [
+      122,
+      2,
+      2236352
+    ],
+    "ui/combatuiskinelite_20260908": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinelite_20260908/spine": [
+      135,
+      2,
+      4466744
+    ],
+    "ui/combatuiskinelite_20261112": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinelite_20261112/spine": [
+      149,
+      2,
+      3957913
+    ],
+    "ui/combatuiskinnormal_20240701": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20240912": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20240913": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20241107": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20241209": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20241209/spine": [
+      83,
+      2,
+      2846866
+    ],
+    "ui/combatuiskinnormal_20250123": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20250227": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20250227/spine": [
+      84,
+      2,
+      4159081
+    ],
+    "ui/combatuiskinnormal_20250327": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20250529": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20250724": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20250925": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20251113": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20251120": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20251211": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20260129": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20260326": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20260528": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20260730": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20260924": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20261119": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuiskinnormal_20261203": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuistandard": [
+      18,
+      0,
+      243982
+    ],
+    "ui/combatuistandard_atlas": [
+      72,
+      0,
+      828683
+    ],
+    "ui/commandboxesui_atlas": [
+      52,
+      0,
+      351013
+    ],
+    "ui/commanderbuildresultui_atlas": [
+      10,
+      0,
+      3551259
+    ],
+    "ui/commandercommomui_atlas": [
+      9,
+      0,
+      27745
+    ],
+    "ui/commanderformation_atlas": [
+      7,
+      0,
+      33844
+    ],
+    "ui/commanderhome_atlas": [
+      33,
+      0,
+      417655
+    ],
+    "ui/commanderhomelevelui_atlas": [
+      17,
+      0,
+      35684
+    ],
+    "ui/commanderinfoui_atlas": [
+      39,
+      0,
+      208952
+    ],
+    "ui/commandermanualui": [
+      46,
+      0,
+      2815345
+    ],
+    "ui/commanderplayui_atlas": [
+      17,
+      0,
+      63676
+    ],
+    "ui/commanderrenamepanel_atlas": [
+      5,
+      0,
+      17858
+    ],
+    "ui/commanderreserveui_atlas": [
+      24,
+      0,
+      240577
+    ],
+    "ui/commandertalentpanel_atlas": [
+      31,
+      0,
+      76303
+    ],
+    "ui/commandroomui_atlas": [
+      91,
+      0,
+      329773
+    ],
+    "ui/commissioninfoui4mellow_atlas": [
+      23,
+      0,
+      711991
+    ],
+    "ui/commissioninfoui_atlas": [
+      41,
+      0,
+      975020
+    ],
+    "ui/commonui_atlas": [
+      136,
+      0,
+      649979
+    ],
+    "ui/compensateui_atlas": [
+      16,
+      0,
+      20796
+    ],
+    "ui/conglingkaishi": [
+      4,
+      0,
+      248016
+    ],
+    "ui/consumegemsigninpage": [
+      23,
+      0,
+      2523244
+    ],
+    "ui/continuousoperationui_atlas": [
+      5,
+      0,
+      22756
+    ],
+    "ui/continuousoperationwindowui_atlas": [
+      2,
+      0,
+      1014
+    ],
+    "ui/courtyardfeastattachments": [
+      1,
+      0,
+      44845
+    ],
+    "ui/courtyardfeaststoreymodule": [
+      1,
+      0,
+      8358
+    ],
+    "ui/courtyardfeaststoreymodule/spine": [
+      1,
+      2,
+      9069
+    ],
+    "ui/courtyardlute_atlas": [
+      21,
+      0,
+      3283025
+    ],
+    "ui/courtyardplaytheluteui": [
+      2,
+      0,
+      136827
+    ],
+    "ui/courtyardreversepacmanstoreymodule": [
+      1,
+      0,
+      8358
+    ],
+    "ui/courtyardreversepacmanstoreymodule/spine": [
+      1,
+      2,
+      9069
+    ],
+    "ui/courtyardstoreymodule": [
+      1,
+      0,
+      8358
+    ],
+    "ui/courtyardstoreymodule/spine": [
+      1,
+      2,
+      9069
+    ],
+    "ui/courtyardstoreypreviewmodule": [
+      1,
+      0,
+      8358
+    ],
+    "ui/courtyardstoreypreviewmodule/spine": [
+      1,
+      2,
+      9069
+    ],
+    "ui/courtyardui_atlas": [
+      58,
+      0,
+      316655
+    ],
+    "ui/courtyardui_share_atlas": [
+      14,
+      0,
+      34651
+    ],
+    "ui/courtyardwindowui_atlas": [
+      31,
+      0,
+      80933
+    ],
+    "ui/cowboytownbackhillui": [
+      12,
+      0,
+      4247909
+    ],
+    "ui/crossroadgameui_atlas": [
+      68,
+      0,
+      8278827
+    ],
+    "ui/crossroadgameui_atlas/spine": [
+      68,
+      48,
+      9075699
+    ],
+    "ui/crusingdisplayactpage27_atlas": [
+      6,
+      0,
+      3608534
+    ],
+    "ui/crusingdisplayactpage28": [
+      6,
+      0,
+      3501807
+    ],
+    "ui/crusingdisplayactpage29": [
+      6,
+      0,
+      3499300
+    ],
+    "ui/crusingdisplayactpage30": [
+      6,
+      0,
+      3838478
+    ],
+    "ui/crusingdisplayactpage31": [
+      6,
+      0,
+      3651534
+    ],
+    "ui/crusingdisplayactpage32": [
+      6,
+      0,
+      3803840
+    ],
+    "ui/crusingtaskui_atlas": [
+      31,
+      0,
+      1662929
+    ],
+    "ui/crusingui_atlas": [
+      25,
+      0,
+      716316
+    ],
+    "ui/crusingwindowui2_atlas": [
+      2,
+      0,
+      17062
+    ],
+    "ui/crusingwindowui_atlas": [
+      2,
+      0,
+      29357
+    ],
+    "ui/cryptolaliapurchaseui_atlas": [
+      8,
+      0,
+      312924
+    ],
+    "ui/cryptolaliapurchasewindowui": [
+      1,
+      0,
+      1337807
+    ],
+    "ui/cryptolaliaui": [
+      5,
+      0,
+      660185
+    ],
+    "ui/cryptolaliaui_atlas": [
+      42,
+      0,
+      714864
+    ],
+    "ui/cultivatingplantpart_atlas": [
+      18,
+      0,
+      4931967
+    ],
+    "ui/cultivatingplantpartui": [
+      3,
+      0,
+      194523
+    ],
+    "ui/dailylevelui_atlas": [
+      68,
+      0,
+      5448654
+    ],
+    "ui/dalawardpage_atlas": [
+      19,
+      0,
+      2329371
+    ],
+    "ui/dalcollabbossrushsceneui_atlas": [
+      95,
+      0,
+      16074735
+    ],
+    "ui/dalstagepage_atlas": [
+      27,
+      0,
+      7885511
+    ],
+    "ui/datealane": [
+      10,
+      0,
+      278903
+    ],
+    "ui/decodegamenumber_atlas": [
+      21,
+      0,
+      323242
+    ],
+    "ui/decodetv": [
+      49,
+      0,
+      3995072
+    ],
+    "ui/dexiv6framerepage": [
+      11,
+      0,
+      299703
+    ],
+    "ui/dexiv6taskrepage": [
+      6,
+      0,
+      1992386
+    ],
+    "ui/dexiv7ptrepage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/dianbo_line01": [
+      6,
+      0,
+      45414
+    ],
+    "ui/dianbo_line02": [
+      6,
+      0,
+      45414
+    ],
+    "ui/diehaimenghua": [
+      1,
+      0,
+      78721
+    ],
+    "ui/dimianjiguan_dimian_liao": [
+      1,
+      0,
+      55825
+    ],
+    "ui/dimianjiguan_dimian_shan": [
+      1,
+      0,
+      53752
+    ],
+    "ui/dimianjiguan_dimian_xuan": [
+      1,
+      0,
+      62569
+    ],
+    "ui/dimianjiguan_dimian_yang": [
+      1,
+      0,
+      63927
+    ],
+    "ui/dimianjiguan_dimian_yin": [
+      1,
+      0,
+      65797
+    ],
+    "ui/dingxiangzhedie": [
+      6,
+      0,
+      197379
+    ],
+    "ui/diwuzhangbadend": [
+      2,
+      0,
+      75989
+    ],
+    "ui/diwuzhangtrueend": [
+      2,
+      0,
+      75486
+    ],
+    "ui/dlhandbookui_atlas": [
+      35,
+      0,
+      2013095
+    ],
+    "ui/dlhotspringui_atlas": [
+      8,
+      0,
+      831492
+    ],
+    "ui/dlmainui_atlas": [
+      10,
+      0,
+      157736
+    ],
+    "ui/dlswitcherui_atlas": [
+      11,
+      0,
+      772528
+    ],
+    "ui/doa2medalcollectionui_atlas": [
+      104,
+      0,
+      7635272
+    ],
+    "ui/doa_saoguang_sheild": [
+      1,
+      0,
+      1795
+    ],
+    "ui/doa_saoguang_star": [
+      1,
+      0,
+      2495
+    ],
+    "ui/doacharactergiftpage": [
+      9,
+      0,
+      722651
+    ],
+    "ui/doacharactergiftpage_atlas": [
+      12,
+      0,
+      4866132
+    ],
+    "ui/doacoreactivitycollectpage": [
+      58,
+      0,
+      7146844
+    ],
+    "ui/doacoreactivitymainpage": [
+      26,
+      0,
+      7204521
+    ],
+    "ui/doacoreactivityptpage": [
+      44,
+      0,
+      5491167
+    ],
+    "ui/doacoreactivityui": [
+      53,
+      0,
+      4013587
+    ],
+    "ui/doacoreminigamepage_atlas": [
+      22,
+      0,
+      1339311
+    ],
+    "ui/doadailystorypage": [
+      1,
+      0,
+      19567
+    ],
+    "ui/doadailystorypage_atlas": [
+      47,
+      0,
+      10604449
+    ],
+    "ui/doalinkislandui_atlas": [
+      30,
+      0,
+      1436939
+    ],
+    "ui/doamedalcollectionui_atlas": [
+      85,
+      0,
+      6749222
+    ],
+    "ui/doappminigameui": [
+      4,
+      0,
+      32738
+    ],
+    "ui/doaptpage": [
+      85,
+      0,
+      4978023
+    ],
+    "ui/doayearhotspringui_atlas": [
+      18,
+      0,
+      3422166
+    ],
+    "ui/dockyardui_atlas": [
+      89,
+      0,
+      826241
+    ],
+    "ui/dongridexunluren_logo": [
+      7,
+      0,
+      1412566
+    ],
+    "ui/dorm3daccompanywindow": [
+      2,
+      0,
+      158041
+    ],
+    "ui/dorm3darphotoui": [
+      1,
+      0,
+      4615
+    ],
+    "ui/dorm3darui": [
+      1,
+      0,
+      4615
+    ],
+    "ui/dorm3dawardinfoui": [
+      2,
+      0,
+      35718
+    ],
+    "ui/dorm3dcarwashui": [
+      37,
+      0,
+      1081313
+    ],
+    "ui/dorm3dchatui": [
+      102,
+      0,
+      1729767
+    ],
+    "ui/dorm3dcollectawardui": [
+      1,
+      0,
+      436966
+    ],
+    "ui/dorm3dcollectionui": [
+      2,
+      0,
+      957372
+    ],
+    "ui/dorm3ddanceui": [
+      1,
+      0,
+      4615
+    ],
+    "ui/dorm3ddanceui_atlas": [
+      17,
+      0,
+      391863
+    ],
+    "ui/dorm3dfurnitureacesseswindow": [
+      6,
+      0,
+      14715
+    ],
+    "ui/dorm3dfurnitureconfirmwindow": [
+      6,
+      0,
+      14715
+    ],
+    "ui/dorm3dfurnitureselectui": [
+      18,
+      0,
+      1190728
+    ],
+    "ui/dorm3dfurnitureslideextraui_atlas": [
+      8,
+      0,
+      50000
+    ],
+    "ui/dorm3dgiftui": [
+      1,
+      0,
+      4615
+    ],
+    "ui/dorm3dinsmainui_atlas": [
+      42,
+      0,
+      1182098
+    ],
+    "ui/dorm3dinsphoneui_atlas": [
+      9,
+      0,
+      30235
+    ],
+    "ui/dorm3dinvitewindow": [
+      1,
+      0,
+      157583
+    ],
+    "ui/dorm3dlevelui": [
+      3,
+      0,
+      1368222
+    ],
+    "ui/dorm3dloading": [
+      2,
+      0,
+      570595
+    ],
+    "ui/dorm3dmainui": [
+      18,
+      0,
+      1478807
+    ],
+    "ui/dorm3dphotoui_atlas": [
+      96,
+      0,
+      613733
+    ],
+    "ui/dorm3dshopdetailwindow": [
+      6,
+      0,
+      143007
+    ],
+    "ui/dorm3dshopui": [
+      50,
+      0,
+      1904838
+    ],
+    "ui/dorm3dshopwindow_atlas": [
+      12,
+      0,
+      652666
+    ],
+    "ui/dorm3dskinselectlayer": [
+      8,
+      0,
+      63804
+    ],
+    "ui/dorm3dslideui": [
+      55,
+      0,
+      4179720
+    ],
+    "ui/dorm3dvolleyballui": [
+      49,
+      0,
+      3995072
+    ],
+    "ui/dorm3dvolleyballui_atlas": [
+      19,
+      0,
+      375819
+    ],
+    "ui/dormsigntwopage": [
+      4,
+      0,
+      24183
+    ],
+    "ui/dreamlandday": [
+      57,
+      0,
+      7637018
+    ],
+    "ui/dreamlandday/spine": [
+      57,
+      92,
+      7915438
+    ],
+    "ui/dreamlanddusk": [
+      56,
+      0,
+      8992808
+    ],
+    "ui/dreamlanddusk/spine": [
+      56,
+      90,
+      9286420
+    ],
+    "ui/dreamlandfullpreviewui_atlas": [
+      13,
+      0,
+      3757879
+    ],
+    "ui/dreamlandnight": [
+      57,
+      0,
+      8154293
+    ],
+    "ui/dreamlandnight/spine": [
+      57,
+      86,
+      8403276
+    ],
+    "ui/dreamtourcoreactivityui": [
+      34,
+      0,
+      5276726
+    ],
+    "ui/dreamtourmainpage": [
+      21,
+      0,
+      6129998
+    ],
+    "ui/dreamtourptpage": [
+      65,
+      0,
+      9478866
+    ],
+    "ui/dujiacunshenmishijian": [
+      4,
+      0,
+      299897
+    ],
+    "ui/dujiaoshou_line": [
+      1,
+      0,
+      19813
+    ],
+    "ui/dujiaoshou_puzzle": [
+      3,
+      0,
+      333939
+    ],
+    "ui/dujiaoshou_puzzle_line": [
+      4,
+      0,
+      353752
+    ],
+    "ui/dujiaoshou_puzzle_whole": [
+      3,
+      0,
+      333939
+    ],
+    "ui/eastereggpage_atlas": [
+      7,
+      0,
+      1009032
+    ],
+    "ui/eatfoodgamelayer": [
+      237,
+      0,
+      2732179
+    ],
+    "ui/eatfoodlayerui": [
+      15,
+      0,
+      62377
+    ],
+    "ui/educatearchiveui_atlas": [
+      12,
+      0,
+      727356
+    ],
+    "ui/educateawardinfoui": [
+      3,
+      0,
+      61993
+    ],
+    "ui/educateawardinfoui_atlas": [
+      5,
+      0,
+      1099781
+    ],
+    "ui/educatebagui": [
+      1,
+      0,
+      26275
+    ],
+    "ui/educatebagui_atlas": [
+      8,
+      0,
+      408415
+    ],
+    "ui/educatechardockui": [
+      1,
+      0,
+      168507
+    ],
+    "ui/educatecharprofileui": [
+      1,
+      0,
+      168507
+    ],
+    "ui/educatecharprofileui_atlas": [
+      32,
+      0,
+      826031
+    ],
+    "ui/educatecollectentranceui_atlas": [
+      7,
+      0,
+      466407
+    ],
+    "ui/educatecommonui_atlas": [
+      75,
+      0,
+      257885
+    ],
+    "ui/educatedockselectui_atlas": [
+      14,
+      0,
+      420687
+    ],
+    "ui/educatedockui_atlas": [
+      30,
+      0,
+      773175
+    ],
+    "ui/educateendingui_atlas": [
+      12,
+      0,
+      1837535
+    ],
+    "ui/educateitem": [
+      1,
+      0,
+      26275
+    ],
+    "ui/educatemapui_atlas": [
+      2,
+      0,
+      4310598
+    ],
+    "ui/educatememoryui_atlas": [
+      9,
+      0,
+      2234080
+    ],
+    "ui/educatemindui_atlas": [
+      11,
+      0,
+      106590
+    ],
+    "ui/educatemsgboxui": [
+      1,
+      0,
+      26275
+    ],
+    "ui/educatemsgui_atlas": [
+      8,
+      0,
+      245067
+    ],
+    "ui/educatenewcharui_atlas": [
+      2,
+      0,
+      31742
+    ],
+    "ui/educatenewsui_atlas": [
+      11,
+      0,
+      240596
+    ],
+    "ui/educateperformui_atlas": [
+      10,
+      0,
+      269246
+    ],
+    "ui/educatepolaroidui_atlas": [
+      8,
+      0,
+      1747749
+    ],
+    "ui/educatescheduleindexui_atlas": [
+      7,
+      0,
+      16333
+    ],
+    "ui/educatescheduleperformui_atlas": [
+      5,
+      0,
+      328729
+    ],
+    "ui/educatescheduleresultui": [
+      1,
+      0,
+      13246
+    ],
+    "ui/educatescheduleresultui_atlas": [
+      4,
+      0,
+      126550
+    ],
+    "ui/educatescheduleui_atlas": [
+      41,
+      0,
+      1167269
+    ],
+    "ui/educateshopui": [
+      1,
+      0,
+      26275
+    ],
+    "ui/educateshopui_atlas": [
+      12,
+      0,
+      62164
+    ],
+    "ui/educatesitedetailui_atlas": [
+      7,
+      0,
+      132325
+    ],
+    "ui/educatetargetsetui_atlas": [
+      5,
+      0,
+      5528856
+    ],
+    "ui/educatetargetui": [
+      2,
+      0,
+      60571
+    ],
+    "ui/educatetargetui_atlas": [
+      17,
+      0,
+      306674
+    ],
+    "ui/educateui": [
+      3,
+      0,
+      173275
+    ],
+    "ui/educateui_atlas": [
+      30,
+      0,
+      1241836
+    ],
+    "ui/educateunlocktip": [
+      1,
+      0,
+      22440
+    ],
+    "ui/eelteccatchuppage": [
+      1,
+      0,
+      1211821
+    ],
+    "ui/emojiinfoui_atlas": [
+      4,
+      0,
+      5047
+    ],
+    "ui/emojiui_atlas": [
+      12,
+      0,
+      19872
+    ],
+    "ui/equipcodeshareui_atlas": [
+      13,
+      0,
+      76959
+    ],
+    "ui/equipcodeui_atlas": [
+      19,
+      0,
+      191462
+    ],
+    "ui/equipmentdesignobtainwayui_atlas": [
+      7,
+      0,
+      14818
+    ],
+    "ui/equipmentdesignui_atlas": [
+      18,
+      0,
+      45473
+    ],
+    "ui/equipmentinfoui_atlas": [
+      31,
+      0,
+      769909
+    ],
+    "ui/equipmenttracebackui_atlas": [
+      19,
+      0,
+      193271
+    ],
+    "ui/equipmenttransforminfoui_atlas": [
+      3,
+      0,
+      126937
+    ],
+    "ui/equipmenttransformtreeui_atlas": [
+      43,
+      0,
+      733114
+    ],
+    "ui/equipmenttransformui_atlas": [
+      18,
+      0,
+      1476481
+    ],
+    "ui/equipmentui_atlas": [
+      62,
+      0,
+      484392
+    ],
+    "ui/escapemanorcoreactivityui": [
+      35,
+      0,
+      5299938
+    ],
+    "ui/escapemanorptpage": [
+      23,
+      0,
+      5466931
+    ],
+    "ui/escort_levels": [
+      8,
+      0,
+      137193
+    ],
+    "ui/essexframepage": [
+      4,
+      0,
+      81990
+    ],
+    "ui/essexframepage_atlas": [
+      15,
+      0,
+      3383172
+    ],
+    "ui/evaluationui_atlas": [
+      17,
+      0,
+      119078
+    ],
+    "ui/eventui_atlas": [
+      33,
+      0,
+      257831
+    ],
+    "ui/expeditionskinrepage": [
+      8,
+      0,
+      1700797
+    ],
+    "ui/fangyuzhan_1": [
+      2,
+      0,
+      10174
+    ],
+    "ui/fangyuzhan_3": [
+      1,
+      0,
+      19394
+    ],
+    "ui/fanlongneideshenguang": [
+      3,
+      0,
+      360979
+    ],
+    "ui/favor_atlas": [
+      25,
+      0,
+      968083
+    ],
+    "ui/feastgift_atlas": [
+      7,
+      0,
+      126895
+    ],
+    "ui/feastinvitation_atlas": [
+      17,
+      0,
+      3338370
+    ],
+    "ui/feastmain_atlas": [
+      20,
+      0,
+      3575175
+    ],
+    "ui/feastmaketicket_atlas": [
+      9,
+      0,
+      941201
+    ],
+    "ui/feastpuzzlepage": [
+      1,
+      0,
+      259141
+    ],
+    "ui/feastpuzzlepage/spine": [
+      1,
+      2,
+      264464
+    ],
+    "ui/feastreswindow_atlas": [
+      6,
+      0,
+      90468
+    ],
+    "ui/feasttask_atlas": [
+      30,
+      0,
+      598597
+    ],
+    "ui/feasttaskpage": [
+      6,
+      0,
+      721778
+    ],
+    "ui/feiji_ai_aijiang": [
+      1,
+      0,
+      63794
+    ],
+    "ui/feixu": [
+      37,
+      0,
+      14326
+    ],
+    "ui/feixu_hard": [
+      16,
+      0,
+      602559
+    ],
+    "ui/fengbao": [
+      3,
+      0,
+      153244
+    ],
+    "ui/fengshan": [
+      40,
+      0,
+      3602084
+    ],
+    "ui/fengshan_1": [
+      4,
+      0,
+      352368
+    ],
+    "ui/filedownloadbox_atlas": [
+      3,
+      0,
+      8212
+    ],
+    "ui/filedownloadui_atlas": [
+      3,
+      0,
+      3534
+    ],
+    "ui/film_frame": [
+      1,
+      0,
+      1663192
+    ],
+    "ui/firework_map": [
+      1,
+      0,
+      11344
+    ],
+    "ui/fireworkandspringui": [
+      43,
+      0,
+      3543339
+    ],
+    "ui/fireworkpanelui_atlas": [
+      14,
+      0,
+      204337
+    ],
+    "ui/forestvacationskinrepage": [
+      8,
+      0,
+      1519469
+    ],
+    "ui/formationsuggestionui_atlas": [
+      28,
+      0,
+      94484
+    ],
+    "ui/formationui_atlas": [
+      51,
+      0,
+      540443
+    ],
+    "ui/fragresolveui_atlas": [
+      25,
+      0,
+      370341
+    ],
+    "ui/friendinfoui_atlas": [
+      18,
+      0,
+      31833
+    ],
+    "ui/friendsui_atlas": [
+      40,
+      0,
+      299362
+    ],
+    "ui/fulankelinptpage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/fushun_combo": [
+      1,
+      0,
+      18164
+    ],
+    "ui/fuxiangxianzuozhan": [
+      6,
+      0,
+      231461
+    ],
+    "ui/fuxingdezanmeishi": [
+      3,
+      0,
+      380615
+    ],
+    "ui/galleryui_atlas": [
+      49,
+      0,
+      260366
+    ],
+    "ui/gamehallui": [
+      1,
+      0,
+      17433
+    ],
+    "ui/gamehallui_atlas": [
+      36,
+      0,
+      6851410
+    ],
+    "ui/gameroomboatadui": [
+      325,
+      0,
+      9719701
+    ],
+    "ui/gameroomcoin_atlas": [
+      6,
+      0,
+      106229
+    ],
+    "ui/gameroomcurlingui": [
+      1,
+      0,
+      56438
+    ],
+    "ui/gameroomdoappui": [
+      4,
+      0,
+      32738
+    ],
+    "ui/gameroomicecreamui": [
+      1,
+      0,
+      439087
+    ],
+    "ui/gameroomlaunchui": [
+      94,
+      0,
+      10385934
+    ],
+    "ui/gameroommusicui": [
+      20,
+      0,
+      362135
+    ],
+    "ui/gameroompipeui": [
+      94,
+      0,
+      10385934
+    ],
+    "ui/gameroomwatermelonui": [
+      1,
+      0,
+      169487
+    ],
+    "ui/gaotashangdeqiangwei": [
+      5,
+      0,
+      494137
+    ],
+    "ui/getcommanderresultui": [
+      2,
+      0,
+      10277
+    ],
+    "ui/getcommanderui": [
+      3,
+      0,
+      68829
+    ],
+    "ui/getcommanderui_atlas": [
+      26,
+      0,
+      136179
+    ],
+    "ui/getrole": [
+      4,
+      0,
+      1748434
+    ],
+    "ui/getrole_4": [
+      2,
+      0,
+      40195
+    ],
+    "ui/getrole_5": [
+      1,
+      0,
+      43833
+    ],
+    "ui/getrole_5_1": [
+      1,
+      0,
+      25710
+    ],
+    "ui/getrole_6": [
+      1,
+      0,
+      20813
+    ],
+    "ui/getrole_6_1": [
+      1,
+      0,
+      20555
+    ],
+    "ui/gezi_atlas": [
+      22,
+      0,
+      1365796
+    ],
+    "ui/geziurcoreactivityui": [
+      40,
+      0,
+      4998883
+    ],
+    "ui/geziurexchangepage": [
+      38,
+      0,
+      3555296
+    ],
+    "ui/geziurmainpage": [
+      16,
+      0,
+      4801717
+    ],
+    "ui/geziurptpage": [
+      36,
+      0,
+      8220086
+    ],
+    "ui/ghostskinpageui": [
+      38,
+      0,
+      4615792
+    ],
+    "ui/gmtui_atlas": [
+      2,
+      0,
+      24443
+    ],
+    "ui/goldexchangewindowview_atlas": [
+      3,
+      0,
+      32979
+    ],
+    "ui/gongdouhole01": [
+      3,
+      0,
+      528868
+    ],
+    "ui/gongmingdepassion": [
+      3,
+      0,
+      267467
+    ],
+    "ui/greeting_year_atlas": [
+      15,
+      0,
+      1844683
+    ],
+    "ui/gridgamereui": [
+      51,
+      0,
+      2413967
+    ],
+    "ui/guandao_houshan": [
+      1,
+      0,
+      2646
+    ],
+    "ui/guangyingfengshang": [
+      7,
+      0,
+      261865
+    ],
+    "ui/guangyun": [
+      1,
+      0,
+      66222
+    ],
+    "ui/guide_atlas": [
+      7,
+      0,
+      69245
+    ],
+    "ui/guildapplyblueui_atlas": [
+      4,
+      0,
+      80405
+    ],
+    "ui/guildapplyredui_atlas": [
+      5,
+      0,
+      68690
+    ],
+    "ui/guildbossassultui_atlas": [
+      22,
+      0,
+      211280
+    ],
+    "ui/guildbossui_atlas": [
+      23,
+      0,
+      573072
+    ],
+    "ui/guildelogfilterui_atlas": [
+      10,
+      0,
+      87004
+    ],
+    "ui/guildeventreportui_atlas": [
+      16,
+      0,
+      58012
+    ],
+    "ui/guildeventui_atlas": [
+      28,
+      0,
+      385143
+    ],
+    "ui/guildformationui_atlas": [
+      43,
+      0,
+      1031746
+    ],
+    "ui/guildmainui": [
+      5,
+      0,
+      616537
+    ],
+    "ui/guildmainui_atlas": [
+      45,
+      0,
+      545942
+    ],
+    "ui/guildmemberui_atlas": [
+      40,
+      0,
+      348468
+    ],
+    "ui/guildmissioninfoui_atlas": [
+      24,
+      0,
+      192902
+    ],
+    "ui/guildmissionui_atlas": [
+      19,
+      0,
+      18642
+    ],
+    "ui/guildmsgboxui_atlas": [
+      6,
+      0,
+      54924
+    ],
+    "ui/guildofficeblueui_atlas": [
+      20,
+      0,
+      633650
+    ],
+    "ui/guildofficeredui_atlas": [
+      16,
+      0,
+      375622
+    ],
+    "ui/guildofficeselectionui_atlas": [
+      8,
+      0,
+      71671
+    ],
+    "ui/guildofficeui_atlas": [
+      3,
+      0,
+      8916
+    ],
+    "ui/guildrankblueui_atlas": [
+      6,
+      0,
+      50358
+    ],
+    "ui/guildrankredui_atlas": [
+      8,
+      0,
+      60124
+    ],
+    "ui/guildshipequipmentui_atlas": [
+      6,
+      0,
+      15884
+    ],
+    "ui/guildtechnologyblueui_atlas": [
+      14,
+      0,
+      358944
+    ],
+    "ui/guildtechnologyredui_atlas": [
+      14,
+      0,
+      345749
+    ],
+    "ui/guildtechnologyui_atlas": [
+      12,
+      0,
+      13029
+    ],
+    "ui/guildthemeblueui_atlas": [
+      18,
+      0,
+      122311
+    ],
+    "ui/guildthemeredui_atlas": [
+      18,
+      0,
+      117042
+    ],
+    "ui/gulite_pingmu01": [
+      1,
+      0,
+      17458
+    ],
+    "ui/gulite_pingmu02": [
+      2,
+      0,
+      68275
+    ],
+    "ui/gulitemengya_1": [
+      1,
+      0,
+      15228
+    ],
+    "ui/gulitemengya_2": [
+      1,
+      0,
+      18295
+    ],
+    "ui/gulitemengya_3": [
+      1,
+      0,
+      18063
+    ],
+    "ui/gulitemengya_daoju": [
+      1,
+      0,
+      22112
+    ],
+    "ui/gulitemengya_jinbi": [
+      1,
+      0,
+      24735
+    ],
+    "ui/gulitemengya_mingyun": [
+      1,
+      0,
+      22901
+    ],
+    "ui/gulitemengya_shiyou": [
+      1,
+      0,
+      21877
+    ],
+    "ui/haerfudeteccatchuppage": [
+      4,
+      0,
+      704765
+    ],
+    "ui/haerfudeteccatchuppage_atlas": [
+      9,
+      0,
+      2600616
+    ],
+    "ui/haidao_baoxiang": [
+      1,
+      0,
+      1645
+    ],
+    "ui/haifengyuxiari": [
+      4,
+      0,
+      329597
+    ],
+    "ui/hallgloryui": [
+      1,
+      0,
+      74652
+    ],
+    "ui/hallgloryui_atlas": [
+      26,
+      0,
+      4868348
+    ],
+    "ui/happyend_jinse": [
+      2,
+      0,
+      84402
+    ],
+    "ui/happyend_lanse": [
+      2,
+      0,
+      83674
+    ],
+    "ui/harborbackhillscene_atlas": [
+      16,
+      0,
+      4681396
+    ],
+    "ui/heart/spine": [
+      0,
+      2,
+      1561
+    ],
+    "ui/heart_imas": [
+      3,
+      0,
+      20302
+    ],
+    "ui/heart_meta": [
+      2,
+      0,
+      14740
+    ],
+    "ui/heimutexiao1": [
+      1,
+      0,
+      437484
+    ],
+    "ui/heimutexiao2": [
+      2,
+      0,
+      167807
+    ],
+    "ui/heiyanawardpage_atlas": [
+      27,
+      0,
+      4476497
+    ],
+    "ui/heiyanptpage_atlas": [
+      8,
+      0,
+      3839311
+    ],
+    "ui/helanloginrepage_atlas": [
+      1,
+      0,
+      1490468
+    ],
+    "ui/helanmainrepage": [
+      6,
+      0,
+      682165
+    ],
+    "ui/helanptpage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/helenacoreactivityui": [
+      32,
+      0,
+      5258209
+    ],
+    "ui/helenaframepage": [
+      22,
+      0,
+      4252300
+    ],
+    "ui/helenaframerepage": [
+      22,
+      0,
+      4252300
+    ],
+    "ui/helenaloginpage": [
+      35,
+      0,
+      5908825
+    ],
+    "ui/helenaloginrepage": [
+      35,
+      0,
+      5908825
+    ],
+    "ui/helenamainpage": [
+      11,
+      0,
+      4396455
+    ],
+    "ui/helenamainrepage": [
+      11,
+      0,
+      4396455
+    ],
+    "ui/helenaptpage": [
+      35,
+      0,
+      5459736
+    ],
+    "ui/helenaptrepage": [
+      53,
+      0,
+      9494446
+    ],
+    "ui/helenaurexchangerepage": [
+      28,
+      0,
+      1806479
+    ],
+    "ui/hemuhao_wudihudun": [
+      1,
+      0,
+      56377
+    ],
+    "ui/heyazhiyan": [
+      6,
+      0,
+      432963
+    ],
+    "ui/hezisaoguang": [
+      2,
+      0,
+      7487
+    ],
+    "ui/hmsframerepage": [
+      11,
+      0,
+      1320944
+    ],
+    "ui/holidaycoreactivityz52page": [
+      20,
+      0,
+      4410241
+    ],
+    "ui/holidayvillagoodswindow": [
+      11,
+      0,
+      32626
+    ],
+    "ui/holidayvillaitemwindow": [
+      5,
+      0,
+      13677
+    ],
+    "ui/holidayvillamapui": [
+      71,
+      0,
+      92499959
+    ],
+    "ui/holidayvillashopui": [
+      12,
+      0,
+      244574
+    ],
+    "ui/holidayvillatasksui": [
+      13,
+      0,
+      1796661
+    ],
+    "ui/holidayvillawharfui": [
+      16,
+      0,
+      375798
+    ],
+    "ui/hololive_hongshijiguan_1": [
+      1,
+      0,
+      9188
+    ],
+    "ui/hololive_hongshijiguan_2": [
+      1,
+      0,
+      16002
+    ],
+    "ui/hololivebarday_atlas": [
+      1,
+      0,
+      72596
+    ],
+    "ui/hololivebarnight_atlas": [
+      1,
+      0,
+      90044
+    ],
+    "ui/hololivelink_bomb01": [
+      2,
+      0,
+      10279
+    ],
+    "ui/hololivemedalcollectionui_atlas": [
+      31,
+      0,
+      331869
+    ],
+    "ui/hongcaidezhongmuqu": [
+      3,
+      0,
+      338635
+    ],
+    "ui/houshanyanhua": [
+      4,
+      0,
+      228820
+    ],
+    "ui/houzhai_huaban": [
+      1,
+      0,
+      32762
+    ],
+    "ui/houzhai_paopao": [
+      1,
+      0,
+      22803
+    ],
+    "ui/houzhai_pugongying": [
+      1,
+      0,
+      12885
+    ],
+    "ui/houzhai_yinghua": [
+      1,
+      0,
+      5093
+    ],
+    "ui/houzhai_yumao01": [
+      1,
+      0,
+      4723
+    ],
+    "ui/huanchangyudingjiashimang": [
+      3,
+      0,
+      503124
+    ],
+    "ui/huangjianvpudui": [
+      2,
+      0,
+      248197
+    ],
+    "ui/huangyejiarikaihuangji": [
+      2,
+      0,
+      298093
+    ],
+    "ui/huanmengjianzouqu": [
+      4,
+      0,
+      275076
+    ],
+    "ui/huanxingcanghongzhiyan": [
+      3,
+      0,
+      551082
+    ],
+    "ui/huanyinglaidaotongxinxueyuan": [
+      1,
+      0,
+      202332
+    ],
+    "ui/huanyingmituzhe": [
+      8,
+      0,
+      478860
+    ],
+    "ui/huanyingmituzhe_lan": [
+      6,
+      0,
+      304433
+    ],
+    "ui/huanyingmituzhe_lv": [
+      6,
+      0,
+      312935
+    ],
+    "ui/huodonghuoyan": [
+      1,
+      0,
+      36756
+    ],
+    "ui/hurricanetreasurecoreactivityui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/hurricanetreasuregiftpage": [
+      3,
+      0,
+      149587
+    ],
+    "ui/hurricanetreasuregiftpage_atlas": [
+      27,
+      0,
+      3017593
+    ],
+    "ui/ice_pinmu": [
+      1,
+      0,
+      439087
+    ],
+    "ui/icestorm": [
+      21,
+      0,
+      406893
+    ],
+    "ui/icestorm_hard": [
+      4,
+      0,
+      829071
+    ],
+    "ui/iconcolorful_white": [
+      1,
+      0,
+      526
+    ],
+    "ui/idolmastermedalcollectionui_atlas": [
+      50,
+      0,
+      7055365
+    ],
+    "ui/idolmedalcollectionui2_atlas": [
+      35,
+      0,
+      1581045
+    ],
+    "ui/idolmedalcollectionui3_atlas": [
+      36,
+      0,
+      4271060
+    ],
+    "ui/imas_proposehand_0": [
+      1,
+      0,
+      186785
+    ],
+    "ui/indexui_atlas": [
+      6,
+      0,
+      17820
+    ],
+    "ui/instagramchatbackgrounds_atlas": [
+      11,
+      0,
+      1058312
+    ],
+    "ui/instagramchatui": [
+      89,
+      0,
+      988593
+    ],
+    "ui/instagrammainui": [
+      89,
+      0,
+      988593
+    ],
+    "ui/instagramui_atlas": [
+      40,
+      0,
+      139900
+    ],
+    "ui/invitepagekr_atlas": [
+      8,
+      0,
+      1364499
+    ],
+    "ui/island3dtaskacceptui": [
+      4,
+      0,
+      155506
+    ],
+    "ui/island3dtaskacceptui_atlas": [
+      7,
+      0,
+      93831
+    ],
+    "ui/island3dtaskui": [
+      6,
+      0,
+      57694
+    ],
+    "ui/island3dtaskui_atlas": [
+      33,
+      0,
+      237185
+    ],
+    "ui/islandachievementui_atlas": [
+      21,
+      0,
+      307806
+    ],
+    "ui/islandachvdetailui": [
+      6,
+      0,
+      162025
+    ],
+    "ui/islandactionopui": [
+      3,
+      0,
+      214878
+    ],
+    "ui/islandactionpreviewui_atlas": [
+      15,
+      0,
+      148145
+    ],
+    "ui/islandactivitycheatetaverndailysignpage": [
+      13,
+      0,
+      1232675
+    ],
+    "ui/islandactivityspecialorderpage_atlas": [
+      23,
+      0,
+      2085874
+    ],
+    "ui/islandactivityspecialorders2page_atlas": [
+      25,
+      0,
+      1993246
+    ],
+    "ui/islandactivityspecialorders3page_atlas": [
+      22,
+      0,
+      1139971
+    ],
+    "ui/islandactivityspecialorders5page_atlas": [
+      24,
+      0,
+      3000941
+    ],
+    "ui/islandactivitysurveypage_atlas": [
+      8,
+      0,
+      1940447
+    ],
+    "ui/islandanimationoptpl": [
+      1,
+      0,
+      27213
+    ],
+    "ui/islandautocollectawarddisplayui": [
+      1,
+      0,
+      13246
+    ],
+    "ui/islandautomaticcollectionpanel_atlas": [
+      11,
+      0,
+      1029430
+    ],
+    "ui/islandawarddisplay4shipbreakui": [
+      1,
+      0,
+      13246
+    ],
+    "ui/islandawarddisplay4signgiftui": [
+      1,
+      0,
+      13246
+    ],
+    "ui/islandawarddisplayforshipskillui": [
+      1,
+      0,
+      13246
+    ],
+    "ui/islandawarddisplayui": [
+      1,
+      0,
+      13246
+    ],
+    "ui/islandbookcharui": [
+      2,
+      0,
+      73950
+    ],
+    "ui/islandbookfishui": [
+      2,
+      0,
+      73950
+    ],
+    "ui/islandbookitemui": [
+      2,
+      0,
+      73950
+    ],
+    "ui/islandbooknpcui": [
+      2,
+      0,
+      73950
+    ],
+    "ui/islandbookui_atlas": [
+      50,
+      0,
+      1654607
+    ],
+    "ui/islandcardui_atlas": [
+      26,
+      0,
+      36794
+    ],
+    "ui/islandcarloading": [
+      2,
+      0,
+      251418
+    ],
+    "ui/islandcarloading/spine": [
+      2,
+      2,
+      276292
+    ],
+    "ui/islandchatui_atlas": [
+      7,
+      0,
+      18694
+    ],
+    "ui/islandcheatertavernfinishui": [
+      4,
+      0,
+      76934
+    ],
+    "ui/islandcheatertavernmainui": [
+      1,
+      0,
+      16903
+    ],
+    "ui/islandcheatertavernptpage_atlas": [
+      16,
+      0,
+      1184080
+    ],
+    "ui/islandcheatertavernui_atlas": [
+      57,
+      0,
+      2211870
+    ],
+    "ui/islandcollecthudui_atlas": [
+      4,
+      0,
+      7640
+    ],
+    "ui/islandcommonui_atlas": [
+      51,
+      0,
+      245352
+    ],
+    "ui/islandcommonupgradedisplayui": [
+      1,
+      0,
+      13246
+    ],
+    "ui/islanddecorationui_atlas": [
+      61,
+      0,
+      135503
+    ],
+    "ui/islanddeviceui": [
+      2,
+      0,
+      6807
+    ],
+    "ui/islanddeviceui_atlas": [
+      36,
+      0,
+      439594
+    ],
+    "ui/islanddrawawardpage": [
+      6,
+      0,
+      423887
+    ],
+    "ui/islanddrawawardpage_atlas": [
+      75,
+      0,
+      4631244
+    ],
+    "ui/islanddressui_atlas": [
+      42,
+      0,
+      149194
+    ],
+    "ui/islandexchangeui": [
+      12,
+      0,
+      193106
+    ],
+    "ui/islandexchangeui_atlas": [
+      17,
+      0,
+      217291
+    ],
+    "ui/islandfishingopui": [
+      4,
+      0,
+      49745
+    ],
+    "ui/islandfishingqteui": [
+      20,
+      0,
+      425121
+    ],
+    "ui/islandfishingui_atlas": [
+      29,
+      0,
+      364832
+    ],
+    "ui/islandflowerfieldui": [
+      3,
+      0,
+      580146
+    ],
+    "ui/islandflowerfieldui/spine": [
+      3,
+      6,
+      1416552
+    ],
+    "ui/islandflowerfieldui_atlas": [
+      10,
+      0,
+      1084839
+    ],
+    "ui/islandformulaselectnewui_atlas": [
+      22,
+      0,
+      590306
+    ],
+    "ui/islandframeui_atlas": [
+      9,
+      0,
+      3554071
+    ],
+    "ui/islandfriendui": [
+      3,
+      0,
+      48940
+    ],
+    "ui/islandfriendui_atlas": [
+      49,
+      0,
+      226754
+    ],
+    "ui/islandgamecatchlimitui": [
+      8,
+      0,
+      31023
+    ],
+    "ui/islandgamejiujiulimitui": [
+      8,
+      0,
+      31023
+    ],
+    "ui/islandgamestonelimitui": [
+      8,
+      0,
+      31023
+    ],
+    "ui/islandgetshipui_atlas": [
+      3,
+      0,
+      29577
+    ],
+    "ui/islandindexui_atlas": [
+      7,
+      0,
+      20123
+    ],
+    "ui/islandinventoryui_atlas": [
+      14,
+      0,
+      23661
+    ],
+    "ui/islandinviteui_atlas": [
+      5,
+      0,
+      108493
+    ],
+    "ui/islandlevelui_atlas": [
+      20,
+      0,
+      591265
+    ],
+    "ui/islandmalldelegationui": [
+      1,
+      0,
+      45526
+    ],
+    "ui/islandmanagecommonui_atlas": [
+      14,
+      0,
+      46455
+    ],
+    "ui/islandmanageui_atlas": [
+      6,
+      0,
+      8467
+    ],
+    "ui/islandmapui_atlas": [
+      20,
+      0,
+      221445
+    ],
+    "ui/islandmechataskdescpage": [
+      18,
+      0,
+      1310233
+    ],
+    "ui/islandmechataskpage": [
+      18,
+      0,
+      1310233
+    ],
+    "ui/islandmsgboxui_atlas": [
+      28,
+      0,
+      133351
+    ],
+    "ui/islandnewsetting_atlas": [
+      25,
+      0,
+      851607
+    ],
+    "ui/islandorderdescui_atlas": [
+      8,
+      0,
+      64132
+    ],
+    "ui/islandorderlevelinfoui_atlas": [
+      10,
+      0,
+      327407
+    ],
+    "ui/islandorderui_atlas": [
+      20,
+      0,
+      308610
+    ],
+    "ui/islandplaneloading": [
+      2,
+      0,
+      146776
+    ],
+    "ui/islandplaneloading/spine": [
+      2,
+      2,
+      173458
+    ],
+    "ui/islandplayroominfoviewerui": [
+      1,
+      0,
+      10999
+    ],
+    "ui/islandplayroominvitepopui_atlas": [
+      6,
+      0,
+      19396
+    ],
+    "ui/islandplayroomui_atlas": [
+      75,
+      0,
+      4612791
+    ],
+    "ui/islandpostmanageui_atlas": [
+      20,
+      0,
+      252134
+    ],
+    "ui/islandpostmsgboxui_atlas": [
+      15,
+      0,
+      445388
+    ],
+    "ui/islandproductroledelegationui": [
+      1,
+      0,
+      45526
+    ],
+    "ui/islandqtegameui": [
+      8,
+      0,
+      2572223
+    ],
+    "ui/islandqtegameui/spine": [
+      8,
+      17,
+      4530104
+    ],
+    "ui/islandqtegameui_atlas": [
+      24,
+      0,
+      358463
+    ],
+    "ui/islandrestaurantrankui_atlas": [
+      5,
+      0,
+      1910
+    ],
+    "ui/islandrestaurantsettleui_atlas": [
+      19,
+      0,
+      31153
+    ],
+    "ui/islandrestaurantui_atlas": [
+      26,
+      0,
+      114681
+    ],
+    "ui/islandrestaurantupgradeui": [
+      3,
+      0,
+      5777
+    ],
+    "ui/islandroledelegationui": [
+      1,
+      0,
+      45526
+    ],
+    "ui/islandroledelegationui_atlas": [
+      48,
+      0,
+      194587
+    ],
+    "ui/islandseasonactivitypanel_atlas": [
+      9,
+      0,
+      100102
+    ],
+    "ui/islandseasonptui_atlas": [
+      9,
+      0,
+      103614
+    ],
+    "ui/islandseasonrankui_atlas": [
+      19,
+      0,
+      927207
+    ],
+    "ui/islandseasonreviewui_atlas": [
+      17,
+      0,
+      203525
+    ],
+    "ui/islandseasontaskui_atlas": [
+      6,
+      0,
+      181226
+    ],
+    "ui/islandseasontheme1_atlas": [
+      2,
+      0,
+      378385
+    ],
+    "ui/islandseasontheme2_atlas": [
+      2,
+      0,
+      130608
+    ],
+    "ui/islandseasontheme3_atlas": [
+      2,
+      0,
+      230788
+    ],
+    "ui/islandseasontheme4_atlas": [
+      2,
+      0,
+      110404
+    ],
+    "ui/islandseasontheme5_atlas": [
+      2,
+      0,
+      200480
+    ],
+    "ui/islandseasonui_atlas": [
+      11,
+      0,
+      24584
+    ],
+    "ui/islandseekgameui_atlas": [
+      2,
+      0,
+      99154
+    ],
+    "ui/islandselectshipcard_atlas": [
+      22,
+      0,
+      50041
+    ],
+    "ui/islandsetmealhandbookui_atlas": [
+      17,
+      0,
+      165019
+    ],
+    "ui/islandshiporderui": [
+      1,
+      0,
+      127378
+    ],
+    "ui/islandshiporderui_atlas": [
+      38,
+      0,
+      744493
+    ],
+    "ui/islandshipselectui": [
+      3,
+      0,
+      12124
+    ],
+    "ui/islandshipselectui_atlas": [
+      22,
+      0,
+      832749
+    ],
+    "ui/islandshipui_atlas": [
+      69,
+      0,
+      241209
+    ],
+    "ui/islandshopexchangeui": [
+      12,
+      0,
+      193106
+    ],
+    "ui/islandshopui": [
+      4,
+      0,
+      17550
+    ],
+    "ui/islandshopui_atlas": [
+      63,
+      0,
+      4077365
+    ],
+    "ui/islandsignpage_atlas": [
+      8,
+      0,
+      855743
+    ],
+    "ui/islandsystemunlockmsgbox": [
+      9,
+      0,
+      208143
+    ],
+    "ui/islandtakephotoui_atlas": [
+      27,
+      0,
+      151651
+    ],
+    "ui/islandtaskicon_atlas": [
+      41,
+      0,
+      1188953
+    ],
+    "ui/islandtaskui_atlas": [
+      75,
+      0,
+      4794673
+    ],
+    "ui/islandtechawardui_atlas": [
+      4,
+      0,
+      140568
+    ],
+    "ui/islandtechcentretpl": [
+      5,
+      0,
+      173260
+    ],
+    "ui/islandtechdetailui_atlas": [
+      16,
+      0,
+      235448
+    ],
+    "ui/islandtechnologyui": [
+      4,
+      0,
+      70280
+    ],
+    "ui/islandtechnologyui_atlas": [
+      22,
+      0,
+      370423
+    ],
+    "ui/islandtechquickui_atlas": [
+      12,
+      0,
+      88791
+    ],
+    "ui/islandticketui_atlas": [
+      16,
+      0,
+      129259
+    ],
+    "ui/islandtopheadhudui": [
+      1,
+      0,
+      27213
+    ],
+    "ui/islandtradeactivitypage_atlas": [
+      5,
+      0,
+      145528
+    ],
+    "ui/islandtradepricetrendui": [
+      1,
+      0,
+      265414
+    ],
+    "ui/islandtradeui": [
+      3,
+      0,
+      12276
+    ],
+    "ui/islandui_atlas": [
+      67,
+      0,
+      584638
+    ],
+    "ui/islandupgradedisplayui_atlas": [
+      14,
+      0,
+      870615
+    ],
+    "ui/islandupgrademsgboxui_atlas": [
+      11,
+      0,
+      555706
+    ],
+    "ui/islandvisitorui_atlas": [
+      14,
+      0,
+      151283
+    ],
+    "ui/islandworldmapbuilddetail_atlas": [
+      1,
+      0,
+      17422
+    ],
+    "ui/islandworldmapui_atlas": [
+      3,
+      0,
+      1471661
+    ],
+    "ui/item_duang5": [
+      1,
+      0,
+      2253
+    ],
+    "ui/japan2024anniversarymainrepage": [
+      5,
+      0,
+      2638693
+    ],
+    "ui/jianchuanxiufu_04": [
+      3,
+      0,
+      40452
+    ],
+    "ui/jiaohuishijiedehuguang": [
+      6,
+      0,
+      286169
+    ],
+    "ui/jiarihangxian": [
+      6,
+      0,
+      374570
+    ],
+    "ui/jiarihangxianshanyaohaibin": [
+      10,
+      0,
+      412348
+    ],
+    "ui/jiarixintiaodayoulun_bai": [
+      3,
+      0,
+      747360
+    ],
+    "ui/jiarixintiaodayoulun_hei": [
+      3,
+      0,
+      406702
+    ],
+    "ui/jichang": [
+      1,
+      0,
+      3167
+    ],
+    "ui/jienuowadeyanhuo": [
+      3,
+      0,
+      922907
+    ],
+    "ui/jingweiluoxuan": [
+      2,
+      0,
+      688302
+    ],
+    "ui/jiujiuexpeditioncollctionui_atlas": [
+      19,
+      0,
+      3704384
+    ],
+    "ui/jiujiuexpeditiongameview_atlas": [
+      33,
+      0,
+      11359753
+    ],
+    "ui/joinguildui_atlas": [
+      27,
+      0,
+      272595
+    ],
+    "ui/jp7thptrepage": [
+      7,
+      0,
+      1447968
+    ],
+    "ui/jufengyuchengmianzhihai": [
+      4,
+      0,
+      462618
+    ],
+    "ui/jufengyuqingchunzhiquan": [
+      3,
+      0,
+      358888
+    ],
+    "ui/jufengyuwuaihuilang": [
+      16,
+      0,
+      614257
+    ],
+    "ui/jufengyuziyouqundao": [
+      6,
+      0,
+      685605
+    ],
+    "ui/jufengyuziyouqundao_fullscreen": [
+      7,
+      0,
+      685684
+    ],
+    "ui/juqing_mofazhen": [
+      19,
+      0,
+      1098727
+    ],
+    "ui/juqingshitou": [
+      1,
+      0,
+      193480
+    ],
+    "ui/kindergartenui": [
+      1,
+      0,
+      48525
+    ],
+    "ui/kindergartenui_atlas": [
+      17,
+      0,
+      404081
+    ],
+    "ui/kizunajamming": [
+      2,
+      0,
+      1056259
+    ],
+    "ui/kongxiangjiaohuidian": [
+      3,
+      0,
+      1031439
+    ],
+    "ui/l2dboundsui_atlas": [
+      1,
+      0,
+      1126
+    ],
+    "ui/l2dui_atlas": [
+      13,
+      0,
+      43258
+    ],
+    "ui/lafei_line": [
+      1,
+      0,
+      17168
+    ],
+    "ui/lafei_puzzle": [
+      3,
+      0,
+      112649
+    ],
+    "ui/lafei_puzzle_line": [
+      4,
+      0,
+      129817
+    ],
+    "ui/lafei_puzzle_whole": [
+      3,
+      0,
+      112649
+    ],
+    "ui/laisha_kongzhi_saoguang": [
+      1,
+      0,
+      8801
+    ],
+    "ui/laisha_kongzhi_xuanzhong": [
+      1,
+      0,
+      8185
+    ],
+    "ui/laisha_ui_jiesuo": [
+      2,
+      0,
+      59498
+    ],
+    "ui/laiziyuanweidetianshi": [
+      1,
+      0,
+      194760
+    ],
+    "ui/latestskinshopui": [
+      9,
+      0,
+      20617
+    ],
+    "ui/launchballgameui": [
+      94,
+      0,
+      10385934
+    ],
+    "ui/launchballtaskui_atlas": [
+      25,
+      0,
+      3202645
+    ],
+    "ui/lemarspage_atlas": [
+      6,
+      0,
+      561344
+    ],
+    "ui/lemarsreskinpage": [
+      7,
+      0,
+      648417
+    ],
+    "ui/levelambushview_atlas": [
+      11,
+      0,
+      116212
+    ],
+    "ui/leveldropuppage_atlas": [
+      3,
+      0,
+      2063026
+    ],
+    "ui/levelfleetselectview_atlas": [
+      69,
+      0,
+      548459
+    ],
+    "ui/levelinfospui": [
+      15,
+      0,
+      3893670
+    ],
+    "ui/levelinfospui_atlas": [
+      11,
+      0,
+      60937
+    ],
+    "ui/levelmainscene": [
+      1,
+      0,
+      3596
+    ],
+    "ui/levelmainscene_atlas": [
+      94,
+      0,
+      2396050
+    ],
+    "ui/levelremasterview_atlas": [
+      21,
+      0,
+      97909
+    ],
+    "ui/levelrepairview_atlas": [
+      2,
+      0,
+      18547
+    ],
+    "ui/levelselectatelieryumia": [
+      1,
+      0,
+      2955
+    ],
+    "ui/levelselectatelieryumia_atlas": [
+      45,
+      0,
+      182934
+    ],
+    "ui/levelselectexspui": [
+      4,
+      0,
+      31634
+    ],
+    "ui/levelselectspui_atlas": [
+      41,
+      0,
+      212570
+    ],
+    "ui/levelstageateliermaterialtoast_atlas": [
+      2,
+      0,
+      2773
+    ],
+    "ui/levelstagecombopanel_atlas": [
+      5,
+      0,
+      37629
+    ],
+    "ui/levelstagedoafeverpanel": [
+      1,
+      0,
+      25830
+    ],
+    "ui/levelstagedoafeverpanel_atlas": [
+      22,
+      0,
+      4614888
+    ],
+    "ui/levelstageimasfeverpanel_atlas": [
+      6,
+      0,
+      37039
+    ],
+    "ui/levelstageinfoview_atlas": [
+      26,
+      0,
+      115894
+    ],
+    "ui/levelstagessssfeverpanel_atlas": [
+      13,
+      0,
+      118305
+    ],
+    "ui/levelstageview_atlas": [
+      42,
+      0,
+      253611
+    ],
+    "ui/levelstrategyview_atlas": [
+      1,
+      0,
+      79
+    ],
+    "ui/levelui2_atlas": [
+      4,
+      0,
+      72684
+    ],
+    "ui/levelup": [
+      1,
+      0,
+      23778
+    ],
+    "ui/lianjinshushiyumimiyijiqundao": [
+      3,
+      0,
+      416103
+    ],
+    "ui/lianjinshushiyutianjijiaohuizhita": [
+      4,
+      0,
+      710729
+    ],
+    "ui/light01": [
+      1,
+      0,
+      10167
+    ],
+    "ui/lihui_aijier": [
+      10,
+      0,
+      1691520
+    ],
+    "ui/lihui_bisimaiz": [
+      6,
+      0,
+      282701
+    ],
+    "ui/lihui_dadi": [
+      3,
+      0,
+      587301
+    ],
+    "ui/lihui_dahuangfengii_2": [
+      1,
+      0,
+      41160
+    ],
+    "ui/lihui_gaoxiong_6": [
+      3,
+      0,
+      151445
+    ],
+    "ui/lihui_haixiao_3_doa": [
+      4,
+      0,
+      609750
+    ],
+    "ui/lihui_jinkela": [
+      1,
+      0,
+      9332
+    ],
+    "ui/lihui_jinshi": [
+      1,
+      0,
+      2646
+    ],
+    "ui/lihui_mabuerheide_5": [
+      1,
+      0,
+      20948
+    ],
+    "ui/lihui_shi": [
+      1,
+      0,
+      13166
+    ],
+    "ui/lihui_suweiaitongmeng_4": [
+      1,
+      0,
+      3367
+    ],
+    "ui/lihui_tiejiaohao_2": [
+      1,
+      0,
+      13166
+    ],
+    "ui/lihui_wuzang": [
+      6,
+      0,
+      170673
+    ],
+    "ui/lihui_xianghe_4": [
+      1,
+      0,
+      38046
+    ],
+    "ui/lihui_xingdengbao": [
+      3,
+      0,
+      563271
+    ],
+    "ui/lihui_yixian_4": [
+      1,
+      0,
+      5326
+    ],
+    "ui/lihui_yuekechengii_2": [
+      2,
+      0,
+      31689
+    ],
+    "ui/linbo_line": [
+      1,
+      0,
+      20914
+    ],
+    "ui/linbo_puzzle": [
+      3,
+      0,
+      117194
+    ],
+    "ui/linbo_puzzle_line": [
+      4,
+      0,
+      138108
+    ],
+    "ui/linbo_puzzle_whole": [
+      3,
+      0,
+      117194
+    ],
+    "ui/linerbackhillui": [
+      3,
+      0,
+      93171
+    ],
+    "ui/linerbackhillui_atlas": [
+      21,
+      0,
+      5872048
+    ],
+    "ui/linermainui": [
+      23,
+      0,
+      2762727
+    ],
+    "ui/linermainui_atlas": [
+      108,
+      0,
+      5376169
+    ],
+    "ui/lingshiguangting": [
+      3,
+      0,
+      356268
+    ],
+    "ui/linklinkui_atlas": [
+      34,
+      0,
+      1613882
+    ],
+    "ui/liquorfloorui": [
+      7,
+      0,
+      374420
+    ],
+    "ui/liquorfloorui_atlas": [
+      108,
+      0,
+      17410509
+    ],
+    "ui/littlemusashipage": [
+      19,
+      0,
+      1143365
+    ],
+    "ui/littlemusashipage_atlas": [
+      19,
+      0,
+      1170997
+    ],
+    "ui/littleyunxianpage": [
+      1,
+      0,
+      13579
+    ],
+    "ui/littleyunxianpage_atlas": [
+      19,
+      0,
+      2552362
+    ],
+    "ui/livestart": [
+      4,
+      0,
+      899226
+    ],
+    "ui/livestart_ac": [
+      4,
+      0,
+      899226
+    ],
+    "ui/livestart_alizarin": [
+      4,
+      0,
+      899226
+    ],
+    "ui/livestart_cyanidin": [
+      4,
+      0,
+      899226
+    ],
+    "ui/livingareacoverui_atlas": [
+      8,
+      0,
+      41124
+    ],
+    "ui/liwucaijian_caidai": [
+      1,
+      0,
+      3936
+    ],
+    "ui/loadcombatui_atlas": [
+      33,
+      0,
+      683882
+    ],
+    "ui/loading_atlas": [
+      1,
+      0,
+      4679
+    ],
+    "ui/login_santa_atlas": [
+      3,
+      0,
+      48423
+    ],
+    "ui/login_year_atlas": [
+      5,
+      0,
+      71668
+    ],
+    "ui/loginsignre3page": [
+      1,
+      0,
+      1330636
+    ],
+    "ui/loginui2_atlas": [
+      52,
+      0,
+      267542
+    ],
+    "ui/logo_beijingxuqu": [
+      1,
+      0,
+      36901
+    ],
+    "ui/longgong_huo_1": [
+      1,
+      0,
+      22319
+    ],
+    "ui/longgong_jinzhi_2": [
+      2,
+      0,
+      87724
+    ],
+    "ui/longgong_shenming_1": [
+      1,
+      0,
+      29624
+    ],
+    "ui/longgong_shui_1": [
+      1,
+      0,
+      19138
+    ],
+    "ui/longgong_tu_1": [
+      1,
+      0,
+      15355
+    ],
+    "ui/lotteryforchtui_atlas": [
+      22,
+      0,
+      309027
+    ],
+    "ui/loveletteractivityui": [
+      32,
+      0,
+      10152779
+    ],
+    "ui/loveletterdisplayui": [
+      3,
+      0,
+      11650
+    ],
+    "ui/lovelettergiftcollectui": [
+      29,
+      0,
+      10137678
+    ],
+    "ui/lovelettergroupchangeui": [
+      9,
+      0,
+      20617
+    ],
+    "ui/loveletterleveldisplayui": [
+      29,
+      0,
+      10137678
+    ],
+    "ui/luminousframepage": [
+      8,
+      0,
+      1577214
+    ],
+    "ui/luminousloginpage": [
+      1,
+      0,
+      1647282
+    ],
+    "ui/luminousmainpage": [
+      1,
+      0,
+      13579
+    ],
+    "ui/luminousmainpage_atlas": [
+      7,
+      0,
+      2199800
+    ],
+    "ui/luminousptpage": [
+      10,
+      0,
+      1955319
+    ],
+    "ui/luminousptrepage": [
+      10,
+      0,
+      1955319
+    ],
+    "ui/luminoustaskpage": [
+      5,
+      0,
+      851959
+    ],
+    "ui/luminousurexpage_atlas": [
+      15,
+      0,
+      1446264
+    ],
+    "ui/luxiangji": [
+      2,
+      0,
+      19232
+    ],
+    "ui/lvzhouwangshi": [
+      2,
+      0,
+      251828
+    ],
+    "ui/lvzhouwangshi_juqing": [
+      2,
+      0,
+      223046
+    ],
+    "ui/mailui_atlas": [
+      68,
+      0,
+      527458
+    ],
+    "ui/mainbuffdescmsgboxui": [
+      61,
+      0,
+      3700261
+    ],
+    "ui/mainliveareaui": [
+      1,
+      0,
+      26275
+    ],
+    "ui/mainui_atlas": [
+      78,
+      0,
+      810711
+    ],
+    "ui/mainuisecondaryoldpanel_atlas": [
+      6,
+      0,
+      405830
+    ],
+    "ui/mainuisecondarypanel_atlas": [
+      21,
+      0,
+      1166235
+    ],
+    "ui/maizangyubianzhihua": [
+      1,
+      0,
+      357543
+    ],
+    "ui/mallawardui_atlas": [
+      17,
+      0,
+      57454
+    ],
+    "ui/mallcommonui_atlas": [
+      22,
+      0,
+      305074
+    ],
+    "ui/mallmapui": [
+      4,
+      0,
+      161247
+    ],
+    "ui/mallmapui_atlas": [
+      15,
+      0,
+      197857
+    ],
+    "ui/mallorderui": [
+      1,
+      0,
+      8081
+    ],
+    "ui/mallorderui_atlas": [
+      14,
+      0,
+      73555
+    ],
+    "ui/mallstafftpl_atlas": [
+      25,
+      0,
+      290928
+    ],
+    "ui/mallstaffui": [
+      1,
+      0,
+      8081
+    ],
+    "ui/mallstaffui_atlas": [
+      34,
+      0,
+      158134
+    ],
+    "ui/mallstorylineui_atlas": [
+      72,
+      0,
+      5431342
+    ],
+    "ui/mallsummaryui_atlas": [
+      3,
+      0,
+      636413
+    ],
+    "ui/mallui": [
+      4,
+      0,
+      161247
+    ],
+    "ui/mallui_atlas": [
+      31,
+      0,
+      1314092
+    ],
+    "ui/mallupgradeui_atlas": [
+      11,
+      0,
+      21023
+    ],
+    "ui/mangaui": [
+      24,
+      0,
+      50007
+    ],
+    "ui/mangaviewui": [
+      7,
+      0,
+      23719
+    ],
+    "ui/manyouzhedezhaomujihua": [
+      8,
+      0,
+      599175
+    ],
+    "ui/maoxiv3_hard_bingqiang01_2": [
+      1,
+      0,
+      56747
+    ],
+    "ui/maoxiv3_hard_bingqiang02_2": [
+      1,
+      0,
+      59022
+    ],
+    "ui/maoxiv3_hard_bingqiang03_2": [
+      1,
+      0,
+      54489
+    ],
+    "ui/maoxiv3_normal_bingqiang01_2": [
+      1,
+      0,
+      63130
+    ],
+    "ui/maoxiv3_normal_bingqiang02_2": [
+      1,
+      0,
+      64407
+    ],
+    "ui/maoxiv3_normal_bingqiang03_2": [
+      1,
+      0,
+      60277
+    ],
+    "ui/maoxiv3_sp_bingqiang01_2": [
+      1,
+      0,
+      57889
+    ],
+    "ui/maoxiv3_sp_bingqiang02_2": [
+      1,
+      0,
+      69161
+    ],
+    "ui/maoxiv3_sp_bingqiang03_2": [
+      1,
+      0,
+      55672
+    ],
+    "ui/maoxiv5framepage_atlas": [
+      10,
+      0,
+      976805
+    ],
+    "ui/maoxiv5loginpage_atlas": [
+      1,
+      0,
+      1465593
+    ],
+    "ui/maoxiv5mainpage_atlas": [
+      4,
+      0,
+      1622922
+    ],
+    "ui/maoxiv5ptpage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/maoxiv5ptpage_atlas": [
+      8,
+      0,
+      1485054
+    ],
+    "ui/maoxiv5taskpage_atlas": [
+      5,
+      0,
+      708581
+    ],
+    "ui/maozhuatexiao": [
+      2,
+      0,
+      17469
+    ],
+    "ui/map_1140003": [
+      2,
+      0,
+      113781
+    ],
+    "ui/map_1160001": [
+      15,
+      0,
+      993251
+    ],
+    "ui/map_1180011": [
+      2,
+      0,
+      7234
+    ],
+    "ui/map_1180012": [
+      2,
+      0,
+      10627
+    ],
+    "ui/map_1210001": [
+      20,
+      0,
+      724612
+    ],
+    "ui/map_1230001": [
+      3,
+      0,
+      325982
+    ],
+    "ui/map_1230002": [
+      2,
+      0,
+      509683
+    ],
+    "ui/map_1230003": [
+      4,
+      0,
+      244172
+    ],
+    "ui/map_1230004": [
+      2,
+      0,
+      454291
+    ],
+    "ui/map_1260001": [
+      3,
+      0,
+      13729
+    ],
+    "ui/map_1290002": [
+      1,
+      0,
+      2839
+    ],
+    "ui/map_1290004": [
+      3,
+      0,
+      37477
+    ],
+    "ui/map_1320004": [
+      4,
+      0,
+      101531
+    ],
+    "ui/map_1370001": [
+      1,
+      0,
+      72882
+    ],
+    "ui/map_1380001": [
+      1,
+      0,
+      369958
+    ],
+    "ui/map_1390002": [
+      1,
+      0,
+      350591
+    ],
+    "ui/map_14": [
+      1,
+      0,
+      200677
+    ],
+    "ui/map_1400004": [
+      2,
+      0,
+      62233
+    ],
+    "ui/map_1430001": [
+      3,
+      0,
+      42979
+    ],
+    "ui/map_1580001": [
+      1,
+      0,
+      5206
+    ],
+    "ui/map_1610004": [
+      1,
+      0,
+      6814
+    ],
+    "ui/map_1620001": [
+      2,
+      0,
+      12015
+    ],
+    "ui/map_1640004": [
+      2,
+      0,
+      99393
+    ],
+    "ui/map_1660001": [
+      1,
+      0,
+      27600
+    ],
+    "ui/map_1660002": [
+      5,
+      0,
+      98845
+    ],
+    "ui/map_1660004": [
+      2,
+      0,
+      56440
+    ],
+    "ui/map_1660005": [
+      1,
+      0,
+      53876
+    ],
+    "ui/map_1670001": [
+      12,
+      0,
+      1107605
+    ],
+    "ui/map_1680001": [
+      5,
+      0,
+      14389
+    ],
+    "ui/map_1680005": [
+      4,
+      0,
+      50853
+    ],
+    "ui/map_1700001": [
+      4,
+      0,
+      1487781
+    ],
+    "ui/map_1700001_zhuanzhi": [
+      2,
+      0,
+      781433
+    ],
+    "ui/map_1700002": [
+      3,
+      0,
+      1834780
+    ],
+    "ui/map_1700002_zhuanzhi": [
+      1,
+      0,
+      736540
+    ],
+    "ui/map_1700003": [
+      7,
+      0,
+      2273942
+    ],
+    "ui/map_1700003_zhuanzhi": [
+      3,
+      0,
+      891100
+    ],
+    "ui/map_1700004": [
+      3,
+      0,
+      1464556
+    ],
+    "ui/map_1700004_zhuanzhi": [
+      1,
+      0,
+      594494
+    ],
+    "ui/map_1700006": [
+      5,
+      0,
+      1515301
+    ],
+    "ui/map_1710002": [
+      1,
+      0,
+      44953
+    ],
+    "ui/map_1710004": [
+      1,
+      0,
+      55701
+    ],
+    "ui/map_1710005": [
+      4,
+      0,
+      131811
+    ],
+    "ui/map_1720001": [
+      3,
+      0,
+      597302
+    ],
+    "ui/map_1720002": [
+      3,
+      0,
+      812974
+    ],
+    "ui/map_1740002": [
+      1,
+      0,
+      28335
+    ],
+    "ui/map_1750004": [
+      1,
+      0,
+      19091
+    ],
+    "ui/map_1760001": [
+      2,
+      0,
+      137735
+    ],
+    "ui/map_1760002": [
+      1,
+      0,
+      691644
+    ],
+    "ui/map_1780002": [
+      2,
+      0,
+      1189525
+    ],
+    "ui/map_1780003": [
+      2,
+      0,
+      1417382
+    ],
+    "ui/map_1780004": [
+      2,
+      0,
+      1379112
+    ],
+    "ui/map_1790002": [
+      1,
+      0,
+      15981
+    ],
+    "ui/map_1790003": [
+      2,
+      0,
+      143857
+    ],
+    "ui/map_1790005": [
+      1,
+      0,
+      22130
+    ],
+    "ui/map_1800001": [
+      1,
+      0,
+      25994
+    ],
+    "ui/map_1800002": [
+      7,
+      0,
+      365411
+    ],
+    "ui/map_1810004": [
+      1,
+      0,
+      740850
+    ],
+    "ui/map_1810008": [
+      1,
+      0,
+      792506
+    ],
+    "ui/map_1830002": [
+      1,
+      0,
+      17209
+    ],
+    "ui/map_1850001": [
+      3,
+      0,
+      128318
+    ],
+    "ui/map_1850003": [
+      1,
+      0,
+      13560
+    ],
+    "ui/map_1850004": [
+      1,
+      0,
+      82216
+    ],
+    "ui/map_1860002": [
+      2,
+      0,
+      123725
+    ],
+    "ui/map_1870002": [
+      1,
+      0,
+      28171
+    ],
+    "ui/map_1880002": [
+      1,
+      0,
+      21578
+    ],
+    "ui/map_1890002": [
+      3,
+      0,
+      175552
+    ],
+    "ui/map_1890003": [
+      2,
+      0,
+      19348
+    ],
+    "ui/map_1890004": [
+      1,
+      0,
+      81520
+    ],
+    "ui/map_1900002": [
+      1,
+      0,
+      15981
+    ],
+    "ui/map_1910002": [
+      1,
+      0,
+      2646
+    ],
+    "ui/map_1910003": [
+      2,
+      0,
+      145564
+    ],
+    "ui/map_1920001": [
+      17,
+      0,
+      582088
+    ],
+    "ui/map_1920002": [
+      18,
+      0,
+      593123
+    ],
+    "ui/map_1920003": [
+      19,
+      0,
+      595099
+    ],
+    "ui/map_1920004": [
+      19,
+      0,
+      595099
+    ],
+    "ui/map_1940001": [
+      1,
+      0,
+      82216
+    ],
+    "ui/map_1950003": [
+      1,
+      0,
+      49752
+    ],
+    "ui/map_1960001": [
+      2,
+      0,
+      93872
+    ],
+    "ui/map_1960002": [
+      4,
+      0,
+      128137
+    ],
+    "ui/map_1960003": [
+      5,
+      0,
+      212689
+    ],
+    "ui/map_1960004": [
+      6,
+      0,
+      218986
+    ],
+    "ui/map_1970002": [
+      2,
+      0,
+      35634
+    ],
+    "ui/map_1980001": [
+      1,
+      0,
+      8409
+    ],
+    "ui/map_1980002": [
+      2,
+      0,
+      99889
+    ],
+    "ui/map_1980003": [
+      4,
+      0,
+      82677
+    ],
+    "ui/map_1980004": [
+      4,
+      0,
+      513623
+    ],
+    "ui/map_1990001": [
+      4,
+      0,
+      105804
+    ],
+    "ui/map_1990002": [
+      5,
+      0,
+      810313
+    ],
+    "ui/map_1990003": [
+      8,
+      0,
+      2131247
+    ],
+    "ui/map_1990004": [
+      5,
+      0,
+      2007542
+    ],
+    "ui/map_2000003": [
+      5,
+      0,
+      291128
+    ],
+    "ui/map_2010001": [
+      5,
+      0,
+      86136
+    ],
+    "ui/map_2010002": [
+      18,
+      0,
+      429177
+    ],
+    "ui/map_2020001": [
+      2,
+      0,
+      186293
+    ],
+    "ui/map_2020002": [
+      7,
+      0,
+      294467
+    ],
+    "ui/map_2030001": [
+      4,
+      0,
+      348271
+    ],
+    "ui/map_2030002": [
+      7,
+      0,
+      322407
+    ],
+    "ui/map_2030003a": [
+      3,
+      0,
+      288618
+    ],
+    "ui/map_2030003b": [
+      8,
+      0,
+      394882
+    ],
+    "ui/map_2040001": [
+      11,
+      0,
+      61709
+    ],
+    "ui/map_2040002": [
+      11,
+      0,
+      56842
+    ],
+    "ui/map_2050001": [
+      4,
+      0,
+      274854
+    ],
+    "ui/map_2060001": [
+      1,
+      0,
+      6323
+    ],
+    "ui/map_2060002": [
+      16,
+      0,
+      319817
+    ],
+    "ui/map_2060003": [
+      1,
+      0,
+      66890
+    ],
+    "ui/map_2060004": [
+      4,
+      0,
+      304705
+    ],
+    "ui/map_2070001": [
+      1,
+      0,
+      6956
+    ],
+    "ui/map_2070002": [
+      5,
+      0,
+      168307
+    ],
+    "ui/mazebar": [
+      1,
+      0,
+      101566
+    ],
+    "ui/medalalbumcamouflagecitypage": [
+      26,
+      0,
+      1889347
+    ],
+    "ui/medalalbumdivinelightpage": [
+      26,
+      0,
+      2370260
+    ],
+    "ui/medalalbumdreamtourpage": [
+      24,
+      0,
+      2753151
+    ],
+    "ui/medalalbumescapemanorpage": [
+      25,
+      0,
+      3800105
+    ],
+    "ui/medalalbumfujinbaypage": [
+      26,
+      0,
+      4536330
+    ],
+    "ui/medalalbumholidayvillapage": [
+      26,
+      0,
+      2113279
+    ],
+    "ui/medalalbummassenapage": [
+      37,
+      0,
+      4911850
+    ],
+    "ui/medalalbummdonghuang": [
+      19,
+      0,
+      2154374
+    ],
+    "ui/medalalbummoskvapage": [
+      2,
+      0,
+      1774
+    ],
+    "ui/medalalbummoskvapage_atlas": [
+      17,
+      0,
+      166354
+    ],
+    "ui/medalalbumrapidseasidepage": [
+      22,
+      0,
+      3223956
+    ],
+    "ui/medalalbumsailingship3page": [
+      30,
+      0,
+      3105314
+    ],
+    "ui/medalalbumsardiniasppage": [
+      20,
+      0,
+      3094323
+    ],
+    "ui/medalalbumshadowcitypage": [
+      29,
+      0,
+      6114037
+    ],
+    "ui/medalalbumshiningmagicpage": [
+      24,
+      0,
+      2332548
+    ],
+    "ui/medalalbumspringfashionfestapage": [
+      26,
+      0,
+      3622334
+    ],
+    "ui/medalalbumstarlightpage": [
+      20,
+      0,
+      2832194
+    ],
+    "ui/medalalbumstarscitypage": [
+      34,
+      0,
+      5743429
+    ],
+    "ui/medalalbumtianqiongpage": [
+      1,
+      0,
+      13436
+    ],
+    "ui/medalalbumtianyutianyuanpage": [
+      29,
+      0,
+      2015551
+    ],
+    "ui/medalalbumtowerrose": [
+      4,
+      0,
+      2201
+    ],
+    "ui/medalalbumtulipkingdompage": [
+      27,
+      0,
+      2638283
+    ],
+    "ui/medalalbumvalleymessagepage": [
+      26,
+      0,
+      1380555
+    ],
+    "ui/medalalbumveritasacademypage": [
+      39,
+      0,
+      5392670
+    ],
+    "ui/medalalbumwindfogcorridorpage": [
+      9,
+      0,
+      453830
+    ],
+    "ui/meimengxunyanqimiaoye": [
+      13,
+      0,
+      802948
+    ],
+    "ui/meixiv5framerepage": [
+      11,
+      0,
+      2228177
+    ],
+    "ui/memoryfog": [
+      1,
+      0,
+      412443
+    ],
+    "ui/menghuanleyuan": [
+      5,
+      0,
+      676929
+    ],
+    "ui/mengjing_huigui": [
+      14,
+      0,
+      426220
+    ],
+    "ui/mengjing_rumeng": [
+      2,
+      0,
+      185696
+    ],
+    "ui/mengjingfengyin_2": [
+      2,
+      0,
+      58348
+    ],
+    "ui/meta_huoxing": [
+      1,
+      0,
+      1483
+    ],
+    "ui/metacharacterenergyui_atlas": [
+      30,
+      0,
+      374902
+    ],
+    "ui/metacharacterrepairui": [
+      1,
+      0,
+      278834
+    ],
+    "ui/metacharacterrepairui_atlas": [
+      54,
+      0,
+      724909
+    ],
+    "ui/metacharactersynui_atlas": [
+      16,
+      0,
+      67591
+    ],
+    "ui/metacharactertacticsui_atlas": [
+      33,
+      0,
+      167795
+    ],
+    "ui/metacharacterui_atlas": [
+      61,
+      0,
+      801430
+    ],
+    "ui/metalwingmainrepage": [
+      8,
+      0,
+      1751049
+    ],
+    "ui/metaptawardpreviewui_atlas": [
+      7,
+      0,
+      12800
+    ],
+    "ui/metaptgetpreviewui_atlas": [
+      5,
+      0,
+      99672
+    ],
+    "ui/metaquicktacticsoverflowui_atlas": [
+      5,
+      0,
+      31476
+    ],
+    "ui/metaquicktacticsui_atlas": [
+      12,
+      0,
+      64190
+    ],
+    "ui/miaomove": [
+      1,
+      0,
+      180510
+    ],
+    "ui/miaoshow": [
+      1,
+      0,
+      180510
+    ],
+    "ui/miaozhun02": [
+      1,
+      0,
+      31278
+    ],
+    "ui/miaozhun03": [
+      1,
+      0,
+      36095
+    ],
+    "ui/micaidushidexunzongzhe": [
+      5,
+      0,
+      157018
+    ],
+    "ui/militaryexerciseui_atlas": [
+      28,
+      0,
+      232484
+    ],
+    "ui/mingshi_line": [
+      1,
+      0,
+      26531
+    ],
+    "ui/mingshi_puzzle": [
+      4,
+      0,
+      295183
+    ],
+    "ui/mingshi_puzzle_line": [
+      5,
+      0,
+      321714
+    ],
+    "ui/mingshi_puzzle_whole": [
+      4,
+      0,
+      295183
+    ],
+    "ui/minigameui/beachguardgameui_atlas": [
+      475,
+      0,
+      9346727
+    ],
+    "ui/minigameui/boatadgameui_atlas": [
+      99,
+      0,
+      26784256
+    ],
+    "ui/minigameui/boatadgameui_atlas/spine": [
+      99,
+      54,
+      28917030
+    ],
+    "ui/minigameui/catchtreasuregameui_atlas": [
+      113,
+      0,
+      3927271
+    ],
+    "ui/minigameui/cookgamealbacore_atlas": [
+      138,
+      0,
+      614438
+    ],
+    "ui/minigameui/cookgameaugust_atlas": [
+      202,
+      0,
+      1217540
+    ],
+    "ui/minigameui/cookgameconstellation_atlas": [
+      138,
+      0,
+      550251
+    ],
+    "ui/minigameui/cookgameelbe_atlas": [
+      174,
+      0,
+      947021
+    ],
+    "ui/minigameui/cookgameflandre_atlas": [
+      138,
+      0,
+      602171
+    ],
+    "ui/minigameui/cookgamehakuryu_atlas": [
+      506,
+      0,
+      2748846
+    ],
+    "ui/minigameui/cookgamehowe_atlas": [
+      138,
+      0,
+      617052
+    ],
+    "ui/minigameui/cookgamejanus_atlas": [
+      172,
+      0,
+      735719
+    ],
+    "ui/minigameui/cookgamelaffey_atlas": [
+      188,
+      0,
+      907393
+    ],
+    "ui/minigameui/cookgamemanjuu_atlas": [
+      144,
+      0,
+      372808
+    ],
+    "ui/minigameui/cookgamemarcopolo_atlas": [
+      154,
+      0,
+      693701
+    ],
+    "ui/minigameui/cookgamenoshiro_atlas": [
+      140,
+      0,
+      643513
+    ],
+    "ui/minigameui/cookgamepnelope_atlas": [
+      138,
+      0,
+      591905
+    ],
+    "ui/minigameui/cookgameui_atlas": [
+      306,
+      0,
+      2011384
+    ],
+    "ui/minigameui/curlinggameui_atlas": [
+      558,
+      0,
+      3863008
+    ],
+    "ui/minigameui/cutfruitgameui_atlas": [
+      40,
+      0,
+      2099543
+    ],
+    "ui/minigameui/cutfruitgameui_atlas/spine": [
+      40,
+      2,
+      2102366
+    ],
+    "ui/minigameui/doappminigameui_atlas": [
+      389,
+      0,
+      3866075
+    ],
+    "ui/minigameui/fushun3gameui_atlas": [
+      1206,
+      0,
+      11992472
+    ],
+    "ui/minigameui/fushunadventuregame_atlas": [
+      52,
+      0,
+      1150024
+    ],
+    "ui/minigameui/gridgameasset_atlas": [
+      494,
+      0,
+      9483271
+    ],
+    "ui/minigameui/halloweengameui_atlas": [
+      384,
+      0,
+      3171988
+    ],
+    "ui/minigameui/hideseekgameassets_atlas": [
+      3054,
+      0,
+      5740532
+    ],
+    "ui/minigameui/hideseekgameui_atlas": [
+      184,
+      0,
+      5224746
+    ],
+    "ui/minigameui/icecreamgameui_atlas": [
+      531,
+      0,
+      4048059
+    ],
+    "ui/minigameui/islandcatchtreasuregameui_atlas": [
+      3,
+      0,
+      4346819
+    ],
+    "ui/minigameui/lanternfestivalui_atlas": [
+      59,
+      0,
+      1800648
+    ],
+    "ui/minigameui/launchballgameui_atlas": [
+      467,
+      0,
+      3564706
+    ],
+    "ui/minigameui/match3_atlas": [
+      42,
+      0,
+      2811359
+    ],
+    "ui/minigameui/musicbeatgameui_atlas": [
+      65,
+      0,
+      5415762
+    ],
+    "ui/minigameui/musicgameother_atlas": [
+      81,
+      0,
+      41945058
+    ],
+    "ui/minigameui/musicgameui_atlas": [
+      131,
+      0,
+      2952324
+    ],
+    "ui/minigameui/newyearsnackresultui_atlas": [
+      6,
+      0,
+      384635
+    ],
+    "ui/minigameui/newyearsnackui_atlas": [
+      31,
+      0,
+      1172337
+    ],
+    "ui/minigameui/oreminigameui_atlas": [
+      730,
+      0,
+      3388985
+    ],
+    "ui/minigameui/pacgameui_atlas": [
+      49,
+      0,
+      2626643
+    ],
+    "ui/minigameui/pacgameui_atlas/spine": [
+      49,
+      10,
+      2864977
+    ],
+    "ui/minigameui/pile_atlas": [
+      39,
+      0,
+      678526
+    ],
+    "ui/minigameui/pipegameui_atlas": [
+      194,
+      0,
+      6497709
+    ],
+    "ui/minigameui/pokemolegameui_atlas": [
+      217,
+      0,
+      4066556
+    ],
+    "ui/minigameui/qtegameui_atlas": [
+      48,
+      0,
+      1913440
+    ],
+    "ui/minigameui/qtegameui_atlas/spine": [
+      3,
+      4,
+      2829372
+    ],
+    "ui/minigameui/qtegameuiasync_atlas": [
+      1,
+      0,
+      2922201
+    ],
+    "ui/minigameui/qtegameuiasync_atlas/spine": [
+      2,
+      2,
+      4007250
+    ],
+    "ui/minigameui/rollingballgame_atlas": [
+      31,
+      0,
+      1821568
+    ],
+    "ui/minigameui/ropingcowgameui_atlas": [
+      393,
+      0,
+      5674219
+    ],
+    "ui/minigameui/ryzaminigameui_atlas": [
+      1656,
+      0,
+      12949660
+    ],
+    "ui/minigameui/shootinggameui_atlas": [
+      39,
+      0,
+      1453685
+    ],
+    "ui/minigameui/shrinebuffui_atlas": [
+      6,
+      0,
+      328268
+    ],
+    "ui/minigameui/shrineresultui_atlas": [
+      8,
+      0,
+      317889
+    ],
+    "ui/minigameui/snackresultui_atlas": [
+      6,
+      0,
+      367242
+    ],
+    "ui/minigameui/snackui_atlas": [
+      30,
+      0,
+      1057269
+    ],
+    "ui/minigameui/snowballgameui_atlas": [
+      536,
+      0,
+      9991330
+    ],
+    "ui/minigameui/sortgameui_atlas": [
+      101,
+      0,
+      1301272
+    ],
+    "ui/minigameui/towerclimbingcollctionui_atlas": [
+      18,
+      0,
+      1278042
+    ],
+    "ui/minigameui/towerclimbingui_atlas": [
+      38,
+      0,
+      1795593
+    ],
+    "ui/minigameui/towerclimbingui_atlas/spine": [
+      2,
+      2,
+      2390150
+    ],
+    "ui/minigameui/valentineqtegame_atlas": [
+      44,
+      0,
+      7633446
+    ],
+    "ui/minigameui/valentineqtegame_atlas/spine": [
+      8,
+      6,
+      10164665
+    ],
+    "ui/minigameui/watermelongameui_atlas": [
+      67,
+      0,
+      2949934
+    ],
+    "ui/minigameui/yuyihuodong_atlas": [
+      1,
+      0,
+      81059
+    ],
+    "ui/minigameui/yuyihuodong_atlas/spine": [
+      1,
+      2,
+      87478
+    ],
+    "ui/missilebar": [
+      1,
+      0,
+      61687
+    ],
+    "ui/miwu_dark": [
+      1,
+      0,
+      55640
+    ],
+    "ui/monopolycar2024_atlas": [
+      43,
+      0,
+      1907133
+    ],
+    "ui/monopolycar2024pickui": [
+      1,
+      0,
+      28423
+    ],
+    "ui/monopolycar2024ui": [
+      3,
+      0,
+      2919793
+    ],
+    "ui/monopolycar2026_atlas": [
+      37,
+      0,
+      1679277
+    ],
+    "ui/monopolycar2026pickui": [
+      1,
+      0,
+      28423
+    ],
+    "ui/monopolycar2026setnameui": [
+      1,
+      0,
+      181042
+    ],
+    "ui/monopolycar2026ui": [
+      4,
+      0,
+      8419146
+    ],
+    "ui/monopolyptui_atlas": [
+      26,
+      0,
+      9631356
+    ],
+    "ui/monopolyworldui": [
+      7,
+      0,
+      143211
+    ],
+    "ui/monopolyworldui_atlas": [
+      48,
+      0,
+      13993749
+    ],
+    "ui/monsterappearui_atlas": [
+      2,
+      0,
+      170916
+    ],
+    "ui/monthsignpage": [
+      27,
+      0,
+      578799
+    ],
+    "ui/moscowurptpage_atlas": [
+      15,
+      0,
+      4397337
+    ],
+    "ui/mowang_pingmu01": [
+      1,
+      0,
+      20104
+    ],
+    "ui/mowang_pingmu02": [
+      2,
+      0,
+      68926
+    ],
+    "ui/msgbox4linkcollectguide_atlas": [
+      2,
+      0,
+      574
+    ],
+    "ui/msgbox4monthcardtip_atlas": [
+      5,
+      0,
+      23473
+    ],
+    "ui/musashigamebar_1": [
+      8,
+      0,
+      1049891
+    ],
+    "ui/musashigamebar_2": [
+      8,
+      0,
+      1049891
+    ],
+    "ui/musashigamebar_3": [
+      8,
+      0,
+      1049891
+    ],
+    "ui/musashigamebar_4": [
+      8,
+      0,
+      1049891
+    ],
+    "ui/musashigamebar_5": [
+      8,
+      0,
+      1049891
+    ],
+    "ui/musashigamebar_6": [
+      8,
+      0,
+      1049891
+    ],
+    "ui/musashigamebar_7": [
+      8,
+      0,
+      1049891
+    ],
+    "ui/musashigamebar_8": [
+      8,
+      0,
+      1049891
+    ],
+    "ui/musiccollectionui": [
+      35,
+      0,
+      342960
+    ],
+    "ui/musicfestivalmedalcollectionui_atlas": [
+      28,
+      0,
+      7402409
+    ],
+    "ui/musicfestivalui2": [
+      4,
+      0,
+      69656
+    ],
+    "ui/musicfestivalui2_atlas": [
+      22,
+      0,
+      1618670
+    ],
+    "ui/musicfestivalui3_atlas": [
+      20,
+      0,
+      5106382
+    ],
+    "ui/musicfestivalui_atlas": [
+      25,
+      0,
+      1450626
+    ],
+    "ui/nailinggameui_atlas": [
+      22,
+      0,
+      391354
+    ],
+    "ui/navalacademyautumnui": [
+      8,
+      0,
+      1259627
+    ],
+    "ui/navalacademychristmasui": [
+      8,
+      0,
+      1332241
+    ],
+    "ui/navalacademynewyearui": [
+      8,
+      0,
+      1270684
+    ],
+    "ui/navalacademyspringfesui": [
+      8,
+      0,
+      1235464
+    ],
+    "ui/navalacademyspringui": [
+      8,
+      0,
+      1350057
+    ],
+    "ui/navalacademysummerui": [
+      8,
+      0,
+      1252632
+    ],
+    "ui/navalacademyui_atlas": [
+      13,
+      0,
+      181688
+    ],
+    "ui/navalacademywinterui_atlas": [
+      8,
+      0,
+      1162624
+    ],
+    "ui/navaltacticsui_atlas": [
+      42,
+      0,
+      249130
+    ],
+    "ui/nengdaischedulegameview": [
+      59,
+      0,
+      1257243
+    ],
+    "ui/nengliangkuai01_1": [
+      6,
+      0,
+      45414
+    ],
+    "ui/nengliangkuai03_1": [
+      6,
+      0,
+      45414
+    ],
+    "ui/nengliangkuai04_1": [
+      6,
+      0,
+      45414
+    ],
+    "ui/nengliangkuai05_1": [
+      6,
+      0,
+      45414
+    ],
+    "ui/nengliangkuai_dianlu01": [
+      3,
+      0,
+      22585
+    ],
+    "ui/nengliangkuai_dianlu02": [
+      3,
+      0,
+      22829
+    ],
+    "ui/nepunepu": [
+      57,
+      0,
+      582149
+    ],
+    "ui/newbackyarddecorateui_atlas": [
+      44,
+      0,
+      59101
+    ],
+    "ui/newbackyardshopui_atlas": [
+      86,
+      0,
+      306977
+    ],
+    "ui/newbattleresultdisplaypaintingspages": [
+      2,
+      0,
+      201491
+    ],
+    "ui/newbattleresultstatisticspage": [
+      1,
+      0,
+      135269
+    ],
+    "ui/newbattleresultyumiarewardpages": [
+      48,
+      0,
+      8746616
+    ],
+    "ui/newbulletinboardui_atlas": [
+      39,
+      0,
+      471826
+    ],
+    "ui/neweducateassesspanel": [
+      2,
+      0,
+      31197
+    ],
+    "ui/neweducateassesspanel_atlas": [
+      20,
+      0,
+      339176
+    ],
+    "ui/neweducatebuffui_atlas": [
+      14,
+      0,
+      689348
+    ],
+    "ui/neweducatechooseui": [
+      3,
+      0,
+      34700
+    ],
+    "ui/neweducatechooseui_atlas": [
+      15,
+      0,
+      150385
+    ],
+    "ui/neweducatecollectentranceui_atlas": [
+      12,
+      0,
+      623596
+    ],
+    "ui/neweducatecommonui_atlas": [
+      35,
+      0,
+      142375
+    ],
+    "ui/neweducatedropui": [
+      3,
+      0,
+      61993
+    ],
+    "ui/neweducatedropui_atlas": [
+      3,
+      0,
+      139409
+    ],
+    "ui/neweducateendingui_atlas": [
+      10,
+      0,
+      421569
+    ],
+    "ui/neweducateentrycard_atlas": [
+      5,
+      0,
+      176095
+    ],
+    "ui/neweducatefavorpanel": [
+      1,
+      0,
+      26275
+    ],
+    "ui/neweducatefavorpanel_atlas": [
+      7,
+      0,
+      723648
+    ],
+    "ui/neweducateinfopanel_atlas": [
+      9,
+      0,
+      835499
+    ],
+    "ui/neweducateitem": [
+      1,
+      0,
+      26275
+    ],
+    "ui/neweducatemainui": [
+      1,
+      0,
+      169284
+    ],
+    "ui/neweducatemainui_atlas": [
+      12,
+      0,
+      338678
+    ],
+    "ui/neweducatemapui_atlas": [
+      29,
+      0,
+      161139
+    ],
+    "ui/neweducatememoryui_atlas": [
+      5,
+      0,
+      438281
+    ],
+    "ui/neweducatemsgboxui": [
+      1,
+      0,
+      26275
+    ],
+    "ui/neweducatenailinggame": [
+      9,
+      0,
+      207463
+    ],
+    "ui/neweducatenodeui_atlas": [
+      10,
+      0,
+      72551
+    ],
+    "ui/neweducatepersonalitytippanel": [
+      1,
+      0,
+      135867
+    ],
+    "ui/neweducatepolaroidui_atlas": [
+      4,
+      0,
+      110763
+    ],
+    "ui/neweducaterankui_atlas": [
+      14,
+      0,
+      324491
+    ],
+    "ui/neweducatereplacetarotui": [
+      3,
+      0,
+      170211
+    ],
+    "ui/neweducatereplacetarotui_atlas": [
+      6,
+      0,
+      70465
+    ],
+    "ui/neweducateroundtippanel_atlas": [
+      4,
+      0,
+      140265
+    ],
+    "ui/neweducatescheduleresultui": [
+      1,
+      0,
+      13246
+    ],
+    "ui/neweducatescheduleresultui_atlas": [
+      12,
+      0,
+      17131
+    ],
+    "ui/neweducatescheduleui_atlas": [
+      17,
+      0,
+      203835
+    ],
+    "ui/neweducatescratchgame": [
+      7,
+      0,
+      202997
+    ],
+    "ui/neweducateselectui": [
+      1,
+      0,
+      169284
+    ],
+    "ui/neweducateselectui_atlas": [
+      12,
+      0,
+      1809952
+    ],
+    "ui/neweducateselendingui_atlas": [
+      3,
+      0,
+      108706
+    ],
+    "ui/neweducatesetcallui_atlas": [
+      2,
+      0,
+      31742
+    ],
+    "ui/neweducatetalentui_atlas": [
+      6,
+      0,
+      1005601
+    ],
+    "ui/neweducatetarotcard_atlas": [
+      5,
+      0,
+      161489
+    ],
+    "ui/neweducatetarotentryui": [
+      1,
+      0,
+      15222
+    ],
+    "ui/neweducatetarotentryui_atlas": [
+      16,
+      0,
+      139806
+    ],
+    "ui/neweducatetoppanel_atlas": [
+      9,
+      0,
+      43889
+    ],
+    "ui/newguildblueui": [
+      1,
+      0,
+      448960
+    ],
+    "ui/newguildblueui_atlas": [
+      22,
+      0,
+      89703
+    ],
+    "ui/newguildredui_atlas": [
+      19,
+      0,
+      74068
+    ],
+    "ui/newguildui_atlas": [
+      15,
+      0,
+      59767
+    ],
+    "ui/newmainclassictheme": [
+      9,
+      0,
+      20617
+    ],
+    "ui/newmainmellowtheme": [
+      18,
+      0,
+      302888
+    ],
+    "ui/newmainui_atlas": [
+      92,
+      0,
+      946270
+    ],
+    "ui/newmainuivoteactbtn": [
+      3,
+      0,
+      25577
+    ],
+    "ui/newmeixiv4ui_atlas": [
+      19,
+      0,
+      5251009
+    ],
+    "ui/newplayerui_atlas": [
+      14,
+      0,
+      739056
+    ],
+    "ui/newservercarnivalui_atlas": [
+      41,
+      0,
+      4297416
+    ],
+    "ui/newserverloginpage": [
+      8,
+      0,
+      893157
+    ],
+    "ui/newservershopui_atlas": [
+      11,
+      0,
+      45104
+    ],
+    "ui/newshipui_atlas": [
+      28,
+      0,
+      417883
+    ],
+    "ui/newshopui_atlas": [
+      136,
+      0,
+      3999329
+    ],
+    "ui/newskinatlasclassify": [
+      9,
+      0,
+      20617
+    ],
+    "ui/newskinshopui": [
+      9,
+      0,
+      20617
+    ],
+    "ui/newskinshowui": [
+      9,
+      0,
+      20617
+    ],
+    "ui/newworldmediacollectionmemorydetailui": [
+      11,
+      0,
+      572508
+    ],
+    "ui/newworldmediacollectionmemorygroupui": [
+      2,
+      0,
+      133639
+    ],
+    "ui/newyearfestival2022ui_atlas": [
+      34,
+      0,
+      5811171
+    ],
+    "ui/newyearfestival2023ui_atlas": [
+      19,
+      0,
+      1452072
+    ],
+    "ui/newyearfestival2024ui": [
+      1,
+      0,
+      2646
+    ],
+    "ui/newyearfestival2024ui_atlas": [
+      14,
+      0,
+      4621920
+    ],
+    "ui/newyearfestivalui2_atlas": [
+      17,
+      0,
+      1308089
+    ],
+    "ui/newyearfestivalui_atlas": [
+      29,
+      0,
+      4355132
+    ],
+    "ui/newyearhotspringshipselectui_atlas": [
+      20,
+      0,
+      115698
+    ],
+    "ui/newyearhotspringshopui_atlas": [
+      19,
+      0,
+      782749
+    ],
+    "ui/newyearhotspringui_atlas": [
+      12,
+      0,
+      392142
+    ],
+    "ui/nicomainpage": [
+      4,
+      0,
+      846221
+    ],
+    "ui/nierautomataawardpage": [
+      26,
+      0,
+      1449683
+    ],
+    "ui/nierautomataawardpage_atlas": [
+      26,
+      0,
+      1004928
+    ],
+    "ui/nierautomatacoreactivityui_atlas": [
+      8,
+      0,
+      79829
+    ],
+    "ui/nierautomatakillpage": [
+      1,
+      0,
+      11279
+    ],
+    "ui/nierautomatamainpage_atlas": [
+      8,
+      0,
+      5566648
+    ],
+    "ui/nierautomataomenpage": [
+      1,
+      0,
+      11279
+    ],
+    "ui/nierautomataomenpage_atlas": [
+      18,
+      0,
+      2800165
+    ],
+    "ui/nierautomatastagepage_atlas": [
+      14,
+      0,
+      1888137
+    ],
+    "ui/nierautomatatotalkillspage_atlas": [
+      19,
+      0,
+      4018497
+    ],
+    "ui/nizhuancaihongzhita": [
+      7,
+      0,
+      227829
+    ],
+    "ui/noticeui_atlas": [
+      9,
+      0,
+      45000
+    ],
+    "ui/notificationui4mellow_atlas": [
+      15,
+      0,
+      44945
+    ],
+    "ui/notificationui_atlas": [
+      48,
+      0,
+      255953
+    ],
+    "ui/odinteccatchuppage_atlas": [
+      1,
+      0,
+      683625
+    ],
+    "ui/openbox": [
+      31,
+      0,
+      840689
+    ],
+    "ui/openbox_sairen01": [
+      10,
+      0,
+      390097
+    ],
+    "ui/otherworldbackhillui_atlas": [
+      20,
+      0,
+      4296086
+    ],
+    "ui/otherworldcoverui_atlas": [
+      1,
+      0,
+      37777
+    ],
+    "ui/otherworldcoverui_atlas/spine": [
+      1,
+      2,
+      49646
+    ],
+    "ui/otherworldloginrepage_atlas": [
+      1,
+      0,
+      1484007
+    ],
+    "ui/otherworldmainpage": [
+      8,
+      0,
+      1445741
+    ],
+    "ui/otherworldmapui": [
+      1,
+      0,
+      79790
+    ],
+    "ui/otherworldmapui_atlas": [
+      75,
+      0,
+      7803609
+    ],
+    "ui/otherworldtaskui_atlas": [
+      13,
+      0,
+      2414768
+    ],
+    "ui/otherworldtempleui_atlas": [
+      34,
+      0,
+      6997758
+    ],
+    "ui/otherworldterminalui": [
+      25,
+      0,
+      1280629
+    ],
+    "ui/outpostomenpage": [
+      15,
+      0,
+      5203916
+    ],
+    "ui/outpostomentaskwindow": [
+      23,
+      0,
+      5255436
+    ],
+    "ui/outpostscenariopage_260806_atlas": [
+      14,
+      0,
+      371247
+    ],
+    "ui/outposttaskrepage": [
+      6,
+      0,
+      2148746
+    ],
+    "ui/ouxiang_guanggaopai": [
+      3,
+      0,
+      51112
+    ],
+    "ui/ouxiang_yinlang": [
+      1,
+      0,
+      18544
+    ],
+    "ui/ouxiangdashi": [
+      2,
+      0,
+      152855
+    ],
+    "ui/ouxiangxiaoditu": [
+      1,
+      0,
+      4656
+    ],
+    "ui/paintingopacityui_atlas": [
+      3,
+      0,
+      17116
+    ],
+    "ui/paintingshowui": [
+      1,
+      0,
+      32808
+    ],
+    "ui/paintingshowui_atlas": [
+      2,
+      0,
+      7001
+    ],
+    "ui/paoji_bisimai": [
+      1,
+      0,
+      203392
+    ],
+    "ui/paoji_qiaozhiwushi": [
+      1,
+      0,
+      201817
+    ],
+    "ui/pata_huodedaoju_tuowei": [
+      1,
+      0,
+      33954
+    ],
+    "ui/pata_penghuo": [
+      1,
+      0,
+      73320
+    ],
+    "ui/pata_xiayu": [
+      1,
+      0,
+      1212
+    ],
+    "ui/performui": [
+      2,
+      0,
+      73816
+    ],
+    "ui/picture_bichu": [
+      1,
+      0,
+      14001
+    ],
+    "ui/pilesignedui": [
+      11,
+      0,
+      2003884
+    ],
+    "ui/pittsburghptrepage": [
+      7,
+      0,
+      3124871
+    ],
+    "ui/playersecondsummaryui": [
+      1,
+      0,
+      7180
+    ],
+    "ui/playersecondsummaryui_atlas": [
+      9,
+      0,
+      108548
+    ],
+    "ui/playersummaryui": [
+      9,
+      0,
+      23539
+    ],
+    "ui/popularityvoteawardcoreui": [
+      31,
+      0,
+      616382
+    ],
+    "ui/popularityvoteawardmainpage": [
+      28,
+      0,
+      601281
+    ],
+    "ui/popularityvoteawardtaskpanel": [
+      28,
+      0,
+      601281
+    ],
+    "ui/poxiaobinghua": [
+      2,
+      0,
+      277157
+    ],
+    "ui/praybuildsuccesspage_atlas": [
+      24,
+      0,
+      1703902
+    ],
+    "ui/prayhomepage_atlas": [
+      2,
+      0,
+      1418566
+    ],
+    "ui/praypoolui_atlas": [
+      3,
+      0,
+      7502
+    ],
+    "ui/prayselectpoolpage_atlas": [
+      7,
+      0,
+      1048740
+    ],
+    "ui/prayselectshippage_atlas": [
+      35,
+      0,
+      1403388
+    ],
+    "ui/precombat_atlas": [
+      11,
+      0,
+      26879
+    ],
+    "ui/proposecnui_atlas": [
+      6,
+      0,
+      2298811
+    ],
+    "ui/proposehand_101": [
+      2,
+      0,
+      1259769
+    ],
+    "ui/proposehand_102": [
+      2,
+      0,
+      175456
+    ],
+    "ui/proposehand_103": [
+      2,
+      0,
+      170436
+    ],
+    "ui/proposehand_104": [
+      2,
+      0,
+      212162
+    ],
+    "ui/proposehand_105": [
+      2,
+      0,
+      222951
+    ],
+    "ui/proposeimasui_atlas": [
+      15,
+      0,
+      1334300
+    ],
+    "ui/proposejpui_atlas": [
+      6,
+      0,
+      1247217
+    ],
+    "ui/proposemetaui": [
+      6,
+      0,
+      809645
+    ],
+    "ui/proposering_atlas": [
+      13,
+      0,
+      264934
+    ],
+    "ui/proposering_atlas/spine": [
+      2,
+      2,
+      469666
+    ],
+    "ui/proposewestui_atlas": [
+      24,
+      0,
+      1392588
+    ],
+    "ui/psshei5ui_atlas": [
+      39,
+      0,
+      2131904
+    ],
+    "ui/ptawardpanel_atlas": [
+      5,
+      0,
+      27554
+    ],
+    "ui/puzzleconnecticon_atlas": [
+      7,
+      0,
+      291687
+    ],
+    "ui/puzzleconnectsceneui_atlas": [
+      18,
+      0,
+      550161
+    ],
+    "ui/puzzleconnectui": [
+      1,
+      0,
+      4475
+    ],
+    "ui/puzzleconnectui_atlas": [
+      39,
+      0,
+      2544772
+    ],
+    "ui/qianshao_jianzao": [
+      1,
+      0,
+      7313
+    ],
+    "ui/qingkongxiadexiehou": [
+      4,
+      0,
+      446674
+    ],
+    "ui/qishenglitui": [
+      1,
+      0,
+      10767
+    ],
+    "ui/qishenglitui_atlas": [
+      7,
+      0,
+      130457
+    ],
+    "ui/qiwuyutianyuanzhishang": [
+      5,
+      0,
+      435812
+    ],
+    "ui/qiye_line": [
+      1,
+      0,
+      23253
+    ],
+    "ui/qiye_puzzle": [
+      4,
+      0,
+      231390
+    ],
+    "ui/qiye_puzzle_line": [
+      5,
+      0,
+      254643
+    ],
+    "ui/qiye_puzzle_whole": [
+      4,
+      0,
+      231390
+    ],
+    "ui/qiyuanxiademimi": [
+      3,
+      0,
+      214072
+    ],
+    "ui/radareffectui_atlas": [
+      11,
+      0,
+      753806
+    ],
+    "ui/raphaelspptrepage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/rapidseasidecoreactivityui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/rapidseasidegamepage_atlas": [
+      22,
+      0,
+      2316070
+    ],
+    "ui/rapidseasidemonopolypage": [
+      14,
+      0,
+      1579204
+    ],
+    "ui/rapidseasidemonopolypage_atlas": [
+      24,
+      0,
+      4039356
+    ],
+    "ui/rapidseasidemusicgamepage": [
+      4,
+      0,
+      350672
+    ],
+    "ui/redpacket2023ui_atlas": [
+      19,
+      0,
+      1878654
+    ],
+    "ui/redpacket2023ui_atlas/spine": [
+      4,
+      2,
+      3333000
+    ],
+    "ui/redpacketui_atlas": [
+      13,
+      0,
+      2404342
+    ],
+    "ui/refluxanimationui": [
+      25,
+      0,
+      12548360
+    ],
+    "ui/refluxanimationui/spine": [
+      25,
+      6,
+      12596699
+    ],
+    "ui/refluxui_atlas": [
+      145,
+      0,
+      4838204
+    ],
+    "ui/renzhezhicheng": [
+      6,
+      0,
+      437298
+    ],
+    "ui/repairnewui_atlas": [
+      14,
+      0,
+      12712
+    ],
+    "ui/researchstartwindow_atlas": [
+      16,
+      0,
+      240322
+    ],
+    "ui/resourcefieldui_atlas": [
+      9,
+      0,
+      22153
+    ],
+    "ui/reversepacmangameui": [
+      1,
+      0,
+      56380
+    ],
+    "ui/reversepacmanhiresuccessui": [
+      3,
+      0,
+      101096
+    ],
+    "ui/reversepacmanui_atlas": [
+      164,
+      0,
+      7726180
+    ],
+    "ui/ring": [
+      1,
+      0,
+      172432
+    ],
+    "ui/roguecardschoolicons_atlas": [
+      4,
+      0,
+      7302
+    ],
+    "ui/role_bg": [
+      1,
+      0,
+      106743
+    ],
+    "ui/roseptrepage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/rpsgameui": [
+      29,
+      0,
+      2004656
+    ],
+    "ui/rpsgameui/spine": [
+      29,
+      2,
+      2013078
+    ],
+    "ui/ryzaateliercompositerepage_atlas": [
+      5,
+      0,
+      3632210
+    ],
+    "ui/ryzaawardrepage_atlas": [
+      23,
+      0,
+      5914058
+    ],
+    "ui/ryzacoreactivityui_atlas": [
+      27,
+      0,
+      4316180
+    ],
+    "ui/ryzaicon_atlas": [
+      25,
+      0,
+      296208
+    ],
+    "ui/ryzamgpage_atlas": [
+      25,
+      0,
+      8347806
+    ],
+    "ui/ryzaptrepage": [
+      8,
+      0,
+      647049
+    ],
+    "ui/ryzaptrepage/spine": [
+      2,
+      2,
+      1063804
+    ],
+    "ui/ryzataskrepage_atlas": [
+      30,
+      0,
+      2700233
+    ],
+    "ui/ryzataskui_atlas": [
+      31,
+      0,
+      4555494
+    ],
+    "ui/ryzaurbanareaui": [
+      1,
+      0,
+      201652
+    ],
+    "ui/ryzaurbanareaui/spine": [
+      1,
+      2,
+      409769
+    ],
+    "ui/ryzaurbanareaui_atlas": [
+      23,
+      0,
+      2984564
+    ],
+    "ui/sadingloginrepage_atlas": [
+      1,
+      0,
+      1621050
+    ],
+    "ui/saiche_caidai": [
+      1,
+      0,
+      20007
+    ],
+    "ui/saiche_daojishi_1": [
+      1,
+      0,
+      189921
+    ],
+    "ui/saiche_daojishi_2": [
+      1,
+      0,
+      183294
+    ],
+    "ui/saiche_daojishi_3": [
+      1,
+      0,
+      183723
+    ],
+    "ui/saiche_daoju_hudun": [
+      1,
+      0,
+      5452
+    ],
+    "ui/saiche_daoju_jishiqi": [
+      1,
+      0,
+      5627
+    ],
+    "ui/saiche_zhadan": [
+      1,
+      0,
+      17009
+    ],
+    "ui/sailingship3coreactivityui": [
+      22,
+      0,
+      3705288
+    ],
+    "ui/sailingship3mainpage": [
+      23,
+      0,
+      5987065
+    ],
+    "ui/sailingship3ptpage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/sailingship3skinactui": [
+      4,
+      0,
+      1627801
+    ],
+    "ui/salatuojia_line": [
+      1,
+      0,
+      19014
+    ],
+    "ui/salatuojia_puzzle": [
+      3,
+      0,
+      461259
+    ],
+    "ui/salatuojia_puzzle_line": [
+      4,
+      0,
+      480273
+    ],
+    "ui/salatuojia_puzzle_whole": [
+      3,
+      0,
+      461259
+    ],
+    "ui/san_low": [
+      3,
+      0,
+      216930
+    ],
+    "ui/sardiniaspcoreactivityui": [
+      15,
+      0,
+      1044767
+    ],
+    "ui/sardiniaspptpage": [
+      26,
+      0,
+      3712597
+    ],
+    "ui/score_atlas": [
+      10,
+      0,
+      12692
+    ],
+    "ui/scratchgameui_atlas": [
+      9,
+      0,
+      703264
+    ],
+    "ui/sculptureui_atlas": [
+      30,
+      0,
+      493426
+    ],
+    "ui/seafogpermeates_atlas": [
+      3,
+      0,
+      1064397
+    ],
+    "ui/seastarspage": [
+      1,
+      0,
+      658947
+    ],
+    "ui/secondarypasswordui_atlas": [
+      10,
+      0,
+      34611
+    ],
+    "ui/secretsabysscoreactivityreui": [
+      11,
+      0,
+      1009698
+    ],
+    "ui/secretsabyssmainrepage": [
+      9,
+      0,
+      3997438
+    ],
+    "ui/secretsabysspersonalpage": [
+      25,
+      0,
+      1280629
+    ],
+    "ui/secretsabyssptrepage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/secretshipyardui": [
+      1,
+      0,
+      7313
+    ],
+    "ui/secretshipyardui_atlas": [
+      401,
+      0,
+      55137458
+    ],
+    "ui/selectdorm3dui": [
+      18,
+      0,
+      7553415
+    ],
+    "ui/selectskinui": [
+      9,
+      0,
+      20617
+    ],
+    "ui/selecttechnologyui_atlas": [
+      15,
+      0,
+      1107406
+    ],
+    "ui/senrankagurabackhillui_atlas": [
+      23,
+      0,
+      5430636
+    ],
+    "ui/senrankaguramedalui_atlas": [
+      82,
+      0,
+      19914595
+    ],
+    "ui/senrankaguratrainui_atlas": [
+      39,
+      0,
+      1697742
+    ],
+    "ui/senrankaguratrainui_atlas/spine": [
+      3,
+      2,
+      7892552
+    ],
+    "ui/settings_atlas": [
+      97,
+      0,
+      666911
+    ],
+    "ui/shadowcitycollectmsgbox": [
+      24,
+      0,
+      1902679
+    ],
+    "ui/shadowcitycollectpage": [
+      65,
+      0,
+      7861681
+    ],
+    "ui/shadowcitycoreactivityui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/shadowcityframepage": [
+      28,
+      0,
+      3570621
+    ],
+    "ui/shadowcitymainpage": [
+      18,
+      0,
+      4606056
+    ],
+    "ui/shadowcityomenpage": [
+      25,
+      0,
+      5107311
+    ],
+    "ui/shadowcityomentaskwindow": [
+      28,
+      0,
+      4103081
+    ],
+    "ui/shadowcityptpage": [
+      51,
+      0,
+      7272067
+    ],
+    "ui/shadowcityurexchangepage": [
+      41,
+      0,
+      3676592
+    ],
+    "ui/share/backyard_atlas": [
+      2,
+      0,
+      8746
+    ],
+    "ui/share/btn_l2d_atlas": [
+      6,
+      0,
+      13910
+    ],
+    "ui/share/build_atlas": [
+      8,
+      0,
+      26087
+    ],
+    "ui/share/chat_atlas": [
+      5,
+      0,
+      27155
+    ],
+    "ui/share/commander_atlas": [
+      11,
+      0,
+      27185
+    ],
+    "ui/share/crusing2_atlas": [
+      5,
+      0,
+      62948
+    ],
+    "ui/share/crusing_atlas": [
+      14,
+      0,
+      199838
+    ],
+    "ui/share/equip_atlas": [
+      36,
+      0,
+      60354
+    ],
+    "ui/share/formation_atlas": [
+      19,
+      0,
+      93812
+    ],
+    "ui/share/gift_card_atlas": [
+      6,
+      0,
+      38504
+    ],
+    "ui/share/guider_atlas": [
+      11,
+      0,
+      221172
+    ],
+    "ui/share/guild_atlas": [
+      2,
+      0,
+      625
+    ],
+    "ui/share/index_atlas": [
+      7,
+      0,
+      61353
+    ],
+    "ui/share/light_login_atlas": [
+      7,
+      0,
+      14905
+    ],
+    "ui/share/love_letter_atlas": [
+      18,
+      0,
+      68596
+    ],
+    "ui/share/meta_atlas": [
+      3,
+      0,
+      22344
+    ],
+    "ui/share/msgbox_atlas": [
+      58,
+      0,
+      199020
+    ],
+    "ui/share/msgbox_newstyle_atlas": [
+      12,
+      0,
+      17683
+    ],
+    "ui/share/music_player_atlas": [
+      10,
+      0,
+      46673
+    ],
+    "ui/share/newsystemres_atlas": [
+      47,
+      0,
+      134855
+    ],
+    "ui/share/progressbars_atlas": [
+      4,
+      0,
+      2393
+    ],
+    "ui/share/property_atlas": [
+      17,
+      0,
+      189622
+    ],
+    "ui/share/propose_atlas": [
+      11,
+      0,
+      44550
+    ],
+    "ui/share/ship_card_atlas": [
+      25,
+      0,
+      119323
+    ],
+    "ui/share/ship_card_atlas/spine": [
+      2,
+      2,
+      151078
+    ],
+    "ui/share/ship_equip_atlas": [
+      40,
+      0,
+      228630
+    ],
+    "ui/share/ship_gizmos_atlas": [
+      15,
+      0,
+      107129
+    ],
+    "ui/share/shop_atlas": [
+      8,
+      0,
+      30589
+    ],
+    "ui/share/skin_atlas": [
+      18,
+      0,
+      178856
+    ],
+    "ui/share/tec_catchup_atlas": [
+      3,
+      0,
+      14094
+    ],
+    "ui/share/world_common_atlas": [
+      10,
+      0,
+      76483
+    ],
+    "ui/share/world_formation_atlas": [
+      18,
+      0,
+      209406
+    ],
+    "ui/share/world_info_atlas": [
+      29,
+      0,
+      196478
+    ],
+    "ui/share/world_poison_atlas": [
+      6,
+      0,
+      12547
+    ],
+    "ui/share/world_task_atlas": [
+      6,
+      0,
+      431888
+    ],
+    "ui/shareui_atlas": [
+      15,
+      0,
+      51262
+    ],
+    "ui/shatanpaiqiu_cutin": [
+      1,
+      0,
+      3880
+    ],
+    "ui/shatanpaiqiu_feverball02": [
+      1,
+      0,
+      25830
+    ],
+    "ui/shatanpaiqiu_jida": [
+      1,
+      0,
+      25612
+    ],
+    "ui/shatanpaiqiu_jieqiu": [
+      1,
+      0,
+      21097
+    ],
+    "ui/shehuaxiangmengfujinwan": [
+      7,
+      0,
+      427846
+    ],
+    "ui/shenduhuiyin": [
+      2,
+      0,
+      303052
+    ],
+    "ui/shengulaixin": [
+      4,
+      0,
+      227709
+    ],
+    "ui/shengyinqiandetongmeng": [
+      7,
+      0,
+      808482
+    ],
+    "ui/shenshengdebeixiju": [
+      1,
+      0,
+      61172
+    ],
+    "ui/shenshengdebeixijuxia": [
+      1,
+      0,
+      61761
+    ],
+    "ui/shimantoteccatchuppage_atlas": [
+      4,
+      0,
+      714185
+    ],
+    "ui/shinano_levels": [
+      4,
+      0,
+      367654
+    ],
+    "ui/shinanolevels_atlas": [
+      5,
+      0,
+      34077
+    ],
+    "ui/shiningmagiccoreactivityui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/shiningmagicinvitationpage": [
+      8,
+      0,
+      834187
+    ],
+    "ui/shiningmagicjploginpage_atlas": [
+      8,
+      0,
+      5934507
+    ],
+    "ui/shiningmagickillpage": [
+      25,
+      0,
+      4471403
+    ],
+    "ui/shiningmagicpacmanpage": [
+      17,
+      0,
+      3150104
+    ],
+    "ui/shiningmagicretrunpageaward4retrunerpage": [
+      1,
+      0,
+      3902834
+    ],
+    "ui/shiningmagicretrunpageawardpage": [
+      1,
+      0,
+      3902834
+    ],
+    "ui/shiningmagicsignpage": [
+      20,
+      0,
+      2845449
+    ],
+    "ui/shipblue02_1": [
+      8,
+      0,
+      163468
+    ],
+    "ui/shipblueprintui": [
+      1,
+      0,
+      21769
+    ],
+    "ui/shipblueprintui_atlas": [
+      153,
+      0,
+      2087753
+    ],
+    "ui/shipbreakoutui_atlas": [
+      28,
+      0,
+      380689
+    ],
+    "ui/shipexpitemusageui_atlas": [
+      11,
+      0,
+      11076
+    ],
+    "ui/shipfashionview": [
+      9,
+      0,
+      20617
+    ],
+    "ui/shipgiftui": [
+      2,
+      0,
+      482230
+    ],
+    "ui/shipgiftui_atlas": [
+      5,
+      0,
+      15494
+    ],
+    "ui/shipinfoui_atlas": [
+      82,
+      0,
+      618190
+    ],
+    "ui/shipmodui_atlas": [
+      15,
+      0,
+      64243
+    ],
+    "ui/shipprofileui": [
+      9,
+      0,
+      20617
+    ],
+    "ui/shipprofileui_atlas": [
+      31,
+      0,
+      262119
+    ],
+    "ui/shipremouldui_atlas": [
+      27,
+      0,
+      80244
+    ],
+    "ui/shopsui_atlas": [
+      59,
+      0,
+      429861
+    ],
+    "ui/shoptip_atlas": [
+      17,
+      0,
+      13851
+    ],
+    "ui/shrine_year_atlas": [
+      4,
+      0,
+      111181
+    ],
+    "ui/signalui_atlas": [
+      4,
+      0,
+      170431
+    ],
+    "ui/simulationteccatchuppage": [
+      1,
+      0,
+      1625512
+    ],
+    "ui/sixthanniversaryislandshopui_atlas": [
+      13,
+      0,
+      136430
+    ],
+    "ui/sixthanniversaryislandui_atlas": [
+      28,
+      0,
+      3026107
+    ],
+    "ui/sixthanniversaryislandwindowui_atlas": [
+      20,
+      0,
+      89676
+    ],
+    "ui/sixthanniversaryjpcoverui_atlas": [
+      1,
+      0,
+      964095
+    ],
+    "ui/sixthanniversaryjpcoverui_atlas/spine": [
+      1,
+      2,
+      975321
+    ],
+    "ui/sixthanniversaryjpdarkui_atlas": [
+      45,
+      0,
+      4603765
+    ],
+    "ui/sixthanniversaryjphotspringui_atlas": [
+      1,
+      0,
+      28221
+    ],
+    "ui/sixthanniversaryjpui_atlas": [
+      18,
+      0,
+      5873137
+    ],
+    "ui/skillpainting_atlas": [
+      1,
+      0,
+      13216
+    ],
+    "ui/skinatlaspreviewpage": [
+      9,
+      0,
+      20617
+    ],
+    "ui/skinatlaspreviewui_atlas": [
+      7,
+      0,
+      97857
+    ],
+    "ui/skinatlasui": [
+      9,
+      0,
+      20617
+    ],
+    "ui/skinatlasui_atlas": [
+      18,
+      0,
+      3003226
+    ],
+    "ui/skindicountitemexpiredui_atlas": [
+      16,
+      0,
+      92165
+    ],
+    "ui/skinmagazinecommon_atlas": [
+      4,
+      0,
+      12311
+    ],
+    "ui/skinshopui_atlas": [
+      71,
+      0,
+      690353
+    ],
+    "ui/skirmish_levels": [
+      16,
+      0,
+      608862
+    ],
+    "ui/slg_huohit01": [
+      1,
+      0,
+      29241
+    ],
+    "ui/slg_huohit02": [
+      2,
+      0,
+      51022
+    ],
+    "ui/sloweffectui_atlas": [
+      5,
+      0,
+      533622
+    ],
+    "ui/snapshotselectchar": [
+      9,
+      0,
+      20617
+    ],
+    "ui/snapshotui_atlas": [
+      21,
+      0,
+      58300
+    ],
+    "ui/sortgameui": [
+      7,
+      0,
+      796725
+    ],
+    "ui/speed_atlas": [
+      2,
+      0,
+      1403944
+    ],
+    "ui/springfestival2023ui_atlas": [
+      25,
+      0,
+      3118383
+    ],
+    "ui/springfestival2024ui_atlas": [
+      26,
+      0,
+      6433355
+    ],
+    "ui/springfestival2026coreactivityui": [
+      11,
+      0,
+      1009698
+    ],
+    "ui/springfestival2026fireworkandspringpage": [
+      46,
+      0,
+      4252752
+    ],
+    "ui/springfestival2026fubologinpage": [
+      24,
+      0,
+      10356867
+    ],
+    "ui/springfestival2026mainpage": [
+      11,
+      0,
+      2302729
+    ],
+    "ui/springfestival2026newyearwishesptpage": [
+      8,
+      0,
+      1017217
+    ],
+    "ui/springfestival2026pacgamepage_atlas": [
+      19,
+      0,
+      3263553
+    ],
+    "ui/springfestival2026redpacketpage": [
+      22,
+      0,
+      4030678
+    ],
+    "ui/springfestival2026skinmagazinepage": [
+      19,
+      0,
+      4211934
+    ],
+    "ui/springfestivalbackhill2022ui_atlas": [
+      19,
+      0,
+      1566416
+    ],
+    "ui/spunit_atlas": [
+      29,
+      0,
+      520621
+    ],
+    "ui/spweaponmodifyui_atlas": [
+      5,
+      0,
+      13194
+    ],
+    "ui/spweaponstorehouseui_atlas": [
+      3,
+      0,
+      9675
+    ],
+    "ui/spweaponupgradeui_atlas": [
+      24,
+      0,
+      84863
+    ],
+    "ui/sssslinkacademyui_atlas": [
+      22,
+      0,
+      3129752
+    ],
+    "ui/ssssmedalcollectionui": [
+      1,
+      0,
+      2645
+    ],
+    "ui/ssssmedalcollectionui_atlas": [
+      44,
+      0,
+      2980771
+    ],
+    "ui/stagepage_atlas": [
+      17,
+      0,
+      1280318
+    ],
+    "ui/star_level_bg_10001": [
+      26,
+      0,
+      4299794
+    ],
+    "ui/star_level_bg_10002": [
+      27,
+      0,
+      3271872
+    ],
+    "ui/star_level_bg_670": [
+      3,
+      0,
+      30403
+    ],
+    "ui/starlightaccumulaterepage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/starscitycollectmsgbox": [
+      11,
+      0,
+      97716
+    ],
+    "ui/starscitycollectpage": [
+      52,
+      0,
+      6121658
+    ],
+    "ui/starscitycoreactivityui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/starscitymainpage": [
+      19,
+      0,
+      3138897
+    ],
+    "ui/starscitymainpage_atlas": [
+      10,
+      0,
+      3572868
+    ],
+    "ui/starscityomenpage_atlas": [
+      25,
+      0,
+      1470593
+    ],
+    "ui/starscityomentaskwindow": [
+      10,
+      0,
+      3797101
+    ],
+    "ui/starscityptpage": [
+      50,
+      0,
+      7120223
+    ],
+    "ui/story_atlas": [
+      48,
+      0,
+      150147
+    ],
+    "ui/storycanceltippanel_atlas": [
+      3,
+      0,
+      59628
+    ],
+    "ui/storyeffects_atlas": [
+      2,
+      0,
+      76210
+    ],
+    "ui/storyoptioneffect1": [
+      3,
+      0,
+      23618
+    ],
+    "ui/subtorpedoui_atlas": [
+      18,
+      0,
+      299837
+    ],
+    "ui/suligao_yinnitiao": [
+      2,
+      0,
+      2312
+    ],
+    "ui/summerfeastui_atlas": [
+      31,
+      0,
+      2839765
+    ],
+    "ui/svachievement": [
+      2,
+      0,
+      8084
+    ],
+    "ui/switchskinlayer": [
+      9,
+      0,
+      20617
+    ],
+    "ui/tansou_biankuang": [
+      1,
+      0,
+      11797
+    ],
+    "ui/tansou_yinfu": [
+      1,
+      0,
+      22730
+    ],
+    "ui/tansou_yun": [
+      1,
+      0,
+      114097
+    ],
+    "ui/tansuanyuhongcha": [
+      3,
+      0,
+      143447
+    ],
+    "ui/taolibaiyeshanzhuang": [
+      12,
+      0,
+      655450
+    ],
+    "ui/targetcatchuppanel2": [
+      2,
+      0,
+      978446
+    ],
+    "ui/targetcatchuppanel3": [
+      2,
+      0,
+      927850
+    ],
+    "ui/targetcatchuppanel4": [
+      2,
+      0,
+      873375
+    ],
+    "ui/targetcatchuppanel5": [
+      2,
+      0,
+      851360
+    ],
+    "ui/targetcatchuppanel6": [
+      2,
+      0,
+      828796
+    ],
+    "ui/targetcatchuppanel7": [
+      2,
+      0,
+      850254
+    ],
+    "ui/targetcatchuppanel_atlas": [
+      16,
+      0,
+      112357
+    ],
+    "ui/taskui_atlas": [
+      40,
+      0,
+      465126
+    ],
+    "ui/technologysettingsui_atlas": [
+      32,
+      0,
+      222134
+    ],
+    "ui/technologytreeallbuffui_atlas": [
+      8,
+      0,
+      56677
+    ],
+    "ui/technologytreecampui_atlas": [
+      24,
+      0,
+      147449
+    ],
+    "ui/technologytreesetattrui_atlas": [
+      17,
+      0,
+      75555
+    ],
+    "ui/technologytreesinglebuffdetailui_atlas": [
+      9,
+      0,
+      30099
+    ],
+    "ui/technologytreeui_atlas": [
+      87,
+      0,
+      617804
+    ],
+    "ui/technologyui_atlas": [
+      55,
+      0,
+      294782
+    ],
+    "ui/tecspeedupui": [
+      7,
+      0,
+      19289
+    ],
+    "ui/tempestamedalcollectionui_atlas": [
+      19,
+      0,
+      2041281
+    ],
+    "ui/terminaladventurepage": [
+      25,
+      0,
+      1280629
+    ],
+    "ui/terminalguardianpage": [
+      25,
+      0,
+      1280629
+    ],
+    "ui/terminalpersonalpage": [
+      25,
+      0,
+      1280629
+    ],
+    "ui/thirdanniversarysquareui_atlas": [
+      36,
+      0,
+      2518760
+    ],
+    "ui/tianjinfeng_2_huoyan": [
+      3,
+      0,
+      101729
+    ],
+    "ui/tianqiong_atlas": [
+      21,
+      0,
+      2697769
+    ],
+    "ui/tianshimendewutai": [
+      8,
+      0,
+      232205
+    ],
+    "ui/tianyutianyuancoreactivityreui": [
+      11,
+      0,
+      1009698
+    ],
+    "ui/tianyutianyuancoreactivityui": [
+      11,
+      0,
+      1009698
+    ],
+    "ui/tianyutianyuanframepage": [
+      22,
+      0,
+      6800632
+    ],
+    "ui/tianyutianyuanframerepage": [
+      21,
+      0,
+      6637616
+    ],
+    "ui/tianyutianyuanmainpage": [
+      8,
+      0,
+      2768101
+    ],
+    "ui/tianyutianyuanmainrepage": [
+      8,
+      0,
+      2729610
+    ],
+    "ui/tianyutianyuanptrepage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/tianyutianyuanurexchangerepage": [
+      15,
+      0,
+      906187
+    ],
+    "ui/tieyiqingfeng": [
+      6,
+      0,
+      337935
+    ],
+    "ui/toastui_atlas": [
+      6,
+      0,
+      10456
+    ],
+    "ui/tolovecollabbackhillui": [
+      12,
+      0,
+      2411720
+    ],
+    "ui/tolovecollabmedalpage": [
+      24,
+      0,
+      1145795
+    ],
+    "ui/tolovecollabtaskpage": [
+      14,
+      0,
+      892461
+    ],
+    "ui/tonghuasenlin": [
+      8,
+      0,
+      429192
+    ],
+    "ui/tongxinspringui_atlas": [
+      11,
+      0,
+      1179858
+    ],
+    "ui/toppage": [
+      4,
+      0,
+      46089
+    ],
+    "ui/tornado": [
+      13,
+      0,
+      696690
+    ],
+    "ui/towerrose_atlas": [
+      23,
+      0,
+      1266596
+    ],
+    "ui/towninfopage": [
+      1,
+      0,
+      36490
+    ],
+    "ui/townskinpageui": [
+      1,
+      0,
+      23806
+    ],
+    "ui/townskinui_atlas": [
+      9,
+      0,
+      3456649
+    ],
+    "ui/townui_atlas": [
+      43,
+      0,
+      669478
+    ],
+    "ui/trainingcampui_atlas": [
+      46,
+      0,
+      1599988
+    ],
+    "ui/trinidadmainrepage": [
+      8,
+      0,
+      2357446
+    ],
+    "ui/trophygalleryui_atlas": [
+      52,
+      0,
+      679248
+    ],
+    "ui/tupo_3": [
+      2,
+      0,
+      39812
+    ],
+    "ui/tupo_4": [
+      1,
+      0,
+      19057
+    ],
+    "ui/tupo_5": [
+      1,
+      0,
+      19261
+    ],
+    "ui/tupo_6": [
+      1,
+      0,
+      19161
+    ],
+    "ui/twopointfiveawardpage_atlas": [
+      18,
+      0,
+      4902531
+    ],
+    "ui/twopointfivecoreactivityui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/twopointfivekillpage_atlas": [
+      15,
+      0,
+      6337672
+    ],
+    "ui/twopointfivemainpage_atlas": [
+      21,
+      0,
+      3041910
+    ],
+    "ui/twopointfiveomenpage": [
+      1,
+      0,
+      7216
+    ],
+    "ui/twopointfiveomenpage_atlas": [
+      30,
+      0,
+      6544113
+    ],
+    "ui/twopointfiveomentaskwindow": [
+      10,
+      0,
+      3797101
+    ],
+    "ui/twopointfivescenariopage": [
+      4,
+      0,
+      46089
+    ],
+    "ui/twopointfivescenariopage_atlas": [
+      15,
+      0,
+      2704735
+    ],
+    "ui/twopointfivestagepage_atlas": [
+      23,
+      0,
+      4395209
+    ],
+    "ui/urexchangemogadorpage": [
+      15,
+      0,
+      906187
+    ],
+    "ui/urexchangez52repage": [
+      9,
+      0,
+      59530
+    ],
+    "ui/urextrafalgarrepage": [
+      14,
+      0,
+      162976
+    ],
+    "ui/uscastle2023ui_atlas": [
+      17,
+      0,
+      4530241
+    ],
+    "ui/veritasacademycollectmsgbox": [
+      10,
+      0,
+      87919
+    ],
+    "ui/veritasacademycollectpage": [
+      63,
+      0,
+      6273521
+    ],
+    "ui/veritasacademycoreactivityui": [
+      5,
+      0,
+      170092
+    ],
+    "ui/veritasacademymainpage": [
+      22,
+      0,
+      2710889
+    ],
+    "ui/veritasacademyptpage": [
+      45,
+      0,
+      5610794
+    ],
+    "ui/veritasacademyskinmagazinepage": [
+      44,
+      0,
+      11678628
+    ],
+    "ui/voicechatui_atlas": [
+      8,
+      0,
+      321612
+    ],
+    "ui/volleyballgameui": [
+      107,
+      0,
+      9098821
+    ],
+    "ui/vote2023mainui_atlas": [
+      35,
+      0,
+      6115948
+    ],
+    "ui/voteawardwindowui_atlas": [
+      11,
+      0,
+      629257
+    ],
+    "ui/votebookui_atlas": [
+      5,
+      0,
+      137743
+    ],
+    "ui/voteentranceui": [
+      2,
+      0,
+      98504
+    ],
+    "ui/votefamehallui_atlas": [
+      27,
+      0,
+      13477206
+    ],
+    "ui/votescheduleui_atlas": [
+      27,
+      0,
+      1342766
+    ],
+    "ui/votetaskui_atlas": [
+      25,
+      0,
+      839703
+    ],
+    "ui/voteui_atlas": [
+      97,
+      0,
+      5846826
+    ],
+    "ui/votingresulitaward2page": [
+      8,
+      0,
+      2939841
+    ],
+    "ui/wangyuanjinglvjing": [
+      1,
+      0,
+      15108
+    ],
+    "ui/wanshengjieyanwu": [
+      1,
+      0,
+      94953
+    ],
+    "ui/watermelongameui": [
+      1,
+      0,
+      169487
+    ],
+    "ui/weicenghunhe": [
+      8,
+      0,
+      137253
+    ],
+    "ui/weixianfamingjiejinzhong": [
+      4,
+      0,
+      118683
+    ],
+    "ui/willofdeathpage_atlas": [
+      7,
+      0,
+      4266611
+    ],
+    "ui/windfogcorridor_atlas": [
+      22,
+      0,
+      2804734
+    ],
+    "ui/windfogcorridorcollectmsgbox": [
+      7,
+      0,
+      74734
+    ],
+    "ui/windfogcorridorcollectpage": [
+      29,
+      0,
+      2488180
+    ],
+    "ui/windfogcorridorcoreactivityui": [
+      4,
+      0,
+      46089
+    ],
+    "ui/windfogcorridormainpage": [
+      4,
+      0,
+      119937
+    ],
+    "ui/windfogcorridormainpage_atlas": [
+      20,
+      0,
+      4941352
+    ],
+    "ui/windfogcorridorptpage": [
+      41,
+      0,
+      5939333
+    ],
+    "ui/windfogcorridorptpage_atlas": [
+      13,
+      0,
+      3782616
+    ],
+    "ui/windfogcorridorskinpage": [
+      27,
+      0,
+      4663802
+    ],
+    "ui/windfogcorridorskinpageui": [
+      35,
+      0,
+      4191622
+    ],
+    "ui/windfogcorridorskinstorymainpage": [
+      28,
+      0,
+      7999020
+    ],
+    "ui/winterfestival2025coreactivityui": [
+      11,
+      0,
+      351164
+    ],
+    "ui/winterfestival2025passpage": [
+      7,
+      0,
+      305075
+    ],
+    "ui/winterfestival2025shrinepage": [
+      1,
+      0,
+      56922
+    ],
+    "ui/winterfestival2025shrinepage_atlas": [
+      18,
+      0,
+      8074682
+    ],
+    "ui/winterfestival2025shrineui_atlas": [
+      44,
+      0,
+      10940707
+    ],
+    "ui/winterfestival2025skinmagazinepage2_atlas": [
+      55,
+      0,
+      10435209
+    ],
+    "ui/winterfestival2025skinmagazinepage_atlas": [
+      42,
+      0,
+      6628253
+    ],
+    "ui/winterfestival2025ui_atlas": [
+      32,
+      0,
+      1363591
+    ],
+    "ui/winterfestival_2025_shrine_year_atlas": [
+      7,
+      0,
+      5295054
+    ],
+    "ui/workbenchitemdetaillayer_atlas": [
+      4,
+      0,
+      220332
+    ],
+    "ui/worldbossarchivesui_atlas": [
+      31,
+      0,
+      218834
+    ],
+    "ui/worldbosshpawardpanel_atlas": [
+      3,
+      0,
+      6701
+    ],
+    "ui/worldbossinformationui_atlas": [
+      40,
+      0,
+      415591
+    ],
+    "ui/worldbossmsgui_atlas": [
+      10,
+      0,
+      29452
+    ],
+    "ui/worldbossui": [
+      1,
+      0,
+      2412201
+    ],
+    "ui/worldbossui_atlas": [
+      149,
+      0,
+      1660403
+    ],
+    "ui/worldcollectionui": [
+      1,
+      0,
+      579571
+    ],
+    "ui/worldcollectionui_atlas": [
+      41,
+      0,
+      759484
+    ],
+    "ui/worldcruiseawardpage": [
+      9,
+      0,
+      160175
+    ],
+    "ui/worldcruiseawardpage4prevperiod": [
+      9,
+      0,
+      160175
+    ],
+    "ui/worldcruiseui": [
+      1,
+      0,
+      71515
+    ],
+    "ui/worldcruiseui_atlas": [
+      76,
+      0,
+      1302585
+    ],
+    "ui/worldcutinwindow_atlas": [
+      5,
+      0,
+      400014
+    ],
+    "ui/worldfleetselect_atlas": [
+      11,
+      0,
+      233616
+    ],
+    "ui/worldformationui_atlas": [
+      17,
+      0,
+      149475
+    ],
+    "ui/worldhelpui_atlas": [
+      6,
+      0,
+      575152
+    ],
+    "ui/worldinformationui_atlas": [
+      13,
+      0,
+      926613
+    ],
+    "ui/worldinpicture_atlas": [
+      59,
+      0,
+      3102144
+    ],
+    "ui/worldmediacollectionalbumui_atlas": [
+      11,
+      0,
+      47281
+    ],
+    "ui/worldmediacollectionentranceui_atlas": [
+      11,
+      0,
+      911602
+    ],
+    "ui/worldmediacollectionfiledetailui_atlas": [
+      29,
+      0,
+      168313
+    ],
+    "ui/worldmediacollectionfilepreviewui_atlas": [
+      10,
+      0,
+      368016
+    ],
+    "ui/worldmediacollectionfileui_atlas": [
+      12,
+      0,
+      1507099
+    ],
+    "ui/worldmediacollectionmemorydetailui": [
+      5,
+      0,
+      474339
+    ],
+    "ui/worldmediacollectionmemoryui_atlas": [
+      85,
+      0,
+      5304252
+    ],
+    "ui/worldmediacollectionrecordui_atlas": [
+      17,
+      0,
+      593883
+    ],
+    "ui/worldmediacollectionui_atlas": [
+      8,
+      0,
+      54408
+    ],
+    "ui/worldoverviewui_atlas": [
+      7,
+      0,
+      94900
+    ],
+    "ui/worldportui": [
+      2,
+      0,
+      53271
+    ],
+    "ui/worldportui_atlas": [
+      23,
+      0,
+      260612
+    ],
+    "ui/worldprecombatui": [
+      17,
+      0,
+      73293
+    ],
+    "ui/worldshopui_atlas": [
+      14,
+      0,
+      284055
+    ],
+    "ui/worldtaskfloatui_atlas": [
+      13,
+      0,
+      313025
+    ],
+    "ui/worldui_atlas": [
+      221,
+      0,
+      4878754
+    ],
+    "ui/xiangcheyutianqiongzhiyin": [
+      9,
+      0,
+      679373
+    ],
+    "ui/xiangri_hailang01": [
+      1,
+      0,
+      39500
+    ],
+    "ui/xiangri_hailang02": [
+      1,
+      0,
+      39500
+    ],
+    "ui/xiangri_hailang03": [
+      1,
+      0,
+      39500
+    ],
+    "ui/xiangri_hailang04": [
+      1,
+      0,
+      39500
+    ],
+    "ui/xiangtingliaofa": [
+      1,
+      0,
+      13940
+    ],
+    "ui/xiaodadiptrepage": [
+      9,
+      0,
+      722651
+    ],
+    "ui/xiaoxinnongptpage2": [
+      9,
+      0,
+      722651
+    ],
+    "ui/xiarichongjian": [
+      4,
+      0,
+      281285
+    ],
+    "ui/xinbeilianjuqing": [
+      12,
+      0,
+      667276
+    ],
+    "ui/xingguangxiadeyuhui": [
+      3,
+      0,
+      398687
+    ],
+    "ui/xingguangzhicheng": [
+      10,
+      0,
+      765315
+    ],
+    "ui/xinghaizhuguang": [
+      4,
+      0,
+      277512
+    ],
+    "ui/xinnong3": [
+      6,
+      0,
+      143529
+    ],
+    "ui/xinzexi": [
+      6,
+      0,
+      3229341
+    ],
+    "ui/xiongmao_aixin": [
+      1,
+      0,
+      3200
+    ],
+    "ui/xiongyingdexushige": [
+      4,
+      0,
+      355759
+    ],
+    "ui/xuedichangjing": [
+      1,
+      0,
+      111827
+    ],
+    "ui/xuejingmizong": [
+      7,
+      0,
+      841917
+    ],
+    "ui/xueyuan01": [
+      1,
+      0,
+      44082
+    ],
+    "ui/xuniyuzhenshi": [
+      2,
+      0,
+      50506
+    ],
+    "ui/xuyuwangyuechao": [
+      4,
+      0,
+      456038
+    ],
+    "ui/yanchu_baiping": [
+      1,
+      0,
+      32808
+    ],
+    "ui/yangqiyujinzhiqi": [
+      4,
+      0,
+      426129
+    ],
+    "ui/yanhua_01": [
+      1,
+      0,
+      54007
+    ],
+    "ui/yanhua_2023": [
+      1,
+      0,
+      54800
+    ],
+    "ui/yanhua_2024": [
+      1,
+      0,
+      60292
+    ],
+    "ui/yanhua_2025": [
+      1,
+      0,
+      63784
+    ],
+    "ui/yanhua_2026": [
+      1,
+      0,
+      69613
+    ],
+    "ui/yanhua_azurlane": [
+      1,
+      0,
+      81110
+    ],
+    "ui/yanhua_chuanmao": [
+      1,
+      0,
+      51972
+    ],
+    "ui/yanhua_denglong": [
+      1,
+      0,
+      58441
+    ],
+    "ui/yanhua_hongbao": [
+      1,
+      0,
+      62294
+    ],
+    "ui/yanhua_huangji": [
+      1,
+      0,
+      44928
+    ],
+    "ui/yanhua_jiezhi": [
+      1,
+      0,
+      81086
+    ],
+    "ui/yanhua_long": [
+      1,
+      0,
+      70486
+    ],
+    "ui/yanhua_ma": [
+      1,
+      0,
+      71668
+    ],
+    "ui/yanhua_maomao": [
+      1,
+      0,
+      45589
+    ],
+    "ui/yanhua_mofang": [
+      1,
+      0,
+      45536
+    ],
+    "ui/yanhua_she": [
+      1,
+      0,
+      74987
+    ],
+    "ui/yanhua_tutu": [
+      1,
+      0,
+      43105
+    ],
+    "ui/yanhua_xiaojiajia": [
+      1,
+      0,
+      50395
+    ],
+    "ui/yanhua_xinxin": [
+      1,
+      0,
+      66495
+    ],
+    "ui/yanjinchenxu": [
+      4,
+      0,
+      806408
+    ],
+    "ui/yanxishenmishijiandiaocha": [
+      1,
+      0,
+      301356
+    ],
+    "ui/yichangderichang": [
+      7,
+      0,
+      994074
+    ],
+    "ui/yidali_hangmu": [
+      1,
+      0,
+      161581
+    ],
+    "ui/yidaliv4framerepage": [
+      10,
+      0,
+      1492721
+    ],
+    "ui/yidaliv4skinrepage": [
+      5,
+      0,
+      884011
+    ],
+    "ui/yidaliv5framepage": [
+      21,
+      0,
+      5933391
+    ],
+    "ui/yihailiusheng": [
+      8,
+      0,
+      380050
+    ],
+    "ui/yinghua_map_effect02": [
+      2,
+      0,
+      88892
+    ],
+    "ui/yinghua_map_effect04": [
+      2,
+      0,
+      76518
+    ],
+    "ui/yingxiv4framerepage": [
+      9,
+      0,
+      1078296
+    ],
+    "ui/yingxiv4ptrepage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/yongyehuanguang": [
+      1,
+      0,
+      8525
+    ],
+    "ui/yongyezhichengdemeiying": [
+      4,
+      0,
+      345335
+    ],
+    "ui/youmiyastrongholdui": [
+      34,
+      0,
+      745649
+    ],
+    "ui/youmiyastrongholdui_atlas": [
+      49,
+      0,
+      2497748
+    ],
+    "ui/youyingmicheng": [
+      7,
+      0,
+      808145
+    ],
+    "ui/yuanzhou_juqing01": [
+      5,
+      0,
+      831078
+    ],
+    "ui/yuanzhou_juqing02": [
+      1,
+      0,
+      443954
+    ],
+    "ui/yunlongspcoreactivityui": [
+      17,
+      0,
+      1067971
+    ],
+    "ui/yunlongspptpage": [
+      31,
+      0,
+      8577405
+    ],
+    "ui/yurenjie_xinxin01": [
+      4,
+      0,
+      97312
+    ],
+    "ui/yuyejinghun": [
+      1,
+      0,
+      108964
+    ],
+    "ui/yuzhedetianping": [
+      2,
+      0,
+      259302
+    ],
+    "ui/z23_line": [
+      1,
+      0,
+      11983
+    ],
+    "ui/z23_puzzle": [
+      3,
+      0,
+      246413
+    ],
+    "ui/z23_puzzle_line": [
+      4,
+      0,
+      258396
+    ],
+    "ui/z23_puzzle_whole": [
+      3,
+      0,
+      246413
+    ],
+    "ui/zengkeptpage": [
+      9,
+      0,
+      51328
+    ],
+    "ui/zhandouhuangjia": [
+      1,
+      0,
+      40478
+    ],
+    "ui/zhandoujiesuan_shanguang": [
+      1,
+      0,
+      66222
+    ],
+    "ui/zhandoujiesuan_up": [
+      1,
+      0,
+      1537
+    ],
+    "ui/zhanfangyuhuiguangzhicheng": [
+      2,
+      0,
+      299649
+    ],
+    "ui/zhenlixueyuandezhuanxiaosheng": [
+      8,
+      0,
+      478110
+    ],
+    "ui/zhihuimiao_caidai": [
+      2,
+      0,
+      10277
+    ],
+    "ui/zhimeihaoshijie": [
+      7,
+      0,
+      703113
+    ],
+    "ui/zidongbubingrenxingzhilv": [
+      8,
+      0,
+      745198
+    ],
+    "ui/zijiangjinlan": [
+      3,
+      0,
+      322704
+    ],
+    "ui/zouxiangyuanweizhige": [
+      3,
+      0,
+      260430
+    ],
+    "ui/zumaptshop_atlas": [
+      17,
+      0,
+      3052052
+    ],
+    "ui/zumaptshopwindowui_atlas": [
+      15,
+      0,
+      258942
+    ]
+  }
+}
