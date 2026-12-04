@@ -101,14 +101,12 @@ SHARED_AUDIO = [
     "cue/",
 ]
 
-# Comic pages, CG gallery, story art. These ship through their own hash types
-# (mangahash / pichash) so the per-directory whitelists never reached them.
+# Story art and a few leftovers that no whitelist reached. ``mangapic`` and
+# ``gallerypic`` are deliberately absent: those already land under
+# ``ui/<CLIENT>/`` (the pages are translated per server, so they are not shared).
 SHARED_GALLERY = [
-    "mangapic/",
-    "gallerypic/",
     "story/",
     "dorm3dholylight/",
-    "dailylevelicon/",
     "loveletterstyle/",
 ]
 
