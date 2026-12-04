@@ -33,10 +33,18 @@ jobs:
       - name: Fetch five-server config tables
         run: python src/scripts/fetch_configs.py --out config_cache
 
-      - name: Build and publish entity indexes
+      - name: Build entity indexes
+        run: python src/scripts/build_entity_indexes.py --out entity_out
+
+      - name: Verify every published link resolves
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: python src/scripts/build_entity_indexes.py --out entity_out --publish
+        run: python src/tools/check_links.py --dir entity_out
+
+      - name: Publish to the dataset
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python src/scripts/publish_entity.py --dir entity_out
 
       - name: Commit generated JSONs to the repository
         env:

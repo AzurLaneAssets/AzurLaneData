@@ -103,6 +103,32 @@ python scripts/build_catalog.py --index-dir <dir-with-shard-indexes> \
 It accepts both the current `azurlane.shard-index/2` files and the legacy flat
 ones, upgrading the latter in place. Nothing is re-downloaded.
 
+## Verifying what is published
+
+Sampling hides failures, so nothing here is sampled. `tools/check_links.py`
+collects every URL in every entity JSON, batches them through the Hub's
+`get_paths_info` (which only returns paths that exist) and reports per-field
+coverage plus every genuinely broken link:
+
+```bash
+HF_TOKEN=... python tools/check_links.py --dir entity
+# 19,323 unique paths to verify -> 19,323 confirmed -> broken links total: 0
+```
+
+The coverage column in `entity/README.md` is computed by the generator from the
+artefacts it just wrote, not typed by hand, so the numbers cannot drift away
+from the files. The entity workflow runs the same script in CI and refuses to
+publish a build that fails it.
+
+Both catalogue and entity workflows run on a schedule and on demand, so the
+indexes are rebuilt by CI rather than by a laptop:
+
+| Workflow | Trigger | Produces |
+|---|---|---|
+| `entity.yml` (`entity-indexes`) | daily 18:00 CST, manual | `entity/*.json` on HF and in this repo |
+| `catalog.yml` (`catalogue`) | after any pipeline run, daily 12:00 UTC | `index/**`, dataset card |
+| `pipeline.yml` | manual, per shard | assets under `shared/`, `ui/`, `world/` |
+
 ## Why `azl extract` was replaced
 
 `azlassets` only understands `Texture2D` objects. It skips `UISprite` and any
