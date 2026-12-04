@@ -180,6 +180,26 @@ def build_asset_maps(paths: list[str]) -> dict:
             if skin.isdigit():
                 voice.setdefault((str(int(skin) * 10), event), target)
 
+    # Most voice cues are one bundle per event (cv-<gid>/<event>.ogg), but the
+    # reference indexes name events slightly differently (main1 vs main_1).
+    # Keep a per-file lookup so those aliases can be resolved without guessing.
+    voice_files: dict[str, dict[str, str]] = defaultdict(dict)
+    for path in paths:
+        parts = path.split("/")
+        if len(parts) < 4 or parts[1] != "audio" or parts[2] != "cue":
+            continue
+        cue = parts[3]
+        if not cue.startswith("cv-"):
+            continue
+        rest = cue[3:]
+        if "-" in rest:
+            gid, group = rest.split("-", 1)
+            voice_files[gid].setdefault(group, path)
+            if len(parts) > 4:
+                voice_files[gid].setdefault(f"{group}/{parts[4].rsplit('.', 1)[0]}", path)
+        elif len(parts) > 4 and parts[4].lower().endswith(".ogg"):
+            voice_files[rest].setdefault(parts[4].rsplit(".", 1)[0], path)
+
     # Paintings are mostly flat: shared/painting/painting/<name>.png.
     painting_dirs: dict[str, str] = {}
     for path in by_dir.get("shared/painting/painting", []):
@@ -239,6 +259,7 @@ def build_asset_maps(paths: list[str]) -> dict:
         "named_stems": named_stems,
         "bgm": bgm,
         "voice": voice,
+        "voice_files": voice_files,
         "painting": painting_dirs,
         "chibi": chibi,
         "prefix_stems": prefix_stems,
@@ -508,6 +529,32 @@ def main() -> int:
                     path = assets["voice"].get((gid, event))
             if not path and str(skin_id).isdigit():
                 path = assets["voice"].get((str(int(skin_id) // 10), event))
+            if not path:
+                gids = [skin_to_gid.get(str(skin_id)), str(skin_id)]
+                if str(skin_id).isdigit():
+                    gids.append(str(int(skin_id) // 10))
+                event_names = [event]
+                match = re.match(r"([A-Za-z_]+)(\d+)$", event)
+                if match:
+                    event_names.append(f"{match.group(1)}_{match.group(2)}")
+                alias = {"unlock": "get", "touch": "touch_1", "main": "home"}.get(event)
+                if alias:
+                    event_names.append(alias)
+                for gid in gids:
+                    if not gid:
+                        continue
+                    files = assets["voice_files"].get(gid, {})
+                    for name in event_names:
+                        if name in files:
+                            path = files[name]
+                            break
+                    if not path:
+                        for stem, candidate in files.items():
+                            if stem.startswith(event):
+                                path = candidate
+                                break
+                    if path:
+                        break
             item["link"] = link(path)
             mapped[event] = item
             if path:

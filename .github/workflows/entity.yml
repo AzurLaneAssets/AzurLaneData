@@ -39,15 +39,23 @@ jobs:
         run: python src/scripts/build_entity_indexes.py --out entity_out --publish
 
       - name: Commit generated JSONs to the repository
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          mkdir -p entity
-          cp entity_out/*.json entity_out/README.md entity/
+          # The workflow fetches source as a tarball, so there is no .git here.
+          # This repository uses SHA-256 objects, hence --object-format=sha256.
+          git init -q --object-format=sha256
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git"
+          git fetch -q --depth=1 origin main
+          git checkout -q FETCH_HEAD
           git config user.name "AzurLaneData Pipeline"
           git config user.email "pipeline@azurlanedata.local"
+          mkdir -p entity
+          cp entity_out/*.json entity_out/README.md entity/
           git add entity
           if git diff --cached --quiet; then
             echo "entity indexes unchanged"
           else
-            git commit -m "Refresh entity indexes from game configs"
-            git push
+            git commit -q -m "Refresh entity indexes from game configs"
+            git push -q origin HEAD:main
           fi
