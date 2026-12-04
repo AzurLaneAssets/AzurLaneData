@@ -86,6 +86,19 @@ jobs:
           sudo apt-get install -y -qq libcairo2-dev libpango1.0-dev libjpeg-dev librsvg2-dev
           npm install --prefix src --no-audit --no-fund
 
+      - name: Install vgmstream
+        if: matrix.shard == 'shared-audio'
+        run: |
+          # cue/ bundles are CRI ACB containers, not Unity assets; vgmstream is
+          # the only thing that reads them directly.
+          curl -sSL -o "$RUNNER_TEMP/vgmstream.zip" \
+            "https://github.com/vgmstream/vgmstream/releases/latest/download/vgmstream-linux.zip"
+          unzip -o -q "$RUNNER_TEMP/vgmstream.zip" -d "$RUNNER_TEMP/vgmstream"
+          chmod +x "$RUNNER_TEMP/vgmstream/vgmstream-cli"
+          echo "$RUNNER_TEMP/vgmstream" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/vgmstream/vgmstream-cli" > /dev/null 2>&1 || true
+          ffmpeg -version | head -1
+
       - name: Free disk space
         run: |
           sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android || true
@@ -135,6 +148,13 @@ jobs:
           fi
           python src/scripts/export_unity.py --source "$SRC" --output "Output/${{ matrix.client }}"
           df -h /
+
+      - name: Export audio
+        if: matrix.shard == 'shared-audio'
+        run: |
+          python src/scripts/export_audio.py \
+            --source "ClientAssets/${{ matrix.client }}/AssetBundles" \
+            --output "Output/${{ matrix.client }}"
 
       - name: Render Spine setup poses
         if: matrix.shard == 'shared-char' || matrix.shard == 'shared-spinepainting'
