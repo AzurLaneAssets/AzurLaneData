@@ -22,7 +22,7 @@ on:
     - cron: "0 16 * * *"
 
 concurrency:
-  group: azurlane-pipeline
+  group: azurlane-pipeline-v2
   cancel-in-progress: false
 
 env:
