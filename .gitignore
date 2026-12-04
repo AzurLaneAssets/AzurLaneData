@@ -12,3 +12,4 @@ config/userconfig.toml
 node_modules/
 __pycache__/
 *.pyc
+tmp*/
