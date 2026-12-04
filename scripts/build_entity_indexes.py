@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import time
 import urllib.parse
@@ -54,6 +55,13 @@ TREE_PREFIXES = (
     "ui/EN/commanderskillicon",
     "ui/EN/commandertalenticon",
     "ui/EN/catterystyle",
+    "ui/EN/bg",
+    "ui/EN/commonbg",
+    "ui/EN/helpbg",
+    "ui/EN/loadingbg",
+    "ui/EN/lotterybg",
+    "ui/EN/worldhelpbg",
+    "world/EN/newloading",
 )
 
 
@@ -186,13 +194,23 @@ def build_asset_maps(paths: list[str]) -> dict:
                     painting_dirs.setdefault(candidate, first)
 
     chibi: dict[str, str] = {}
-    for folder, files in by_dir.items():
-        if not folder.startswith("shared/char/char/"):
+    for path in paths:
+        if "/rendered/" not in path or not path.startswith("shared/char/char/"):
             continue
-        stem = folder.rsplit("/", 1)[-1]
-        rendered = [p for p in files if "/rendered/" in p and p.lower().endswith(".png")]
-        if rendered:
-            chibi.setdefault(stem, rendered[0])
+        if not path.lower().endswith(".png"):
+            continue
+        stem = path.split("/")[2]
+        chibi.setdefault(stem, path)
+
+    # Skin icons are named after the painting, not the skin ID:
+    # ui/EN/qicon/gin.png, ui/EN/shipyardicon/gin.png, ...
+    prefix_stems: dict[tuple[str, str], str] = {}
+    for path in paths:
+        for prefix in TREE_PREFIXES:
+            if not path.startswith(prefix + "/") or not path.lower().endswith(".png"):
+                continue
+            stem = path.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+            prefix_stems.setdefault((prefix, stem), path)
 
     equip_dirs: dict[str, str] = {}
     skill_dirs: dict[str, str] = {}
@@ -223,9 +241,32 @@ def build_asset_maps(paths: list[str]) -> dict:
         "voice": voice,
         "painting": painting_dirs,
         "chibi": chibi,
+        "prefix_stems": prefix_stems,
         "equip": equip_dirs,
         "stem": by_stem,
     }
+
+
+def fix_stale_url(url: str, assets: dict):
+    """Replace a leftover Fernando URL with one from this dataset, or null."""
+    match = re.search(r"/images/background/([^/]+)\.png", url)
+    if match:
+        for prefix in (
+            "ui/EN/bg", "ui/EN/commonbg", "ui/EN/helpbg", "ui/EN/loadingbg",
+            "ui/EN/lotterybg", "ui/EN/worldhelpbg", "world/EN/newloading",
+        ):
+            path = assets["prefix_stems"].get((prefix, match.group(1)))
+            if path:
+                return link(path)
+        return None
+    match = re.search(r"/audio/bgm/([^/]+)\.ogg", url)
+    if match:
+        key = match.group(1).lower()
+        return link(assets["bgm"].get(key))
+    match = re.search(r"/images/meowfficer/skill/([^/]+)\.png", url)
+    if match:
+        return link(assets["prefix_stems"].get(("ui/EN/commanderskillicon", match.group(1))))
+    return None
 
 
 def localise(value, names: dict[str, dict[str, str]], key: str) -> None:
@@ -295,6 +336,11 @@ def main() -> int:
         entry = dict(meta)
         path = assets["bgm"].get(key)
         entry["link"] = link(path)
+        # The upstream JSON carries double-encoded Japanese titles. Our own
+        # decoded files are named after the true stream title, so use that.
+        entry["title"] = (
+            path.rsplit("/", 1)[-1].rsplit(".", 1)[0] if path else key
+        )
         bgm_out[key] = entry
     for key, path in assets["bgm"].items():
         if key not in bgm_out:
@@ -325,6 +371,8 @@ def main() -> int:
         entry["names"] = {
             c: names["skill"][c][key] for c in CLIENTS if names["skill"][c].get(key)
         }
+        if isinstance(entry.get("icon"), str) and "raw.githubusercontent.com/Fernando2603" in entry["icon"]:
+            entry["icon"] = None
         path = assets["stem"].get(str(key)) or assets["skill_dirs"].get(str(key))
         if path:
             entry["icon"] = link(path)
@@ -341,9 +389,15 @@ def main() -> int:
             c: names["commander"][c][key] for c in CLIENTS if names["commander"][c].get(key)
         }
         commander = tables["EN"]["commander"].get(key, {})
+        for field in ("image", "icon", "banner"):
+            entry[field] = None
         painting = str(commander.get("painting") or "")
         if painting and painting in assets["painting"]:
             entry["image"] = link(assets["painting"][painting])
+        if painting:
+            path = assets["prefix_stems"].get(("ui/EN/commanderhrz", painting))
+            if path:
+                entry["banner"] = link(path)
         skill_id = str(meta.get("skill", {}).get("id") or key)
         skill_cfg = tables["EN"]["commander_skill"].get(skill_id, {})
         icon = str(skill_cfg.get("icon") or "")
@@ -357,6 +411,8 @@ def main() -> int:
     def talent_entry(meta: dict) -> dict:
         entry = dict(meta)
         key = str(entry.get("id") or "")
+        if isinstance(entry.get("image"), str):
+            entry["image"] = None
         cfg = tables["EN"]["commander_ability"].get(key, {})
         icon = str(cfg.get("icon") or "")
         path = (
@@ -385,17 +441,32 @@ def main() -> int:
         locales = ship_locales(gid)
         entry["names"] = {c: locales[c] for c in CLIENTS if c in locales}
         painting = str(cfg.get("painting") or "")
+        # Never leave a stale Fernando URL behind: every image field is either
+        # a link into this dataset or null.
+        for field in ("painting", "painting_n", "banner", "chibi", "icon", "qicon", "shipyard"):
+            if field in entry and isinstance(entry[field], str):
+                entry[field] = None
         if painting:
-            path = assets["painting"].get(painting)
-            if path:
-                entry["painting"] = link(path)
-            chibi_path = assets["chibi"].get(key) or assets["chibi"].get(painting)
-            if chibi_path:
-                entry["chibi"] = link(chibi_path)
-        for field in ("icon", "qicon", "shipyard"):
-            path = assets["stem"].get(key)
-            if path:
-                entry[field] = link(path)
+            for name in (painting, painting + "_n", painting + "_n_rw"):
+                if assets["painting"].get(name):
+                    entry["painting"] = link(assets["painting"][name])
+                    break
+            if assets["painting"].get(painting + "_n"):
+                entry["painting_n"] = link(assets["painting"][painting + "_n"])
+            if assets["chibi"].get(painting) or assets["chibi"].get(key):
+                entry["chibi"] = link(assets["chibi"].get(painting) or assets["chibi"][key])
+            icon_map = {
+                "icon": "ui/EN/squareicon",
+                "qicon": "ui/EN/qicon",
+                "shipyard": "ui/EN/shipyardicon",
+            }
+            for field, prefix in icon_map.items():
+                path = assets["prefix_stems"].get((prefix, painting))
+                if path:
+                    entry[field] = link(path)
+            banner = assets["painting"].get(painting + "_hx") or assets["painting"].get(painting + "_rw")
+            if banner:
+                entry["banner"] = link(banner)
         return entry
 
     skin_out = {k: skin_entry(v) for k, v in refs["skin"].items()}
@@ -472,6 +543,10 @@ def main() -> int:
         "voiceline": voiceline_out,
         "voicelink": voicelink_out,
     }
+
+    # Sweep every nested field: no stale upstream URL may survive.
+    for value in outputs.values():
+        rewrite_urls(value, assets, lambda url: fix_stale_url(url, assets))
 
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)

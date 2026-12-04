@@ -18,7 +18,7 @@
 | [`ship_skin.json`](ship_skin.json) | 900 | 舰娘 → 全部皮肤（含五服名字、立绘、Q版） |
 | [`ship_skin_list.json`](ship_skin_list.json) | 900 | 舰娘皮肤数组版 |
 | [`skill.json`](skill.json) | 2,925 | 技能：名字、描述、图标、五服名字 |
-| [`skill_icon.json`](skill_icon.json) | 2,798 | 技能 ID → 图标直链 |
+| [`skill_icon.json`](skill_icon.json) | 1,561 | 技能 ID → 图标直链 |
 | [`skin.json`](skin.json) | 2,878 | 皮肤 ID → 立绘、横幅、Q版、图标直链 |
 | [`skin_list.json`](skin_list.json) | 2,878 | 皮肤数组版 |
 | [`voiceline.json`](voiceline.json) | 2,878 | 皮肤 ID → 台词事件（文本 + 语音直链） |

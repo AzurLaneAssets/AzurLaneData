@@ -17,7 +17,7 @@
   "skill": {
    "id": 10011,
    "name": "31 Knots of Justice",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/1001.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/1001.png",
    "level": {
     "1": {
      "id": 10011,
@@ -36,9 +36,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/10011/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/1001.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/10011/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/bokemiao.png",
   "talent": [],
   "names": {
    "EN": "Justice",
@@ -68,7 +68,7 @@
   "skill": {
    "id": 10021,
    "name": "Snipurr",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/1002.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/1002.png",
    "level": {
     "1": {
      "id": 10021,
@@ -87,9 +87,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/10021/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/1002.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/10021/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/aogumiao.png",
   "talent": [],
   "names": {
    "EN": "Antenna",
@@ -117,7 +117,7 @@
   "skill": {
    "id": 11011,
    "name": "Bite Their Fingers",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/1101.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/1101.png",
    "level": {
     "1": {
      "id": 11011,
@@ -138,7 +138,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/1101.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/baiyingmiao.png",
   "talent": [],
   "names": {
    "EN": "Bunny",
@@ -167,7 +167,7 @@
   "skill": {
    "id": 11021,
    "name": "Nine Lives",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/1102.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/1102.png",
    "level": {
     "1": {
      "id": 11021,
@@ -188,7 +188,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/1102.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/baiyingmiao.png",
   "talent": [],
   "names": {
    "EN": "Eagle",
@@ -217,7 +217,7 @@
   "skill": {
    "id": 12011,
    "name": "Carrier Boost",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/buff.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/buff.png",
    "level": {
     "1": {
      "id": 12011,
@@ -238,7 +238,7 @@
   },
   "image": null,
   "icon": null,
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/shuishoumiao.png",
   "talent": [],
   "names": {
    "EN": "Lady",
@@ -268,7 +268,7 @@
   "skill": {
    "id": 12021,
    "name": "Recon Boost",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/def.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/def.png",
    "level": {
     "1": {
      "id": 12021,
@@ -289,7 +289,7 @@
   },
   "image": null,
   "icon": null,
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/shuishoumiao.png",
   "talent": [],
   "names": {
    "EN": "SG",
@@ -319,7 +319,7 @@
   "skill": {
    "id": 20011,
    "name": "Churchill's Blessing",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/2001.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2001.png",
    "level": {
     "1": {
      "id": 20011,
@@ -338,9 +338,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/20011/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2001.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/20011/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/yuehanmiao.png",
   "talent": [],
   "names": {
    "EN": "Lime",
@@ -370,7 +370,7 @@
   "skill": {
    "id": 20021,
    "name": "Rule Britannya",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/2002.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2002.png",
    "level": {
     "1": {
      "id": 20021,
@@ -389,9 +389,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/20021/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2002.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/20021/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/pangdemiao.png",
   "talent": [],
   "names": {
    "EN": "Pound",
@@ -421,7 +421,7 @@
   "skill": {
    "id": 21011,
    "name": "Commerce Purrsuiter",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/2101.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2101.png",
    "level": {
     "1": {
      "id": 21011,
@@ -442,7 +442,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2101.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/huangjiamiao.png",
   "talent": [],
   "names": {
    "EN": "Pepper",
@@ -470,7 +470,7 @@
   "skill": {
    "id": 21021,
    "name": "Purrceptive",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/2102.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2102.png",
    "level": {
     "1": {
      "id": 21021,
@@ -491,7 +491,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2102.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/huangjiamiao.png",
   "talent": [],
   "names": {
    "EN": "Soup",
@@ -520,7 +520,7 @@
   "skill": {
    "id": 21031,
    "name": "Tiddles' Legacy",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/2103.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2103.png",
    "level": {
     "1": {
      "id": 21031,
@@ -541,7 +541,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2103.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/huangjiamiao.png",
   "talent": [],
   "names": {
    "EN": "Ark",
@@ -571,7 +571,7 @@
   "skill": {
    "id": 21041,
    "name": "Sophissticated",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/2104.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2104.png",
    "level": {
     "1": {
      "id": 21041,
@@ -592,7 +592,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/2104.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/huangjiamiao.png",
   "talent": [],
   "names": {
    "EN": "Marble",
@@ -622,7 +622,7 @@
   "skill": {
    "id": 22011,
    "name": "Battleship Boost",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/buff.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/buff.png",
    "level": {
     "1": {
      "id": 22011,
@@ -643,7 +643,7 @@
   },
   "image": null,
   "icon": null,
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/shuishoumiao.png",
   "talent": [],
   "names": {
    "EN": "Rose",
@@ -673,7 +673,7 @@
   "skill": {
    "id": 22021,
    "name": "Cruiser Tactics",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/buff.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/buff.png",
    "level": {
     "1": {
      "id": 22021,
@@ -694,7 +694,7 @@
   },
   "image": null,
   "icon": null,
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/shuishoumiao.png",
   "talent": [],
   "names": {
    "EN": "Bugles",
@@ -723,7 +723,7 @@
   "skill": {
    "id": 30011,
    "name": "Paws of Fury",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/3001.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/3001.png",
    "level": {
     "1": {
      "id": 30011,
@@ -742,9 +742,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/30011/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/3001.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/30011/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/duoduowan.png",
   "talent": [],
   "names": {
    "EN": "Bishamaru",
@@ -774,7 +774,7 @@
   "skill": {
    "id": 30021,
    "name": "Ironbottom Tail Swipe",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/3002.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/3002.png",
    "level": {
     "1": {
      "id": 30021,
@@ -793,9 +793,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/30021/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/3002.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/30021/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/xiaozhuwan.png",
   "talent": [],
   "names": {
    "EN": "Takemaru",
@@ -824,7 +824,7 @@
   "skill": {
    "id": 31011,
    "name": "Belly Flop Bombardment",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/3101.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/3101.png",
    "level": {
     "1": {
      "id": 31011,
@@ -845,7 +845,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/3101.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/chongyingmiao.png",
   "talent": [],
   "names": {
    "EN": "Jiromaru",
@@ -873,7 +873,7 @@
   "skill": {
    "id": 31021,
    "name": "Feral Instincts",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/3102.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/3102.png",
    "level": {
     "1": {
      "id": 31021,
@@ -894,7 +894,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/3102.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/chongyingmiao.png",
   "talent": [],
   "names": {
    "EN": "Yoshimaru",
@@ -924,7 +924,7 @@
   "skill": {
    "id": 32011,
    "name": "Cruiser Directives",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/buff.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/buff.png",
    "level": {
     "1": {
      "id": 32011,
@@ -945,7 +945,7 @@
   },
   "image": null,
   "icon": null,
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/shuishoumiao.png",
   "talent": [],
   "names": {
    "EN": "Asamaru",
@@ -975,7 +975,7 @@
   "skill": {
    "id": 32021,
    "name": "Battleship Support",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/buff.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/buff.png",
    "level": {
     "1": {
      "id": 32021,
@@ -996,7 +996,7 @@
   },
   "image": null,
   "icon": null,
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/shuishoumiao.png",
   "talent": [],
   "names": {
    "EN": "Katsumaru",
@@ -1025,7 +1025,7 @@
   "skill": {
    "id": 40011,
    "name": "Silent Hunter",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/4001.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/4001.png",
    "level": {
     "1": {
      "id": 40011,
@@ -1044,9 +1044,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/40011/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/4001.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/40011/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/keleimiao.png",
   "talent": [],
   "names": {
    "EN": "Steel",
@@ -1076,7 +1076,7 @@
   "skill": {
    "id": 40021,
    "name": "Unsinkable Oscar",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/4002.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/4002.png",
    "level": {
     "1": {
      "id": 40021,
@@ -1095,9 +1095,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/40021/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/4002.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/40021/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/lindemiao.png",
   "talent": [],
   "names": {
    "EN": "Oscar",
@@ -1127,7 +1127,7 @@
   "skill": {
    "id": 41011,
    "name": "Paladin of the Sea",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/4101.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/4101.png",
    "level": {
     "1": {
      "id": 41011,
@@ -1148,7 +1148,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/4101.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/tiexuemiao.png",
   "talent": [],
   "names": {
    "EN": "Potato",
@@ -1177,7 +1177,7 @@
   "skill": {
    "id": 41021,
    "name": "Champion of the Sea",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/4102.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/4102.png",
    "level": {
     "1": {
      "id": 41021,
@@ -1198,7 +1198,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/4102.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/tiexuemiao.png",
   "talent": [],
   "names": {
    "EN": "Edelweiss",
@@ -1227,7 +1227,7 @@
   "skill": {
    "id": 41031,
    "name": "Sentinel of the Sea",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/4103.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/4103.png",
    "level": {
     "1": {
      "id": 41031,
@@ -1248,7 +1248,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/4103.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/tiexuemiao.png",
   "talent": [],
   "names": {
    "EN": "Gral",
@@ -1278,7 +1278,7 @@
   "skill": {
    "id": 42011,
    "name": "Cruiser Boost",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/buff.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/buff.png",
    "level": {
     "1": {
      "id": 42011,
@@ -1299,7 +1299,7 @@
   },
   "image": null,
   "icon": null,
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/shuishoumiao.png",
   "talent": [],
   "names": {
    "EN": "Tofu",
@@ -1327,7 +1327,7 @@
   "skill": {
    "id": 42021,
    "name": "Destroyer Directives",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/buff.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/buff.png",
    "level": {
     "1": {
      "id": 42021,
@@ -1348,7 +1348,7 @@
   },
   "image": null,
   "icon": null,
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/shuishoumiao.png",
   "talent": [],
   "names": {
    "EN": "Beer",
@@ -1374,7 +1374,7 @@
   "skill": {
    "id": 960011,
    "name": "Towards Land's End",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/96001.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96001.png",
    "level": {
     "1": {
      "id": 960013,
@@ -1383,9 +1383,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/960011/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96001.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/960011/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/deleimiao.png",
   "talent": [
    5141,
    901,
@@ -1420,7 +1420,7 @@
   "skill": {
    "id": 960021,
    "name": "Certified Privateer",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/96002.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96002.png",
    "level": {
     "1": {
      "id": 960023,
@@ -1429,9 +1429,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/960021/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96002.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/960021/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/jidemiao.png",
   "talent": [
    5151,
    811,
@@ -1466,7 +1466,7 @@
   "skill": {
    "id": 960031,
    "name": "Breakneck Sam",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/96003.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96003.png",
    "level": {
     "1": {
      "id": 960033,
@@ -1477,7 +1477,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96003.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/beilamiao.png",
   "talent": [
    5081,
    761,
@@ -1512,7 +1512,7 @@
   "skill": {
    "id": 960041,
    "name": "Fantastical Plunder",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/96004.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96004.png",
    "level": {
     "1": {
      "id": 960043,
@@ -1521,9 +1521,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/960041/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96004.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/960041/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/aifumiao.png",
   "talent": [
    5161,
    831,
@@ -1558,7 +1558,7 @@
   "skill": {
    "id": 960051,
    "name": "Honor Among Thieves",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/96005.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96005.png",
    "level": {
     "1": {
      "id": 960053,
@@ -1569,7 +1569,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96005.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/luobomiao.png",
   "talent": [
    5091,
    901,
@@ -1604,7 +1604,7 @@
   "skill": {
    "id": 960061,
    "name": "Unfinished Legend",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/96006.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96006.png",
    "level": {
     "1": {
      "id": 960063,
@@ -1613,9 +1613,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/960061/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96006.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/960061/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/diqimiao.png",
   "talent": [
    5171,
    831,
@@ -1650,7 +1650,7 @@
   "skill": {
    "id": 960071,
    "name": "Tale of the Gentleman Pirate",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/96007.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96007.png",
    "level": {
     "1": {
      "id": 960073,
@@ -1661,7 +1661,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96007.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/bangnimiao.png",
   "talent": [
    5181,
    771,
@@ -1696,7 +1696,7 @@
   "skill": {
    "id": 960081,
    "name": "Swift and Brave",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/96008.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96008.png",
    "level": {
     "1": {
      "id": 960083,
@@ -1705,9 +1705,9 @@
     }
    }
   },
-  "image": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/960081/image.png",
+  "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96008.png",
-  "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/960081/banner.png",
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/yalishandamiao.png",
   "talent": [
    5191,
    931,
@@ -1742,7 +1742,7 @@
   "skill": {
    "id": 960091,
    "name": "Heed the Prophecy",
-   "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/meowfficer/skill/96009.png",
+   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96009.png",
    "level": {
     "1": {
      "id": 960093,
@@ -1753,7 +1753,7 @@
   },
   "image": null,
   "icon": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderskillicon/96009.png",
-  "banner": null,
+  "banner": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commanderhrz/aolafumiao.png",
   "talent": [
    5131,
    831,

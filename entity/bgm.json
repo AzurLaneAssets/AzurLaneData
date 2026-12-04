@@ -8,7 +8,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-airraidalarm/airRaidAlarm.ogg"
  },
  "aoi_hougeki-full": {
-  "title": "Aoi Hougeki-full",
+  "title": "aoi_hougeki-full",
   "size": 4576555,
   "duration": 230.55092970521542,
   "bitrate": 160.0,
@@ -16,7 +16,7 @@
   "link": null
  },
  "aoi_hougeki-inst-short": {
-  "title": "Aoi Hougeki-inst-short",
+  "title": "aoi_hougeki-inst-short",
   "size": 1907718,
   "duration": 99.8225850340136,
   "bitrate": 160.0,
@@ -24,7 +24,7 @@
   "link": null
  },
  "aoi_hougeki-short": {
-  "title": "Aoi Hougeki-short",
+  "title": "aoi_hougeki-short",
   "size": 1924871,
   "duration": 99.8225850340136,
   "bitrate": 160.0,
@@ -64,7 +64,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bar-soft/bgm-bar-soft.ogg"
  },
  "battle-1": {
-  "title": "BGM4-謌俶沫1-蠕ｪ邇ｯ",
+  "title": "BGM4-战斗1-循环",
   "size": 2490162,
   "duration": 120.69732426303855,
   "bitrate": 160.0,
@@ -72,7 +72,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-1/BGM4-%E6%88%98%E6%96%971-%E5%BE%AA%E7%8E%AF.ogg"
  },
  "battle-2": {
-  "title": "BGM5-謌俶沫2-蠕ｪ邇ｯ",
+  "title": "BGM5-战斗2-循环",
   "size": 3229033,
   "duration": 149.65260770975055,
   "bitrate": 160.0,
@@ -104,7 +104,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-arbitrator-type1/world_02_re1.ogg"
  },
  "battle-arcticocean": {
-  "title": "11",
+  "title": "11.battle in arctic ocean",
   "size": 1956574,
   "duration": 98.38294784580499,
   "bitrate": 160.0,
@@ -112,7 +112,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-arcticocean/11.battle%20in%20arctic%20ocean.ogg"
  },
  "battle-ash-strong": {
-  "title": "battle-ash-strong霑ｫ繧翫￥繧区雰",
+  "title": "battle-ash-strong迫りくる敵",
   "size": 1976715,
   "duration": 96.02133333333333,
   "bitrate": 160.0,
@@ -120,7 +120,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-ash-strong/battle-ash-strong%E8%BF%AB%E3%82%8A%E3%81%8F%E3%82%8B%E6%95%B5.ogg"
  },
  "battle-ashes-theme": {
-  "title": "13_re1_菴咏Ξ",
+  "title": "13_re1_余烬",
   "size": 2305723,
   "duration": 116.26231292517006,
   "bitrate": 160.0,
@@ -232,7 +232,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-nep3/nepu_008_ABSOLUTE_1411.ogg"
  },
  "battle-boss-temepest-1": {
-  "title": "鮟第ｰｴ豁ｻ譁誉eden",
+  "title": "黑水死斗_eden",
   "size": 1833849,
   "duration": 88.81066666666666,
   "bitrate": 160.0,
@@ -240,7 +240,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-temepest-1/%E9%BB%91%E6%B0%B4%E6%AD%BB%E6%96%97_eden.ogg"
  },
  "battle-boss-tiancheng": {
-  "title": "al譌･邉ｻbossR",
+  "title": "al日系bossR",
   "size": 1950985,
   "duration": 90.6507029478458,
   "bitrate": 160.0,
@@ -248,7 +248,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-tiancheng/al%E6%97%A5%E7%B3%BBbossR.ogg"
  },
  "battle-boss-ucnf": {
-  "title": "理事会舰队_G",
+  "title": "理事会舰队_G.K_loop",
   "size": 1649611,
   "duration": 84.00979591836735,
   "bitrate": 160.0,
@@ -272,7 +272,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-camelot/battle-camelot.ogg"
  },
  "battle-crosstheline-elegant": {
-  "title": "霍ｨ雜顔阜髯神6th3",
+  "title": "跨越界限_6th3",
   "size": 2192378,
   "duration": 107.22975056689343,
   "bitrate": 160.0,
@@ -296,7 +296,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-deepecho2/bgm-battle-deepecho2.ogg"
  },
  "battle-donghuang-static": {
-  "title": "蝗帶ｵｷ貂ｸ鮴兩AL",
+  "title": "四海游龙_AL",
   "size": 1826711,
   "duration": 92.04390022675737,
   "bitrate": 160.0,
@@ -312,7 +312,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-dos-onstage/%E7%BB%B4%E5%BA%8F%E5%B1%95%E5%BC%80_PX.ogg"
  },
  "battle-eagleunion": {
-  "title": "鮖ｰ蜃ｻ髟ｿ遨ｺ_AL",
+  "title": "鹰击长空_AL",
   "size": 2180036,
   "duration": 111.45578231292517,
   "bitrate": 160.0,
@@ -352,7 +352,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-hightech/battle-hightech.ogg"
  },
  "battle-hrr": {
-  "title": "battle-hrr",
+  "title": "圣印同盟军_AL",
   "size": 1749720,
   "duration": 93.184,
   "bitrate": 160.0,
@@ -400,7 +400,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-longgong/battle-longgong.ogg"
  },
  "battle-maid": {
-  "title": "05_闖ｯ鮗励↑繧九Ο繧､繝､繝ｫ繝｡繧､繝蛾嚏 (1)",
+  "title": "05_華麗なるロイヤルメイド隊 (1)",
   "size": 2302056,
   "duration": 116.3784126984127,
   "bitrate": 160.0,
@@ -448,7 +448,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-nep2/nepu_009_VOLTAGE_1411.ogg"
  },
  "battle-newwind": {
-  "title": "霑主髄譁ｰ鬟酸PX",
+  "title": "迎向新风_PX",
   "size": 2466531,
   "duration": 127.03637188208617,
   "bitrate": 160.0,
@@ -464,7 +464,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-nightmare-theme/%E4%BC%97%E9%AD%82%E6%B1%87%E8%81%9A%E4%B9%8B%E5%9C%B0_AL.ogg"
  },
  "battle-ods-onstage": {
-  "title": "维序展开_PX",
+  "title": "battle-ods-onstage",
   "size": 1703291,
   "duration": 76.65066666666667,
   "bitrate": 160.0,
@@ -472,7 +472,7 @@
   "link": null
  },
  "battle-pacific": {
-  "title": "10",
+  "title": "10.battle in pacific",
   "size": 2578069,
   "duration": 128.01160997732427,
   "bitrate": 160.0,
@@ -520,7 +520,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-seirencleaner-theme/05_%E3%82%AA%E3%83%9F%E3%83%83%E3%82%BF%E3%83%BC%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E.ogg"
  },
  "battle-shenguang-freely": {
-  "title": "閾ｪ逕ｱ鬩ｰ鬪祇PX",
+  "title": "自由驰骋_PX",
   "size": 1973956,
   "duration": 101.73866666666666,
   "bitrate": 160.0,
@@ -528,7 +528,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-shenguang-freely/%E8%87%AA%E7%94%B1%E9%A9%B0%E9%AA%8B_PX.ogg"
  },
  "battle-shenguang-holy": {
-  "title": "驥榊｡第ｭ｣蜈ｸ_AL",
+  "title": "重塑正典_AL",
   "size": 1927248,
   "duration": 89.344,
   "bitrate": 160.0,
@@ -560,7 +560,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-temepest-1/%E6%B0%B4%E6%A0%96%E6%9E%84%E9%80%A0%E4%BD%93_eden2nd11.ogg"
  },
  "battle-temepest-2": {
-  "title": "髯ｨ譏溷擒關ｽ荵句綾_eden5th09",
+  "title": "陨星坠落之刻_eden5th09",
   "size": 2064844,
   "duration": 93.35466666666666,
   "bitrate": 160.0,
@@ -568,7 +568,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-temepest-2/%E9%99%A8%E6%98%9F%E5%9D%A0%E8%90%BD%E4%B9%8B%E5%88%BB_eden5th09.ogg"
  },
  "battle-thechariotvii": {
-  "title": "螳｡蛻､譛ｺ譚･陲ｭ_PX",
+  "title": "审判机来袭_PX",
   "size": 2261414,
   "duration": 115.37066666666666,
   "bitrate": 160.0,
@@ -600,7 +600,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-thehierophantv/Call%20me%20Hierophant_shade.ogg"
  },
  "battle-torch-theme": {
-  "title": "16_re1_轣ｫ轤ｬ",
+  "title": "16_re1_火炬",
   "size": 1921907,
   "duration": 95.34113378684808,
   "bitrate": 160.0,
@@ -608,7 +608,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-torch-theme/16_re1_%E7%81%AB%E7%82%AC.ogg"
  },
  "battle-tulipa": {
-  "title": "魎懆干荳手陸阡謎ｹ区ｭ契AL",
+  "title": "鲜花与藤蔓之歌_AL",
   "size": 1838818,
   "duration": 93.09866666666667,
   "bitrate": 160.0,
@@ -616,7 +616,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-tulipa/%E9%B2%9C%E8%8A%B1%E4%B8%8E%E8%97%A4%E8%94%93%E4%B9%8B%E6%AD%8C_AL.ogg"
  },
  "battle-ucnf": {
-  "title": "豬ｮ遨ｺ謌倩芦_G",
+  "title": "浮空战舰_G.K_loop",
   "size": 1954901,
   "duration": 93.8550566893424,
   "bitrate": 160.0,
@@ -640,7 +640,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-undermoon/09_%E6%9C%88%E4%B8%8B%E3%81%AE%E5%AE%89%E7%9C%A0.ogg"
  },
  "battle-unknown-approaching": {
-  "title": "SOMETHINGISAPPROACHING_G",
+  "title": "SOMETHINGISAPPROACHING_G.K_loop",
   "size": 2360627,
   "duration": 120.02394557823129,
   "bitrate": 160.0,
@@ -656,7 +656,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-unzen-1/%E4%B8%80%E5%8F%B6%E6%B8%A1%E9%BB%84%E6%B3%89_eden5th07.ogg"
  },
  "battle-unzen-2": {
-  "title": "陜ｶ蠖ｱ鄙ｩ辟ｶ_eden5th08",
+  "title": "蝶影翩然_eden5th08",
   "size": 2013137,
   "duration": 90.45333333333333,
   "bitrate": 160.0,
@@ -672,7 +672,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-uta/uta-battle-%E5%A4%A9%E5%95%93%E3%81%AE%E5%9C%B0.ogg"
  },
  "battle-warprotocol": {
-  "title": "謌倅ｺ牙刻隶ｮ蟾ｲ謗･蜈･_eden5th12",
+  "title": "战争协议已接入_eden5th12",
   "size": 1816090,
   "duration": 90.15466666666667,
   "bitrate": 160.0,
@@ -696,7 +696,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-xinnong-image/battle-xinnong-image.ogg"
  },
  "beat-song01": {
-  "title": "bgm-test",
+  "title": "beat-song01",
   "size": 2008196,
   "duration": 103.50933333333333,
   "bitrate": 160.0,
@@ -704,7 +704,7 @@
   "link": null
  },
  "beat-song02": {
-  "title": "bgm-beat-song02",
+  "title": "beat-song02",
   "size": 8442403,
   "duration": 429.90933333333334,
   "bitrate": 160.0,
@@ -712,7 +712,7 @@
   "link": null
  },
  "beat-song_intro": {
-  "title": "bgm-beat-song_intro",
+  "title": "beat-song_intro",
   "size": 127292,
   "duration": 6.741333333333333,
   "bitrate": 160.0,
@@ -768,7 +768,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bgm-cccp3/bgm-cccp3.ogg"
  },
  "bgm-royalnavy": {
-  "title": "06我らの栄光に集え　～ROYAL NAVY",
+  "title": "06我らの栄光に集え ～ROYAL NAVY",
   "size": 1774408,
   "duration": 91.072,
   "bitrate": 160.0,
@@ -848,7 +848,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bsm-4/b4-Also%20sprach%20Zarathustra.ogg"
  },
  "bsm-5": {
-  "title": "b5-蝗樊雷譖ｲ",
+  "title": "b5-回旋曲",
   "size": 710749,
   "duration": 67.75582766439909,
   "bitrate": 88.0,
@@ -896,7 +896,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-china-party/bgm-china-party.ogg"
  },
  "cw-battle-boss": {
-  "title": "12_響け撃音、轟かせ雷光　～SAKURA EMPIRE",
+  "title": "12_響け撃音、轟かせ雷光 ～SAKURA EMPIRE",
   "size": 2004898,
   "duration": 99.66933333333333,
   "bitrate": 160.0,
@@ -928,7 +928,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-dal-az-battle/Ancient%20Realm_AL.ogg"
  },
  "dal-az-story-up": {
-  "title": "A.L",
+  "title": "A.L.Shining Date_AL",
   "size": 1327369,
   "duration": 65.62133333333334,
   "bitrate": 160.0,
@@ -944,7 +944,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-dal-az-theme/Date%20a%20Lane_AL.ogg"
  },
  "danmachi-1": {
-  "title": "1",
+  "title": "1.M01B_迷宮都市オラリオ",
   "size": 2014316,
   "duration": 108.92480725623582,
   "bitrate": 160.0,
@@ -952,7 +952,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-danmachi-1/1.M01B_%E8%BF%B7%E5%AE%AE%E9%83%BD%E5%B8%82%E3%82%AA%E3%83%A9%E3%83%AA%E3%82%AA.ogg"
  },
  "danmachi-2": {
-  "title": "2",
+  "title": "2.M159_ココノエ",
   "size": 2971134,
   "duration": 157.76,
   "bitrate": 160.0,
@@ -960,7 +960,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-danmachi-2/2.M159_%E3%82%B3%E3%82%B3%E3%83%8E%E3%82%A8.ogg"
  },
  "danmachi-3": {
-  "title": "3",
+  "title": "3.M166_TheVesta",
   "size": 3307244,
   "duration": 180.33066666666667,
   "bitrate": 160.0,
@@ -1160,7 +1160,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-control-inst/holo_I_can%27t_control_my_self_inst.ogg"
  },
  "holo-fbk": {
-  "title": "holo_逋ｽ荳雁聖髮ｪ_Brand New Life_inst",
+  "title": "holo_白上吹雪_Brand New Life_inst",
   "size": 2881470,
   "duration": 135.76707482993197,
   "bitrate": 160.0,
@@ -1200,7 +1200,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-inochi-inst/holo_inochi_inst.ogg"
  },
  "holo-matsuri": {
-  "title": "holo_螟剰牡逾ｭ_縺顔･ｭ繧翫ョ繧｣繧ｹ繧ｳ",
+  "title": "holo_夏色祭_お祭りディスコ",
   "size": 2943812,
   "duration": 133.42185941043084,
   "bitrate": 160.0,
@@ -1208,7 +1208,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-matsuri/holo_%E5%A4%8F%E8%89%B2%E7%A5%AD_%E3%81%8A%E7%A5%AD%E3%82%8A%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3.ogg"
  },
  "holo-mio": {
-  "title": "holo_螟ｧ逾樊ｾｪ_Hometown",
+  "title": "holo_大神澪_Hometown",
   "size": 2036838,
   "duration": 87.33024943310657,
   "bitrate": 160.0,
@@ -1216,7 +1216,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-mio/holo_%E5%A4%A7%E7%A5%9E%E6%BE%AA_Hometown.ogg"
  },
  "holo-shion": {
-  "title": "holo_邏ｫ蜥ｲ隸鈴浹_Shopping day",
+  "title": "holo_紫咲诗音_Shopping day",
   "size": 2185582,
   "duration": 104.35047619047619,
   "bitrate": 160.0,
@@ -1272,7 +1272,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-hunhe-boss/bgm-hunhe-boss.ogg"
  },
  "hunhe-eagle": {
-  "title": "07輝ける大海を征く翼　～EAGLEUNION",
+  "title": "07輝ける大海を征く翼 ～EAGLEUNION",
   "size": 2104814,
   "duration": 103.01866666666666,
   "bitrate": 160.0,
@@ -1304,7 +1304,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idol-bluespirit-inst/Blue%20Spirit%20ShortSize%20Inst%20Mixed.ogg"
  },
  "idol-inorinouta-inst": {
-  "title": "逾医ｊ繝弱え繧ｿ ShortSize Inst Mixed",
+  "title": "祈りノウタ ShortSize Inst Mixed",
   "size": 2972385,
   "duration": 145.00266666666667,
   "bitrate": 160.0,
@@ -1312,7 +1312,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idol-inorinouta-inst/%E7%A5%88%E3%82%8A%E3%83%8E%E3%82%A6%E3%82%BF%20ShortSize%20Inst%20Mixed.ogg"
  },
  "idol-kannjouloyalty-inst": {
-  "title": "濶ｦ荳貝OYALTY ShortSize Inst Mixed",
+  "title": "艦上LOYALTY ShortSize Inst Mixed",
   "size": 2037578,
   "duration": 106.19733333333333,
   "bitrate": 160.0,
@@ -1320,7 +1320,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idol-kannjouloyalty-inst/%E8%89%A6%E4%B8%8ALOYALTY%20ShortSize%20Inst%20Mixed.ogg"
  },
  "idol-wishness-inst": {
-  "title": "繧｢繧ｺ繝ｼ繝ｫ繝ｬ繝ｼ繝ｳ_WISHNESS_ShortSize_Final_Inst",
+  "title": "アズールレーン_WISHNESS_ShortSize_Final_Inst",
   "size": 2032564,
   "duration": 99.136,
   "bitrate": 160.0,
@@ -1456,7 +1456,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-level03/%E7%9A%87%E5%AE%B6%E4%B8%BB%E5%9C%BABGM.ogg"
  },
  "login": {
-  "title": "BGM12-逋ｻ蠖慕阜髱｢",
+  "title": "BGM12-登录界面",
   "size": 1325915,
   "duration": 66.08399092970521,
   "bitrate": 160.0,
@@ -1504,7 +1504,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login-20250401us/25%E5%B9%B4%E7%BE%8E%E6%9C%8D%E6%84%9A%E4%BA%BA%E8%8A%82-%E5%86%B3%E6%88%98%E6%9C%BA%E7%94%B2%E5%87%86%E5%A4%87%E4%B8%AD.ogg"
  },
  "login-20260401us": {
-  "title": "26年美服愚人节-魔法☆启航",
+  "title": "login-20260401us",
   "size": 2289949,
   "duration": 108.59972789115646,
   "bitrate": 160.0,
@@ -1520,7 +1520,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login-jp-20230914/%E6%97%A5%E6%9C%8D6%E5%91%A8%E5%B9%B4%E7%99%BB%E9%99%86%E7%95%8C%E9%9D%A2%E4%B8%BB%E9%A2%98%E6%9B%B2.ogg"
  },
  "login-orchestral-ver": {
-  "title": "azln_qo_pr_azjam_蜃ｺ闊ｪ_豈肴ｸｯ",
+  "title": "azln_qo_pr_azjam_出航_母港",
   "size": 2766810,
   "duration": 148.01066666666668,
   "bitrate": 160.0,
@@ -1544,7 +1544,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login_us_0401/login_us_0401.ogg"
  },
  "logo-amagi": {
-  "title": "闍咲ｺ｢蜊ｰ雎｡_AZ",
+  "title": "苍红印象_AZ",
   "size": 413194,
   "duration": 21.504,
   "bitrate": 160.0,
@@ -1552,7 +1552,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-logo-amagi/%E8%8B%8D%E7%BA%A2%E5%8D%B0%E8%B1%A1_AZ.ogg"
  },
  "main": {
-  "title": "BGM-荳ｻ逡碁擇17-5-12",
+  "title": "BGM-主界面17-5-12",
   "size": 1257052,
   "duration": 56.726349206349205,
   "bitrate": 160.0,
@@ -1560,7 +1560,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main/BGM-%E4%B8%BB%E7%95%8C%E9%9D%A217-5-12.ogg"
  },
  "main-arbitrationsystem-theme": {
-  "title": "14_莉ｲ陬∵惻蜈ｳ",
+  "title": "14_仲裁机关",
   "size": 2714306,
   "duration": 131.56426303854875,
   "bitrate": 160.0,
@@ -1568,7 +1568,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-arbitrationsystem-theme/14_%E4%BB%B2%E8%A3%81%E6%9C%BA%E5%85%B3.ogg"
  },
  "main-ashes-theme": {
-  "title": "12_菴咏Ξ_2",
+  "title": "12_余烬_2",
   "size": 2296472,
   "duration": 116.26231292517006,
   "bitrate": 160.0,
@@ -1632,7 +1632,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-chunjie4-2/main-chunjie4-2.ogg"
  },
  "main-chunjie5-1": {
-  "title": "寰昌宇定家事忙_G",
+  "title": "寰昌宇定家事忙_G.K_PV",
   "size": 1807157,
   "duration": 87.51600907029479,
   "bitrate": 160.0,
@@ -1640,7 +1640,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-chunjie5-1/%E5%AF%B0%E6%98%8C%E5%AE%87%E5%AE%9A%E5%AE%B6%E4%BA%8B%E5%BF%99_G.K_PV.ogg"
  },
  "main-newyear": {
-  "title": "bgm-譁ｰ蟷ｴ2",
+  "title": "bgm-新年2",
   "size": 2437825,
   "duration": 123.43727891156463,
   "bitrate": 160.0,
@@ -1648,7 +1648,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-newyear/bgm-%E6%96%B0%E5%B9%B42.ogg"
  },
  "main-seaandsun": {
-  "title": "海风与夏日的无人岛_G",
+  "title": "海风与夏日的无人岛_G.K_PV",
   "size": 2102231,
   "duration": 99.008,
   "bitrate": 160.0,
@@ -1704,7 +1704,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nagato-map/nagato_map.ogg"
  },
  "newyear": {
-  "title": "BGM-譁ｰ蟷ｴ",
+  "title": "BGM-新年",
   "size": 1938952,
   "duration": 94.43555555555555,
   "bitrate": 160.0,
@@ -1712,7 +1712,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-newyear/BGM-%E6%96%B0%E5%B9%B4.ogg"
  },
  "newyear2": {
-  "title": "BGM-譁ｰ蟷ｴ",
+  "title": "BGM-新年",
   "size": 1938952,
   "duration": 94.43555555555555,
   "bitrate": 160.0,
@@ -1920,7 +1920,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-az-theme/ryza-az-theme.ogg"
  },
  "sailawayjustice": {
-  "title": "繧｢繧ｺ繝ｼ繝ｫ繝ｬ繝ｼ繝ｳ_Sail Away Justice_Final mix",
+  "title": "アズールレーン_Sail Away Justice_Final mix",
   "size": 4823987,
   "duration": 233.94133333333335,
   "bitrate": 160.0,
@@ -1928,7 +1928,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sailawayjustice/%E3%82%A2%E3%82%BA%E3%83%BC%E3%83%AB%E3%83%AC%E3%83%BC%E3%83%B3_Sail%20Away%20Justice_Final%20mix.ogg"
  },
  "sailawayjustice-inst": {
-  "title": "繧｢繧ｺ繝ｼ繝ｫ繝ｬ繝ｼ繝ｳ_Sail Away Justice_Final mix_inst",
+  "title": "アズールレーン_Sail Away Justice_Final mix_inst",
   "size": 4756859,
   "duration": 233.94133333333335,
   "bitrate": 160.0,
@@ -1936,7 +1936,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sailawayjustice-inst/%E3%82%A2%E3%82%BA%E3%83%BC%E3%83%AB%E3%83%AC%E3%83%BC%E3%83%B3_Sail%20Away%20Justice_Final%20mix_inst.ogg"
  },
  "sk-az-battle": {
-  "title": "突入！风云城！_G",
+  "title": "突入！风云城！_G.K_loop",
   "size": 2540235,
   "duration": 116.63383219954649,
   "bitrate": 160.0,
@@ -1952,7 +1952,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-az-battle-2/%E6%BF%80%E6%88%98%EF%BC%81%E9%A3%8E%E4%BA%91%E5%9F%8E%EF%BC%81_eden5th11.ogg"
  },
  "sk-az-battle-boss": {
-  "title": "实验型战忍机铠武装_G",
+  "title": "实验型战忍机铠武装_G.K_loop",
   "size": 2199585,
   "duration": 112.57034013605443,
   "bitrate": 160.0,
@@ -1960,7 +1960,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-az-battle-boss/%E5%AE%9E%E9%AA%8C%E5%9E%8B%E6%88%98%E5%BF%8D%E6%9C%BA%E9%93%A0%E6%AD%A6%E8%A3%85_G.K_loop.ogg"
  },
  "sk-az-pv1": {
-  "title": "闪乱缤纷大作战_G",
+  "title": "闪乱缤纷大作战_G.K_PV",
   "size": 1264357,
   "duration": 67.87192743764173,
   "bitrate": 160.0,
@@ -1968,7 +1968,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-az-pv1/%E9%97%AA%E4%B9%B1%E7%BC%A4%E7%BA%B7%E5%A4%A7%E4%BD%9C%E6%88%98_G.K_PV.ogg"
  },
  "sk-az-pv2": {
-  "title": "悠然夏日_G",
+  "title": "悠然夏日_G.K_PV",
   "size": 1328100,
   "duration": 62.902857142857144,
   "bitrate": 160.0,
@@ -1976,7 +1976,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-az-pv2/%E6%82%A0%E7%84%B6%E5%A4%8F%E6%97%A5_G.K_PV.ogg"
  },
  "sk-az-story": {
-  "title": "闍埼略鬟惹ｺ大沁_G",
+  "title": "苍闪风云城_G.K",
   "size": 2497979,
   "duration": 120.55800453514739,
   "bitrate": 160.0,
@@ -2008,7 +2008,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-menu/sk-menu.ogg"
  },
  "sk-theme": {
-  "title": "sk-豎滓虻縺ｮ闖ｯ",
+  "title": "sk-江戸の華",
   "size": 1779460,
   "duration": 78.36734693877551,
   "bitrate": 160.0,
@@ -2056,7 +2056,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-theme-touno/sk-theme-touno.ogg"
  },
  "song-alizarin-full": {
-  "title": "逶ｲ逶ｮ繝ｪ繝輔Ξ繧､繝ｳ_FinalMix[Full]",
+  "title": "盲目リフレイン_FinalMix[Full]",
   "size": 4782883,
   "duration": 234.688,
   "bitrate": 160.0,
@@ -2064,7 +2064,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song-alizarin-full/%E7%9B%B2%E7%9B%AE%E3%83%AA%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3_FinalMix%5BFull%5D.ogg"
  },
  "song-alizarin-full-inst": {
-  "title": "逶ｲ逶ｮ繝ｪ繝輔Ξ繧､繝ｳ_FinalInst[Full]",
+  "title": "盲目リフレイン_FinalInst[Full]",
   "size": 4833538,
   "duration": 234.688,
   "bitrate": 160.0,
@@ -2072,7 +2072,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song-alizarin-full-inst/%E7%9B%B2%E7%9B%AE%E3%83%AA%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3_FinalInst%5BFull%5D.ogg"
  },
  "song-cyanidin-full": {
-  "title": "辟｡髯仙､ｧHearT_FinalMix[Full]",
+  "title": "無限大HearT_FinalMix[Full]",
   "size": 4537504,
   "duration": 213.696,
   "bitrate": 160.0,
@@ -2080,7 +2080,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song-cyanidin-full/%E7%84%A1%E9%99%90%E5%A4%A7HearT_FinalMix%5BFull%5D.ogg"
  },
  "song-cyanidin-full-inst": {
-  "title": "辟｡髯仙､ｧHearT_FinalInst[Full]",
+  "title": "無限大HearT_FinalInst[Full]",
   "size": 4624072,
   "duration": 213.696,
   "bitrate": 160.0,
@@ -2136,7 +2136,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song06/Blue%20Spirit%20ShortSize%20Final%20Mixed.ogg"
  },
  "song07": {
-  "title": "逾医ｊ繝弱え繧ｿ ShortSize Final Mixed",
+  "title": "祈りノウタ ShortSize Final Mixed",
   "size": 2937911,
   "duration": 145.00266666666667,
   "bitrate": 160.0,
@@ -2144,7 +2144,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song07/%E7%A5%88%E3%82%8A%E3%83%8E%E3%82%A6%E3%82%BF%20ShortSize%20Final%20Mixed.ogg"
  },
  "song08": {
-  "title": "濶ｦ荳貝OYALTY ShortSize Final Mixed",
+  "title": "艦上LOYALTY ShortSize Final Mixed",
   "size": 2049752,
   "duration": 106.19733333333333,
   "bitrate": 160.0,
@@ -2160,7 +2160,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song09/%E5%8A%A0%E6%96%AF%E7%A7%91%E6%B6%85remix_short.ogg"
  },
  "song10": {
-  "title": "繧｢繧ｺ繝ｼ繝ｫ繝ｬ繝ｼ繝ｳ_WISHNESS_ShortSize_Final",
+  "title": "アズールレーン_WISHNESS_ShortSize_Final",
   "size": 2060053,
   "duration": 99.136,
   "bitrate": 160.0,
@@ -2168,7 +2168,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song10/%E3%82%A2%E3%82%BA%E3%83%BC%E3%83%AB%E3%83%AC%E3%83%BC%E3%83%B3_WISHNESS_ShortSize_Final.ogg"
  },
  "song11": {
-  "title": "辟｡髯仙､ｧHearT_Short_FinalMix[9632]",
+  "title": "無限大HearT_Short_FinalMix[9632]",
   "size": 2118370,
   "duration": 102.208,
   "bitrate": 160.0,
@@ -2176,7 +2176,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song11/%E7%84%A1%E9%99%90%E5%A4%A7HearT_Short_FinalMix%5B9632%5D.ogg"
  },
  "song12": {
-  "title": "逶ｲ逶ｮ繝ｪ繝輔Ξ繧､繝ｳ_FinalMix[GameSize]",
+  "title": "盲目リフレイン_FinalMix[GameSize]",
   "size": 1921305,
   "duration": 96.02133333333333,
   "bitrate": 160.0,
@@ -2232,7 +2232,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ssss-strobememory/ssss-StrobeMemory.ogg"
  },
  "star": {
-  "title": "05 髮ｪ荵玖干2",
+  "title": "05 雪之花2",
   "size": 1996148,
   "duration": 94.89995464852608,
   "bitrate": 160.0,
@@ -2304,7 +2304,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-8/18G.ogg"
  },
  "story-afterrain-soft": {
-  "title": "晴空细雨_G",
+  "title": "晴空细雨_G.K_PV",
   "size": 1573516,
   "duration": 75.02367346938776,
   "bitrate": 160.0,
@@ -2320,7 +2320,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-amagi-up/%E8%8B%8F%E9%86%92%E7%9A%84%E8%8B%8D%E7%BA%A2%E4%B9%8B%E7%82%8E_AL.ogg"
  },
  "story-amahara-stage1": {
-  "title": "螟ｩ蝓滉ｹ句ｼ廟AL",
+  "title": "天域之引_AL",
   "size": 1732915,
   "duration": 90.00533333333334,
   "bitrate": 160.0,
@@ -2328,7 +2328,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-amahara-stage1/%E5%A4%A9%E5%9F%9F%E4%B9%8B%E5%BC%95_AL.ogg"
  },
  "story-amahara-stage2": {
-  "title": "莠第ｵｷ螟ｩ蜴歙AL_PV",
+  "title": "云海天原_AL_PV",
   "size": 1868548,
   "duration": 91.69066666666667,
   "bitrate": 160.0,
@@ -2336,7 +2336,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-amahara-stage2/%E4%BA%91%E6%B5%B7%E5%A4%A9%E5%8E%9F_AL_PV.ogg"
  },
  "story-amahara-stage3": {
-  "title": "螟ｩ蜴溷ｮｴ荵神AL",
+  "title": "天原宴乐_AL",
   "size": 2064125,
   "duration": 97.89866666666667,
   "bitrate": 160.0,
@@ -2344,7 +2344,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-amahara-stage3/%E5%A4%A9%E5%8E%9F%E5%AE%B4%E4%B9%90_AL.ogg"
  },
  "story-antarctica-serious": {
-  "title": "晦暗明星_G",
+  "title": "晦暗明星_G.K_PV",
   "size": 1726087,
   "duration": 80.64290249433107,
   "bitrate": 160.0,
@@ -2352,7 +2352,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-antarctica-serious/%E6%99%A6%E6%9A%97%E6%98%8E%E6%98%9F_G.K_PV.ogg"
  },
  "story-antix-past": {
-  "title": "陲ｫ驕怜ｿ倡噪闍ｱ髮Юshade",
+  "title": "被遗忘的英雄_shade",
   "size": 2043267,
   "duration": 96.9665306122449,
   "bitrate": 160.0,
@@ -2376,7 +2376,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-battle-16bit-sfc/AZ6_M2_SFC_20240126.ogg"
  },
  "story-bismark-determination": {
-  "title": "铁与血之路_G",
+  "title": "铁与血之路_G.K_PV",
   "size": 1232439,
   "duration": 62.5081179138322,
   "bitrate": 160.0,
@@ -2408,7 +2408,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-china-0226-pv/%E4%B8%80%E5%A0%82%E6%98%A5%E8%89%B2_PV.ogg"
  },
  "story-chunjie2025-1": {
-  "title": "蜊手｣ｳ蟾ｧ陬∬ｿ取眠譏･_AL",
+  "title": "华裳巧裁迎新春_AL",
   "size": 1749713,
   "duration": 85.888,
   "bitrate": 160.0,
@@ -2416,7 +2416,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-chunjie2025-1/%E5%8D%8E%E8%A3%B3%E5%B7%A7%E8%A3%81%E8%BF%8E%E6%96%B0%E6%98%A5_AL.ogg"
  },
  "story-clemenceau-judgement": {
-  "title": "宣告裁决之日_G",
+  "title": "宣告裁决之日_G.K_PV",
   "size": 1148183,
   "duration": 55.913650793650795,
   "bitrate": 160.0,
@@ -2432,7 +2432,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-commander-up/%E8%87%AA%E5%8F%98%E9%87%8F_PX.ogg"
  },
  "story-concert-delight": {
-  "title": "庆典与金色乐音_G",
+  "title": "庆典与金色乐音_G.K_PV",
   "size": 1908320,
   "duration": 96.38603174603175,
   "bitrate": 160.0,
@@ -2440,7 +2440,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-concert-delight/%E5%BA%86%E5%85%B8%E4%B8%8E%E9%87%91%E8%89%B2%E4%B9%90%E9%9F%B3_G.K_PV.ogg"
  },
  "story-dailyfuture-soft": {
-  "title": "譌ｧ蝓守噪螟ｩ遨ｺ_PX",
+  "title": "旧城的天空_PX",
   "size": 2523707,
   "duration": 121.06666666666666,
   "bitrate": 160.0,
@@ -2448,7 +2448,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-dailyfuture-soft/%E6%97%A7%E5%9F%8E%E7%9A%84%E5%A4%A9%E7%A9%BA_PX.ogg"
  },
  "story-dailyfuture-upspeed": {
-  "title": "蝨ｨ霑呎律譁ｰ譛亥ｼら噪譌ｶ莉｣_shade",
+  "title": "在这日新月异的时代_shade",
   "size": 3489891,
   "duration": 155.9219954648526,
   "bitrate": 160.0,
@@ -2456,7 +2456,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-dailyfuture-upspeed/%E5%9C%A8%E8%BF%99%E6%97%A5%E6%96%B0%E6%9C%88%E5%BC%82%E7%9A%84%E6%97%B6%E4%BB%A3_shade.ogg"
  },
  "story-darkplan": {
-  "title": "髦ｴ隹祇PX",
+  "title": "阴谋_PX",
   "size": 1096422,
   "duration": 64.02133333333333,
   "bitrate": 160.0,
@@ -2472,7 +2472,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-date-light/%E6%9C%89%E4%BD%A0%E5%9C%A8%E7%9A%84%E4%B8%96%E7%95%8C_PX.ogg"
  },
  "story-dazy-style": {
-  "title": "貂ｯ蛹ｺ蝟ｧ蝴｣螟彑G",
+  "title": "港区喧嚣夜_G.K_PV",
   "size": 1463923,
   "duration": 70.65832199546485,
   "bitrate": 160.0,
@@ -2480,7 +2480,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-dazy-style/%E6%B8%AF%E5%8C%BA%E5%96%A7%E5%9A%A3%E5%A4%9C_G.K_PV.ogg"
  },
  "story-egypt-mystic": {
-  "title": "蟆ｼ鄂玲ｲｳ荵句ｮｴ_AL",
+  "title": "尼罗河之宴_AL",
   "size": 936216,
   "duration": 42.51733333333333,
   "bitrate": 160.0,
@@ -2496,7 +2496,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-enzecheng-theme/%E5%A5%87%E6%B8%8A%E5%A5%87%E5%A2%83_AL.ogg"
  },
  "story-expo-lastday": {
-  "title": "盛大的闭幕日_G",
+  "title": "盛大的闭幕日_G.K_PV",
   "size": 1857820,
   "duration": 95.50367346938775,
   "bitrate": 160.0,
@@ -2560,7 +2560,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-french2/bgm-story-french2.ogg"
  },
  "story-game-rhythm": {
-  "title": "貂ｯ蛹ｺ蠕句勘_EN",
+  "title": "港区律动_EN",
   "size": 2008212,
   "duration": 103.50933333333333,
   "bitrate": 160.0,
@@ -2640,7 +2640,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-kezhan-china/%E6%98%A5%E6%BB%A1%E5%AE%A2%E6%A0%88~%E5%BC%80%E4%B8%9A%E5%A4%A7%E5%90%89~_AL.ogg"
  },
  "story-lightheven-up": {
-  "title": "逋ｻ荳ｴ螟ｩ蝗ｽ荵矩亳_G",
+  "title": "登临天国之阶_G.K_PV",
   "size": 1183964,
   "duration": 62.22947845804989,
   "bitrate": 160.0,
@@ -2648,7 +2648,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-lightheven-up/%E7%99%BB%E4%B8%B4%E5%A4%A9%E5%9B%BD%E4%B9%8B%E9%98%B6_G.K_PV.ogg"
  },
  "story-lion-up": {
-  "title": "霎臥ｿｼ鄙泌､ｩ_PV",
+  "title": "辉翼翔天_PV",
   "size": 1008984,
   "duration": 50.45333333333333,
   "bitrate": 160.0,
@@ -2704,7 +2704,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-midgard/story-midgard.ogg"
  },
  "story-mirrorheart-mystic": {
-  "title": "髟應ｸｭ荵句ｿダshade",
+  "title": "镜中之心_shade",
   "size": 3295847,
   "duration": 163.0273015873016,
   "bitrate": 160.0,
@@ -2712,7 +2712,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-mirrorheart-mystic/%E9%95%9C%E4%B8%AD%E4%B9%8B%E5%BF%83_shade.ogg"
  },
  "story-mmorpg": {
-  "title": "从零开始的魔王讨伐之旅_G",
+  "title": "从零开始的魔王讨伐之旅_G.K_PV",
   "size": 2068453,
   "duration": 103.00371882086168,
   "bitrate": 160.0,
@@ -2720,7 +2720,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-mmorpg/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E7%9A%84%E9%AD%94%E7%8E%8B%E8%AE%A8%E4%BC%90%E4%B9%8B%E6%97%85_G.K_PV.ogg"
  },
  "story-musicanniversary-gorgeous": {
-  "title": "庆典与金色乐章_G",
+  "title": "庆典与金色乐章_G.K_PV",
   "size": 1908320,
   "duration": 96.38603174603175,
   "bitrate": 160.0,
@@ -2728,7 +2728,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-musicanniversary-gorgeous/%E5%BA%86%E5%85%B8%E4%B8%8E%E9%87%91%E8%89%B2%E4%B9%90%E7%AB%A0_G.K_PV.ogg"
  },
  "story-nailuo-theme": {
-  "title": "螂郁誠荵区ｸ垣AL",
+  "title": "奈落之渊_AL",
   "size": 2464937,
   "duration": 138.39092970521543,
   "bitrate": 160.0,
@@ -2752,7 +2752,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-nepu2/nepu_031_TUTORIAL_1411.ogg"
  },
  "story-newsakura": {
-  "title": "譁ｰ逕滉ｹ矩｣酸PX",
+  "title": "新生之风_PX",
   "size": 2145679,
   "duration": 112.81066666666666,
   "bitrate": 160.0,
@@ -2760,7 +2760,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-newsakura/%E6%96%B0%E7%94%9F%E4%B9%8B%E9%A3%8E_PX.ogg"
  },
  "story-niceship-soft": {
-  "title": "假日邮轮_G",
+  "title": "假日邮轮_G.K_PV",
   "size": 1256765,
   "duration": 63.48335600907029,
   "bitrate": 160.0,
@@ -2776,7 +2776,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-ninjacity/%E6%BF%80%E6%88%98%EF%BC%81%E5%BF%8D%E8%80%85%E4%B9%8B%E5%9F%8E_AL_PV.ogg"
  },
  "story-nonightcity": {
-  "title": "暗金不夜城_G",
+  "title": "暗金不夜城_G.K_PV",
   "size": 1720366,
   "duration": 85.33333333333333,
   "bitrate": 160.0,
@@ -2784,7 +2784,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-nonightcity/%E6%9A%97%E9%87%91%E4%B8%8D%E5%A4%9C%E5%9F%8E_G.K_PV.ogg"
  },
  "story-oldcastle-carnival": {
-  "title": "髮ｨ螟懃汲谺｢_G",
+  "title": "雨夜狂欢_G.K_PV",
   "size": 1126165,
   "duration": 57.19074829931973,
   "bitrate": 160.0,
@@ -2792,7 +2792,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-oldcastle-carnival/%E9%9B%A8%E5%A4%9C%E7%8B%82%E6%AC%A2_G.K_PV.ogg"
  },
  "story-richang": {
-  "title": "BGM1-荳ｻ逡碁擇-蠕ｪ邇ｯ",
+  "title": "BGM1-主界面-循环",
   "size": 1755653,
   "duration": 91.44018140589569,
   "bitrate": 160.0,
@@ -2904,7 +2904,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-9/BZM_02.ogg"
  },
  "story-richang-fashion-pv": {
-  "title": "蜈牙ｽｱ鬟主ｰ喟PV",
+  "title": "光影风尚_PV",
   "size": 1825459,
   "duration": 88.448,
   "bitrate": 160.0,
@@ -2920,7 +2920,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-flexible/BZM_24.ogg"
  },
  "story-richang-light": {
-  "title": "證匁律譎ｴ遨ｺ_PX",
+  "title": "暖日晴空_PX",
   "size": 2699024,
   "duration": 138.41066666666666,
   "bitrate": 160.0,
@@ -2928,7 +2928,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-light/%E6%9A%96%E6%97%A5%E6%99%B4%E7%A9%BA_PX.ogg"
  },
  "story-richang-partynight": {
-  "title": "貂ｸ謌丈ｹ句､彑AL",
+  "title": "游戏之夜_AL",
   "size": 1143755,
   "duration": 56.384,
   "bitrate": 160.0,
@@ -2944,7 +2944,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-quiet/BZM_05.ogg"
  },
  "story-richang-refreshing": {
-  "title": "譛ｬ譌･17ﾂｰC_AL",
+  "title": "本日17°C_AL",
   "size": 1601327,
   "duration": 75.44163265306122,
   "bitrate": 160.0,
@@ -2968,7 +2968,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-rosy-short/bgm-story-richang-rosy-short.ogg"
  },
  "story-richang-softlight": {
-  "title": "story-richang-softlight",
+  "title": "浮金暖梦_PV",
   "size": 1089362,
   "duration": 59.242666666666665,
   "bitrate": 160.0,
@@ -2992,7 +2992,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-wavelight/%E6%82%A0%E7%84%B6%E4%B8%80%E5%A4%8F_PV.ogg"
  },
  "story-richang-westdaily": {
-  "title": "鄒取恪蜈ｭ蜻ｨ蟷ｴ荳ｻ鬚俶峇_90sINST_EN",
+  "title": "美服六周年主题曲_90sINST_EN",
   "size": 1893423,
   "duration": 90.00533333333334,
   "bitrate": 160.0,
@@ -3016,7 +3016,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-roma-outside/bgm-story-roma-outside.ogg"
  },
  "story-room-agir": {
-  "title": "豺ｱ貂顔噪譎ｴ螟ｩ_AL",
+  "title": "深渊的晴天_AL",
   "size": 1746652,
   "duration": 90.00533333333334,
   "bitrate": 160.0,
@@ -3032,7 +3032,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-anchorage/%E5%A4%A9%E7%9C%9F%E7%83%82%E6%BC%AB%E5%8F%88%E5%A5%BD%E5%A5%87_AL.ogg"
  },
  "story-room-bar": {
-  "title": "螳ｿ闊堺ｼ鷹隆蜷ｧ_shade",
+  "title": "宿舍休闲吧_shade",
   "size": 2421699,
   "duration": 116.3784126984127,
   "bitrate": 160.0,
@@ -3112,7 +3112,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-shenguang-holy/%E6%A8%8A%E7%AC%BC%E5%86%85%E7%9A%84%E7%A5%9E%E5%85%89_AL.ogg"
  },
  "story-spycity-fashion": {
-  "title": "霑ｷ蠖ｩ驛ｽ蟶り｡悟勘_PV",
+  "title": "迷彩都市行动_PV",
   "size": 1515709,
   "duration": 75.072,
   "bitrate": 160.0,
@@ -3120,7 +3120,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-spycity-fashion/%E8%BF%B7%E5%BD%A9%E9%83%BD%E5%B8%82%E8%A1%8C%E5%8A%A8_PV.ogg"
  },
  "story-startravel": {
-  "title": "譏滄龍鬟樣ｩｰ_AL",
+  "title": "星间飞驰_AL",
   "size": 1861224,
   "duration": 91.20798185941042,
   "bitrate": 160.0,
@@ -3128,7 +3128,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-startravel/%E6%98%9F%E9%97%B4%E9%A3%9E%E9%A9%B0_AL.ogg"
  },
  "story-temepest-1": {
-  "title": "莠大｢吩ｹ倶ｸ祇G",
+  "title": "云墙之下_G.K_PV",
   "size": 1017926,
   "duration": 53.68453514739229,
   "bitrate": 160.0,
@@ -3152,7 +3152,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tempest-freedom/%E7%A7%AF%E8%93%84%E8%87%AA%E7%94%B1%E4%B9%8B%E5%85%89_PV.ogg"
  },
  "story-tempest-light": {
-  "title": "蛻ｺ遐ｴ鬟取垓荵倶ｺｺ_AL",
+  "title": "刺破风暴之人_AL",
   "size": 1402599,
   "duration": 69.33478458049886,
   "bitrate": 160.0,
@@ -3160,7 +3160,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tempest-light/%E5%88%BA%E7%A0%B4%E9%A3%8E%E6%9A%B4%E4%B9%8B%E4%BA%BA_AL.ogg"
  },
  "story-tempest-marching": {
-  "title": "遨ｿ雜企｣朱岑荵倶ｺｺ_AL",
+  "title": "穿越风雨之人_AL",
   "size": 1188791,
   "duration": 57.608707482993196,
   "bitrate": 160.0,
@@ -3192,7 +3192,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tiancheng/AL005_jpStory_fin.ogg"
  },
  "story-tulipa": {
-  "title": "譁ｰ闃ｽ遐ｴ蝨滓律_AL",
+  "title": "新芽破土日_AL",
   "size": 1825258,
   "duration": 91.22133333333333,
   "bitrate": 160.0,
@@ -3208,7 +3208,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tulipa-pv/%E6%89%AC%E8%B5%B7%E9%83%81%E9%87%91%E4%B9%8B%E6%97%97_PV.ogg"
  },
  "story-unzen": {
-  "title": "须臾无间_G",
+  "title": "须臾无间_G.K_PV",
   "size": 1178354,
   "duration": 59.72172335600907,
   "bitrate": 160.0,
@@ -3216,7 +3216,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-unzen/%E9%A1%BB%E8%87%BE%E6%97%A0%E9%97%B4_G.K_PV.ogg"
  },
  "story-unzen-heart": {
-  "title": "清明澄澈之心_G",
+  "title": "清明澄澈之心_G.K_loop",
   "size": 2425219,
   "duration": 122.36916099773242,
   "bitrate": 160.0,
@@ -3224,7 +3224,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-unzen-heart/%E6%B8%85%E6%98%8E%E6%BE%84%E6%BE%88%E4%B9%8B%E5%BF%83_G.K_loop.ogg"
  },
  "story-uta": {
-  "title": "uta-story-驕頑･ｽ",
+  "title": "uta-story-遊楽",
   "size": 4827053,
   "duration": 223.3063038548753,
   "bitrate": 160.0,
@@ -3256,7 +3256,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-villaisland-night/%E5%88%AB%E5%A2%85%E5%B2%9B%E4%B9%8B%E5%A4%9C_PV.ogg"
  },
  "story-wanderingcity-future": {
-  "title": "貍ｫ貂ｸ荵句沁_AL",
+  "title": "漫游之城_AL",
   "size": 2180617,
   "duration": 110.48533333333333,
   "bitrate": 160.0,
@@ -3264,7 +3264,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-wanderingcity-future/%E6%BC%AB%E6%B8%B8%E4%B9%8B%E5%9F%8E_AL.ogg"
  },
  "story-wanderingcity-pv": {
-  "title": "驥咲鳩蟄先ｵ＼PV",
+  "title": "重电子流_PV",
   "size": 1886122,
   "duration": 98.45333333333333,
   "bitrate": 160.0,
@@ -3280,7 +3280,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-weimu-link/%E5%A4%A9%E7%A9%B9%E4%B9%90%E7%AB%A0_AL.ogg"
  },
  "story-worldα-brokenlight": {
-  "title": "蠑ｦ荳ｭ蠕ｮ蜈雲AL",
+  "title": "弦中微光_AL",
   "size": 1851551,
   "duration": 108.39466666666667,
   "bitrate": 160.0,
@@ -3288,7 +3288,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-world%CE%B1-brokenlight/%E5%BC%A6%E4%B8%AD%E5%BE%AE%E5%85%89_AL.ogg"
  },
  "story-worldα-grief": {
-  "title": "髦ｴ莠台ｸ狗噪蠕ｮ蜈雲PX",
+  "title": "阴云下的微光_PX",
   "size": 1101601,
   "duration": 63.08266666666667,
   "bitrate": 160.0,
@@ -3312,7 +3312,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme/%E5%A3%AE%E7%B5%B6%E6%BF%80%E6%98%82_FinlMix%5BMain%5D.ogg"
  },
  "theme-akagi-inside": {
-  "title": "譛ｱ郤｢髮ｨ螟彑PX",
+  "title": "朱红雨夜_PX",
   "size": 2476188,
   "duration": 113.152,
   "bitrate": 160.0,
@@ -3336,7 +3336,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-amagi-cv/%E8%8B%8D%E7%BA%A2%E7%9A%84%E6%96%B0%E7%94%9F_PX.ogg"
  },
  "theme-antarctica": {
-  "title": "雪境迷踪_G",
+  "title": "雪境迷踪_G.K_loop",
   "size": 1782891,
   "duration": 91.44018140589569,
   "bitrate": 160.0,
@@ -3360,7 +3360,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-arbitrator-tower/theme-arbitrator-tower.ogg"
  },
  "theme-bismark-reborn": {
-  "title": "豬ｴ轣ｫ閠瑚｡契G",
+  "title": "浴火而行_G.K",
   "size": 2527228,
   "duration": 128.01160997732427,
   "bitrate": 160.0,
@@ -3384,7 +3384,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-camelot/theme-camelot.ogg"
  },
  "theme-camelot-up": {
-  "title": "卡美洛之光_G",
+  "title": "卡美洛之光_G.K_PV",
   "size": 685924,
   "duration": 34.80671201814059,
   "bitrate": 160.0,
@@ -3392,7 +3392,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-camelot-up/%E5%8D%A1%E7%BE%8E%E6%B4%9B%E4%B9%8B%E5%85%89_G.K_PV.ogg"
  },
  "theme-china-jianwu": {
-  "title": "蜊手｣ｳ蟾ｧ螻募万莠矩柄_PX",
+  "title": "华裳巧展喜事长_PX",
   "size": 2572615,
   "duration": 123.86133333333333,
   "bitrate": 160.0,
@@ -3400,7 +3400,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-china-jianwu/%E5%8D%8E%E8%A3%B3%E5%B7%A7%E5%B1%95%E5%96%9C%E4%BA%8B%E9%95%BF_PX.ogg"
  },
  "theme-china-zhangwu": {
-  "title": "邇画ｻ｡譏･蜊酸PV",
+  "title": "玉满春华_PV",
   "size": 1936780,
   "duration": 99.41333333333333,
   "bitrate": 160.0,
@@ -3416,7 +3416,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-chunjie2025-2/%E6%B5%81%E6%B3%A2%E5%8D%B7%E6%9C%88_AL.ogg"
  },
  "theme-clemenceau": {
-  "title": "Attendre et espﾃｩrer._G",
+  "title": "Attendre et espérer._G.K_loop",
   "size": 2422015,
   "duration": 121.88154195011337,
   "bitrate": 160.0,
@@ -3448,7 +3448,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-designfleet-vii/%E7%8E%AF%E5%B8%95%E5%85%8B%E8%8F%B2%E5%85%8B%E6%B4%8B%E8%81%94%E5%90%88%E8%AE%A1%E5%88%92_AL.ogg"
  },
  "theme-designshipvi": {
-  "title": "隶｡蛻剃ｺ取悴譚･_G",
+  "title": "计划于未来_G.K_PV",
   "size": 1585363,
   "duration": 79.41224489795918,
   "bitrate": 160.0,
@@ -3456,7 +3456,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-designshipvi/%E8%AE%A1%E5%88%92%E4%BA%8E%E6%9C%AA%E6%9D%A5_G.K_PV.ogg"
  },
  "theme-donghuang": {
-  "title": "髞ｦ扈｣螻ｱ豐ｳ_AL",
+  "title": "锦绣山河_AL",
   "size": 2423653,
   "duration": 121.1849433106576,
   "bitrate": 160.0,
@@ -3472,7 +3472,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-dos/Dimensional%20Ordering%20System_AL.ogg"
  },
  "theme-elizabeth-andmeta": {
-  "title": "髯帑ｸ狗噪闕｣蜈雲4th05",
+  "title": "陛下的荣光_4th05",
   "size": 1712373,
   "duration": 88.61866666666667,
   "bitrate": 160.0,
@@ -3504,7 +3504,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-fool23-en-short/Avenger%27s%20April%20Fool-short.ogg"
  },
  "theme-frederick": {
-  "title": "theme-frederick豺ｱ豬ｷ縺ｮ鬲泌･ｳ",
+  "title": "theme-frederick深海の魔女",
   "size": 2784361,
   "duration": 132.72526077097507,
   "bitrate": 160.0,
@@ -3544,7 +3544,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-goldensea/%E5%A5%A2%E5%8D%8E%EF%BC%81%E4%BA%AB%E6%A2%A6%EF%BC%81%E6%B5%AE%E9%87%91%E6%B9%BE_AL.ogg"
  },
  "theme-haitian-soft-loop": {
-  "title": "荳晁ｷｯ蠑･髻ｳ_Y_loop",
+  "title": "丝路弥音_Y_loop",
   "size": 2912507,
   "duration": 154.688,
   "bitrate": 160.0,
@@ -3560,7 +3560,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-helena/%E6%B5%B7%E8%93%9D%E8%89%B2%E7%9A%84%E5%85%89_AL.ogg"
  },
  "theme-highseasfleet": {
-  "title": "theme-highseasfleet ",
+  "title": "theme-highseasfleet",
   "size": 1757323,
   "duration": 91.008,
   "bitrate": 160.0,
@@ -3576,7 +3576,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-highseasfleet-reborn/theme-highseasfleet-reborn.ogg"
  },
  "theme-hospital-deep": {
-  "title": "豺ｱ隹ｷ譚･螳｢_AL",
+  "title": "深谷来客_AL",
   "size": 623337,
   "duration": 30.208,
   "bitrate": 160.0,
@@ -3584,7 +3584,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-hospital-deep/%E6%B7%B1%E8%B0%B7%E6%9D%A5%E5%AE%A2_AL.ogg"
  },
  "theme-hrr": {
-  "title": "theme-hrr",
+  "title": "神圣联合帝国之诗_AL",
   "size": 1840032,
   "duration": 100.01066666666667,
   "bitrate": 160.0,
@@ -3608,7 +3608,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-irisangel/bgm-theme-irisangel%E7%A5%9E%E8%81%96%E5%A5%AA%E9%82%84.ogg"
  },
  "theme-kerguelen": {
-  "title": "蜃ｯ蟆皮尠譛礼噪鬟酸G",
+  "title": "凯尔盖朗的风_G.K_PV",
   "size": 895931,
   "duration": 45.348571428571425,
   "bitrate": 160.0,
@@ -3624,7 +3624,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-lightheven/%E8%BE%89%E5%85%89%E4%B9%8B%E5%9F%8E_AL.ogg"
  },
  "theme-lion": {
-  "title": "霎臥ｿｼ諷台ｸ棒AL",
+  "title": "辉翼慑世_AL",
   "size": 1774945,
   "duration": 93.22666666666667,
   "bitrate": 160.0,
@@ -3640,7 +3640,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-longgong/theme-longgong.ogg"
  },
  "theme-longgong-another": {
-  "title": "遒ｧ豬ｷ蜈蛾ｳ桎蟷ｻ闊桎_AL",
+  "title": "碧海光鳞~幻舞~_AL",
   "size": 2978916,
   "duration": 152.59733333333332,
   "bitrate": 160.0,
@@ -3656,7 +3656,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-longgong-loop/theme-longgong-loop.ogg"
  },
  "theme-marcopolo": {
-  "title": "杰出并非凡且伟大_G",
+  "title": "杰出并非凡且伟大_G.K_loop",
   "size": 2399835,
   "duration": 120.02394557823129,
   "bitrate": 160.0,
@@ -3680,7 +3680,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-midgard-hunting/theme-midgard-hunting.ogg"
  },
  "theme-misaka": {
-  "title": "蜀帷･樒噪蜀ｳ諢柔AL",
+  "title": "军神的决意_AL",
   "size": 2309025,
   "duration": 123.78557823129252,
   "bitrate": 160.0,
@@ -3712,7 +3712,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-musashi-outside/bgm-theme-musashi-outside.ogg"
  },
  "theme-myisland": {
-  "title": "蜥碁｣取囑髦ｳ荳取ｵｷ蟯媽AL",
+  "title": "和风暖阳与海岛_AL",
   "size": 1898494,
   "duration": 96.91733333333333,
   "bitrate": 160.0,
@@ -3720,7 +3720,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-myisland/%E5%92%8C%E9%A3%8E%E6%9A%96%E9%98%B3%E4%B8%8E%E6%B5%B7%E5%B2%9B_AL.ogg"
  },
  "theme-nagato-meta": {
-  "title": "蠕｡迢千噪蜀帛漢_shade",
+  "title": "御狐的军势_shade",
   "size": 2573339,
   "duration": 121.2778231292517,
   "bitrate": 160.0,
@@ -3744,7 +3744,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-partydress/bgm-theme-partydress.ogg"
  },
  "theme-richang-fashion": {
-  "title": "蜈牙ｽｱ蠕句勘_AL",
+  "title": "光影律动_AL",
   "size": 1791117,
   "duration": 90.00533333333334,
   "bitrate": 160.0,
@@ -3752,7 +3752,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-richang-fashion/%E5%85%89%E5%BD%B1%E5%BE%8B%E5%8A%A8_AL.ogg"
  },
  "theme-richard": {
-  "title": "theme-richard迢ゆｹｱ縺ｮMETA",
+  "title": "theme-richard狂乱のMETA",
   "size": 2604659,
   "duration": 125.22521541950114,
   "bitrate": 160.0,
@@ -3760,7 +3760,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-richard/theme-richard%E7%8B%82%E4%B9%B1%E3%81%AEMETA.ogg"
  },
  "theme-richelieu": {
-  "title": "theme-richelieu繧｢繧､繝ｪ繧ｹ鮗嶺ｺｺ",
+  "title": "theme-richelieuアイリス麗人",
   "size": 2975664,
   "duration": 147.818231292517,
   "bitrate": 160.0,
@@ -3800,7 +3800,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-sakuraholyplace/%E7%A5%9E%E6%9C%A8%E4%B9%8B%E6%AE%87_eden5th06.ogg"
  },
  "theme-schoolfuture": {
-  "title": "SF蟄ｦ髯｢_Shade",
+  "title": "SF学院_Shade",
   "size": 2055677,
   "duration": 97.57024943310658,
   "bitrate": 160.0,
@@ -3816,7 +3816,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-seaandsun-image/%E8%B5%B7%E8%88%AA%E7%9A%84%E5%86%92%E9%99%A9%E8%80%85_2nd1.ogg"
  },
  "theme-seaandsun-soft": {
-  "title": "蟷ｳ髱咏噪豬ｷ_Eden",
+  "title": "平静的海_Eden",
   "size": 1748394,
   "duration": 89.64266666666667,
   "bitrate": 160.0,
@@ -3856,7 +3856,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-starbeast/%E6%98%9F%E4%B9%8B%E5%85%BD_AL.ogg"
  },
  "theme-starsea-core": {
-  "title": "體ｶ豐ｳ荵句ｿダG",
+  "title": "银河之心_G.K_loop",
   "size": 2401290,
   "duration": 124.24997732426304,
   "bitrate": 160.0,
@@ -3872,7 +3872,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-starsea-explo/%E8%BF%88%E5%90%91%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%8E%A2%E7%B4%A2_PV.ogg"
  },
  "theme-summersky": {
-  "title": "豬ｷ貊ｩ荳主∞譌･",
+  "title": "海滩与假日",
   "size": 2445995,
   "duration": 121.34748299319727,
   "bitrate": 160.0,
@@ -3896,7 +3896,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-tempest-light/%E4%B8%83%E6%B5%B7%E8%B5%9E%E9%A2%82_AL.ogg"
  },
  "theme-tempest-up": {
-  "title": "驰骋七海_G",
+  "title": "驰骋七海_G.K_loop",
   "size": 2375682,
   "duration": 120.02394557823129,
   "bitrate": 160.0,
@@ -3920,7 +3920,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-thedeathxiii/%E6%AD%BB%E7%A5%9E%E7%9A%84%E5%9C%86%E8%88%9E%E6%9B%B2_eden2th7.ogg"
  },
  "theme-thedevilxv": {
-  "title": "仲裁者迪贝路_G",
+  "title": "仲裁者迪贝路_G.K_loop",
   "size": 2587883,
   "duration": 124.94657596371881,
   "bitrate": 160.0,
@@ -3944,7 +3944,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-thehermitix/%E4%BB%B2%E8%A3%81%E8%80%85%E8%B5%AB%E7%B1%B3%E5%BF%92_RE.ogg"
  },
  "theme-thehierophantv": {
-  "title": "仲裁者海洛芬特_G",
+  "title": "仲裁者海洛芬特_G.K_loop",
   "size": 2650378,
   "duration": 124.80725623582767,
   "bitrate": 160.0,
@@ -3960,7 +3960,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-theloversvi/theme-theloversVI.ogg"
  },
  "theme-themagiciani": {
-  "title": "仲裁者麦纪莎_G",
+  "title": "仲裁者麦纪莎_G.K_loop",
   "size": 1757670,
   "duration": 89.42004535147392,
   "bitrate": 160.0,
@@ -3976,7 +3976,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-thetowerxvi/%E4%BB%B2%E8%A3%81%E8%80%85%E6%89%98%E7%93%A6_6th4.ogg"
  },
  "theme-threat-typev": {
-  "title": "隨ｬ莠皮ｱｻ螽∬メ_2nd2",
+  "title": "第五类威胁_2nd2",
   "size": 1799812,
   "duration": 91.43466666666667,
   "bitrate": 160.0,
@@ -4000,7 +4000,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-uc/%E8%81%94%E5%90%88%E7%90%86%E4%BA%8B%E4%BC%9A_PX.ogg"
  },
  "theme-ucnf-beacon": {
-  "title": "深潜式信标_G",
+  "title": "深潜式信标_G.K_PV",
   "size": 1146190,
   "duration": 59.675283446712015,
   "bitrate": 160.0,
@@ -4016,7 +4016,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-ucnf-flagship/%E8%81%94%E5%90%88%E7%90%86%E4%BA%8B%E4%BC%9A%E4%B9%8B%E9%AA%84%E5%82%B2_eden5th13.ogg"
  },
  "theme-ucnf-image": {
-  "title": "星海逐光_G",
+  "title": "星海逐光_G.K_loop",
   "size": 2356276,
   "duration": 118.81650793650793,
   "bitrate": 160.0,
@@ -4032,7 +4032,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-ulrich/%E6%99%BA%E8%80%85%E4%B8%8E%E8%9C%98%E8%9B%9B_Shade.ogg"
  },
  "theme-umieyuku": {
-  "title": "豬ｷ繧貞ｾ√￥",
+  "title": "海を征く",
   "size": 5516860,
   "duration": 264.9173333333333,
   "bitrate": 160.0,
@@ -4048,7 +4048,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-undead/%E4%B8%8D%E6%AD%BB%E8%80%85%E7%9A%84%E6%81%90%E6%80%96_shade.ogg"
  },
  "theme-underheaven": {
-  "title": "陆上天国_G",
+  "title": "陆上天国_G.K_loop",
   "size": 2920500,
   "duration": 143.4528798185941,
   "bitrate": 160.0,
@@ -4064,7 +4064,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-unknown-undefined/forTheNewWorld_AL.ogg"
  },
  "theme-unzen": {
-  "title": "莠台ｸｭ譛我ｻ兩G",
+  "title": "云中有仙_G.K_loop",
   "size": 2254541,
   "duration": 120.25614512471655,
   "bitrate": 160.0,
@@ -4080,7 +4080,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-vanguard/theme-vanguard%E7%99%BD%E3%81%A8%E9%BB%92%E3%81%AE%E7%8E%8B%E5%AE%B6%E9%A8%8E%E5%A3%AB.ogg"
  },
  "theme-vichy-church": {
-  "title": "圣堂_G",
+  "title": "圣堂_G.K_loop",
   "size": 1943638,
   "duration": 101.65696145124717,
   "bitrate": 160.0,
@@ -4088,7 +4088,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-vichy-church/%E5%9C%A3%E5%A0%82_G.K_loop.ogg"
  },
  "theme-vichy-revelation": {
-  "title": "审判的象征_G",
+  "title": "审判的象征_G.K_loop",
   "size": 2539376,
   "duration": 130.68190476190478,
   "bitrate": 160.0,
@@ -4096,7 +4096,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-vichy-revelation/%E5%AE%A1%E5%88%A4%E7%9A%84%E8%B1%A1%E5%BE%81_G.K_loop.ogg"
  },
  "theme-vichy-slaughter": {
-  "title": "审判型机甲武装_G",
+  "title": "审判型机甲武装_G.K_loop",
   "size": 2379783,
   "duration": 120.02394557823129,
   "bitrate": 160.0,
@@ -4104,7 +4104,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-vichy-slaughter/%E5%AE%A1%E5%88%A4%E5%9E%8B%E6%9C%BA%E7%94%B2%E6%AD%A6%E8%A3%85_G.K_loop.ogg"
  },
  "theme-warmwinter-daily": {
-  "title": "辜溷ｹ穂ｸ朱妛_G",
+  "title": "烟幕与雪_G.K_PV",
   "size": 1264425,
   "duration": 62.345578231292514,
   "bitrate": 160.0,
@@ -4112,7 +4112,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-warmwinter-daily/%E7%83%9F%E5%B9%95%E4%B8%8E%E9%9B%AA_G.K_PV.ogg"
  },
  "theme-weimu": {
-  "title": "蟶ｷ蟷穂ｹ矩浹_AL",
+  "title": "帷幕之音_AL",
   "size": 1970313,
   "duration": 106.688,
   "bitrate": 160.0,
@@ -4120,7 +4120,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-weimu/%E5%B8%B7%E5%B9%95%E4%B9%8B%E9%9F%B3_AL.ogg"
  },
  "theme-yixian-pv-loop": {
-  "title": "鲜逸如初_G",
+  "title": "鲜逸如初_G.K_PV",
   "size": 2505864,
   "duration": 117.77160997732426,
   "bitrate": 160.0,
@@ -4128,7 +4128,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-yixian-pv-loop/%E9%B2%9C%E9%80%B8%E5%A6%82%E5%88%9D_G.K_PV.ogg"
  },
  "theme-yixian-soft-loop": {
-  "title": "清茶氤氲_G",
+  "title": "清茶氤氲_G.K_loop",
   "size": 2339987,
   "duration": 125.0162358276644,
   "bitrate": 160.0,
@@ -4152,7 +4152,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-tl-battle-inst/%E5%A4%A9%E7%9C%9F%E7%88%9B%E6%BC%AB%21%E3%82%AA%E3%83%88%E3%83%A1%E5%86%A5%E5%88%A9%E2%98%86%20%28Instrumental%29.ogg"
  },
  "tl-theme-1": {
-  "title": "縺昴＠縺ｦ蜷帙→諱九ｒ縺吶ｋ",
+  "title": "そして君と恋をする",
   "size": 6029307,
   "duration": 285.67510204081634,
   "bitrate": 160.0,
@@ -4168,7 +4168,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-tl-theme-2/Beyond%20The%20Darkness.ogg"
  },
  "us20200401": {
-  "title": "Azur Lane remix demo3",
+  "title": "us20200401",
   "size": 1768030,
   "duration": 87.07482993197279,
   "bitrate": 160.0,
@@ -4184,7 +4184,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-votefes-start/%E8%80%80%E7%9C%BC%E6%99%B4%E7%A9%BA_PX.ogg"
  },
  "votefes-up": {
-  "title": "蜀ｳ襍帛､彑PX",
+  "title": "决赛夜_PX",
   "size": 2337045,
   "duration": 113.792,
   "bitrate": 160.0,
@@ -4416,7 +4416,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-az-theme-pv/%E4%BA%A4%E6%B1%87%E4%BA%8E%E5%A4%A9%E9%99%85%E4%B9%8B%E5%A1%94_AL_PV.ogg"
  },
  "nier-ruinscity-a-2": {
-  "title": "nier-ruinscity-a-2",
+  "title": "2.RuinsCity_A_2mix_Quiet",
   "size": 2571670,
   "duration": 136.51011337868482,
   "bitrate": 160.0,
@@ -4424,7 +4424,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nier-ruinscity-a-2/2.RuinsCity_A_2mix_Quiet.ogg"
  },
  "nier-ruinscity-b-2": {
-  "title": "nier-ruinscity-b-2",
+  "title": "4.Ruinscity_B_2mix_Quiet",
   "size": 2910837,
   "duration": 148.5148299319728,
   "bitrate": 160.0,
@@ -4432,7 +4432,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nier-ruinscity-b-2/4.Ruinscity_B_2mix_Quiet.ogg"
  },
  "nier-az-story": {
-  "title": "nier-az-story",
+  "title": "白日虚像光_AL",
   "size": 4916456,
   "duration": 245.22666666666666,
   "bitrate": 160.0,
@@ -4440,7 +4440,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nier-az-story/%E7%99%BD%E6%97%A5%E8%99%9A%E5%83%8F%E5%85%89_AL.ogg"
  },
  "nier-ruinscity-a-1": {
-  "title": "nier-ruinscity-a-1",
+  "title": "1.RuinsCity_A_2mix_Dynamic",
   "size": 2553951,
   "duration": 136.51011337868482,
   "bitrate": 160.0,
@@ -4448,7 +4448,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nier-ruinscity-a-1/1.RuinsCity_A_2mix_Dynamic.ogg"
  },
  "nier-ruinscity-b-1": {
-  "title": "nier-ruinscity-b-1",
+  "title": "3.Ruinscity_B_2mix_Dynamic",
   "size": 2957618,
   "duration": 149.02566893424037,
   "bitrate": 160.0,
@@ -4456,7 +4456,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nier-ruinscity-b-1/3.Ruinscity_B_2mix_Dynamic.ogg"
  },
  "theme-hospitalnight-mystic": {
-  "title": "theme-hospitalnight-mystic",
+  "title": "欢迎来到白夜山庄_AL",
   "size": 1938272,
   "duration": 100.864,
   "bitrate": 160.0,
@@ -4464,7 +4464,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-hospitalnight-mystic/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E7%99%BD%E5%A4%9C%E5%B1%B1%E5%BA%84_AL.ogg"
  },
  "theme-richard-white": {
-  "title": "theme-richard-white",
+  "title": "Shining White Days_AL",
   "size": 1555490,
   "duration": 68.01066666666667,
   "bitrate": 160.0,
@@ -4472,7 +4472,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-richard-white/Shining%20White%20Days_AL.ogg"
  },
  "theme-suihuoproject": {
-  "title": "theme-suihuoproject",
+  "title": "燧火漫天_AL",
   "size": 2479682,
   "duration": 132.864,
   "bitrate": 160.0,
@@ -4480,7 +4480,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-suihuoproject/%E7%87%A7%E7%81%AB%E6%BC%AB%E5%A4%A9_AL.ogg"
  },
  "story-cardrive-stand": {
-  "title": "story-cardrive-stand",
+  "title": "日落海岸_AL",
   "size": 1765438,
   "duration": 85.76,
   "bitrate": 160.0,
@@ -4488,7 +4488,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-cardrive-stand/%E6%97%A5%E8%90%BD%E6%B5%B7%E5%B2%B8_AL.ogg"
  },
  "story-thinking-philosophy": {
-  "title": "story-thinking-philosophy",
+  "title": "思维迷宫_AL",
   "size": 2526147,
   "duration": 121.36533333333334,
   "bitrate": 160.0,
@@ -4496,7 +4496,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-thinking-philosophy/%E6%80%9D%E7%BB%B4%E8%BF%B7%E5%AE%AB_AL.ogg"
  },
  "story-richang-visioncity": {
-  "title": "story-richang-visioncity",
+  "title": "都市漫步_PV",
   "size": 1397802,
   "duration": 67.072,
   "bitrate": 160.0,
@@ -4504,7 +4504,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-visioncity/%E9%83%BD%E5%B8%82%E6%BC%AB%E6%AD%A5_PV.ogg"
  },
  "story-visioncity-1": {
-  "title": "story-visioncity-1",
+  "title": "异象之城_AL",
   "size": 1923247,
   "duration": 93.20533333333333,
   "bitrate": 160.0,
@@ -4512,7 +4512,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-visioncity-1/%E5%BC%82%E8%B1%A1%E4%B9%8B%E5%9F%8E_AL.ogg"
  },
  "login-jp9th": {
-  "title": "login-jp9th",
+  "title": "KAF_BLUE SIGNAL_Short.ver_Master_2448",
   "size": 2519442,
   "duration": 124.352,
   "bitrate": 160.0,
@@ -4520,7 +4520,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login-jp9th/KAF_BLUE%20SIGNAL_Short.ver_Master_2448.ogg"
  },
  "story-visioncity-pv": {
-  "title": "story-visioncity-pv",
+  "title": "新都市新未来_PV",
   "size": 1227285,
   "duration": 61.781333333333336,
   "bitrate": 160.0,
@@ -4528,7 +4528,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-visioncity-pv/%E6%96%B0%E9%83%BD%E5%B8%82%E6%96%B0%E6%9C%AA%E6%9D%A5_PV.ogg"
  },
  "story-tempest-daily-light": {
-  "title": "story-tempest-daily-light",
+  "title": "云散潮舒_PV",
   "size": 1815791,
   "duration": 85.01333333333334,
   "bitrate": 160.0,
@@ -4536,7 +4536,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tempest-daily-light/%E4%BA%91%E6%95%A3%E6%BD%AE%E8%88%92_PV.ogg"
  },
  "theme-crownpolis": {
-  "title": "theme-crownpolis",
+  "title": "五海之王座_AL",
   "size": 1813506,
   "duration": 92.33066666666667,
   "bitrate": 160.0,
@@ -4544,7 +4544,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-crownpolis/%E4%BA%94%E6%B5%B7%E4%B9%8B%E7%8E%8B%E5%BA%A7_AL.ogg"
  },
  "theme-fogsea": {
-  "title": "theme-fogsea",
+  "title": "雾霭沉星之海_AL",
   "size": 1604741,
   "duration": 88.02133333333333,
   "bitrate": 160.0,
@@ -4552,7 +4552,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-fogsea/%E9%9B%BE%E9%9C%AD%E6%B2%89%E6%98%9F%E4%B9%8B%E6%B5%B7_AL.ogg"
  },
  "story-magicschool-pv": {
-  "title": "story-magicschool-pv",
+  "title": "魔法课间_PV",
   "size": 1972032,
   "duration": 90.368,
   "bitrate": 160.0,
@@ -4560,7 +4560,7 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-magicschool-pv/%E9%AD%94%E6%B3%95%E8%AF%BE%E9%97%B4_PV.ogg"
  },
  "story-richang-afterschool": {
-  "title": "story-richang-afterschool",
+  "title": "放学后的晴天_AL",
   "size": 2172196,
   "duration": 117.01333333333334,
   "bitrate": 160.0,

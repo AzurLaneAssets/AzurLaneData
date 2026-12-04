@@ -44,6 +44,52 @@ def load_shard_map() -> None:
         SHARD_TO_OUT[(item["client"], item["shard"])] = item["out"]
 
 
+def add_previews(api, collections: list[dict]) -> int:
+    """Attach up to three real image URLs to each collection.
+
+    A folder path alone does not tell a reader what the assets look like. The
+    hub tree API gives us concrete files; only the first level is listed so a
+    catalogue rebuild stays cheap.
+    """
+    import urllib.parse
+
+    image_suffixes = (".png", ".jpg", ".jpeg", ".webp")
+    added = 0
+    for row in collections:
+        urls: list[str] = []
+        path = row.get("path") or ""
+        if not path:
+            continue
+        levels = [path]
+        try:
+            first = list(api.list_repo_tree(REPO, path_in_repo=path, repo_type="dataset"))
+        except Exception:  # noqa: BLE001
+            first = []
+        folders = [i.path for i in first if i.__class__.__name__ == "RepoFolder"][:2]
+        levels.extend(folders)
+        for level in levels:
+            try:
+                items = list(api.list_repo_tree(REPO, path_in_repo=level, repo_type="dataset"))
+            except Exception:  # noqa: BLE001
+                continue
+            for item in items:
+                if getattr(item, "size", None) is None:
+                    continue
+                if item.path.lower().endswith(image_suffixes):
+                    urls.append(
+                        f"https://huggingface.co/datasets/{REPO}/resolve/main/"
+                        + urllib.parse.quote(item.path, safe="/")
+                    )
+                    if len(urls) == 3:
+                        break
+            if len(urls) == 3:
+                break
+        if urls:
+            row["preview_urls"] = urls
+            added += 1
+    return added
+
+
 def read_indexes(index_dir: Path) -> list[dict]:
     docs = []
     for path in sorted(index_dir.glob("*.json")):
@@ -175,6 +221,7 @@ def main() -> int:
     parser.add_argument("--index-dir", default="tmp_idx")
     parser.add_argument("--out", default="catalog_out")
     parser.add_argument("--from-hub", action="store_true", help="拉取 HF 上全部分片索引")
+    parser.add_argument("--previews", action="store_true", help="给每个资源组附加真实图片直链")
     parser.add_argument("--publish", action="store_true")
     parser.add_argument(
         "--upgrade-shards",
@@ -212,6 +259,13 @@ def main() -> int:
         print("no collections found")
         return 2
     generated = datetime.now(timezone.utc).isoformat()
+
+    if args.previews:
+        from huggingface_hub import HfApi
+
+        api = api if "api" in locals() else HfApi(token=token)
+        count = add_previews(api, rows)
+        print(f"attached {count} preview URLs")
 
     out = Path(args.out)
     (out / "by-category").mkdir(parents=True, exist_ok=True)
@@ -442,7 +496,7 @@ def main() -> int:
             category["description"] + "。",
             "",
             table(
-                ["资源组", "题材", "来源", "图片", "数据", "bundle", "路径"],
+                ["资源组", "题材", "来源", "图片", "数据", "bundle", "样例", "路径"],
                 [
                     [
                         r["name_zh"],
@@ -451,6 +505,7 @@ def main() -> int:
                         f"{r['images']:,}",
                         f"{r['data_files']:,}",
                         f"{r['bundles']:,}",
+                        "[图](" + r["preview_urls"][0] + ")" if r.get("preview_urls") else "—",
                         f"`{r['path']}/`",
                     ]
                     for r in items[:8]
