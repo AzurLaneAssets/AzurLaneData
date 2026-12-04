@@ -567,8 +567,13 @@ def main() -> int:
         "",
         "# 碧蓝航线美术资源库",
         "",
-        f"**{total_images:,}** 张图片 · **{total_data:,}** 个骨架/配置/音频文件 · "
+        f"**约 {total_images / 10000:.1f} 万** 张图片 · **约 {total_data / 10000:.1f} 万** 个骨架/配置/音频文件 · "
         f"**{human(total_bytes)}** · 五服 UI + 跨服通用美术资源，随游戏版本自动更新。",
+        "",
+        f"<sub>统计时间 {generated[:10]}（UTC），数字由各分片索引汇总；"
+        "分片在重建索引之后仍有补齐，因此与逐文件计数可能有 1% 以内偏差。"
+        "精确到目录的数字见 [`index/catalog.json`](index/catalog.json)，"
+        "逐条资源与直链见 [`index/by-category/`](index/by-category)。</sub>",
         "",
         "> 📖 **完整分类目录：[`index/README.md`](index/README.md)** · "
         "机器可读总表：[`index/catalog.json`](index/catalog.json)",
