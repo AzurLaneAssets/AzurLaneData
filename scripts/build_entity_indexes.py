@@ -365,7 +365,16 @@ def main() -> int:
         api = HfApi(token=token)
         paths = load_asset_paths(api, Path(args.asset_cache))
     else:
-        paths = json.loads(Path(args.asset_cache).read_text(encoding="utf-8"))
+        # A fresh runner has no cache; crawl the Hub read-only rather than
+        # failing, which is what used to happen when the token was unset.
+        from huggingface_hub import HfApi
+
+        api = HfApi()
+        cache = Path(args.asset_cache)
+        if cache.is_file():
+            paths = json.loads(cache.read_text(encoding="utf-8"))
+        else:
+            paths = load_asset_paths(api, cache)
     assets = build_asset_maps(paths)
     print(
         f"assets: {len(assets['bgm'])} bgm, {len(assets['voice'])} voice, "
