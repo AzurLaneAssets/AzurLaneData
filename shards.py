@@ -96,9 +96,20 @@ SHARED_MISC = [
     "battleresultitems/",
 ]
 
-# BGM and voice live in cue/ as AudioClip objects inside encrypted bundles.
+# BGM and voice live in cue/ as CRI ACB containers, not Unity bundles.
 SHARED_AUDIO = [
     "cue/",
+]
+
+# Comic pages, CG gallery, story art. These ship through their own hash types
+# (mangahash / pichash) so the per-directory whitelists never reached them.
+SHARED_GALLERY = [
+    "mangapic/",
+    "gallerypic/",
+    "story/",
+    "dorm3dholylight/",
+    "dailylevelicon/",
+    "loveletterstyle/",
 ]
 
 # UI directories are localised per server. Split into several shards so a
@@ -208,6 +219,7 @@ def build_shards() -> list[dict]:
         ("shared-art", SHARED_ART, "shared/art", ["patch"]),
         ("shared-misc", SHARED_MISC, "shared/misc", ["patch"]),
         ("shared-audio", SHARED_AUDIO, "shared/audio", ["audio"]),
+        ("shared-gallery", SHARED_GALLERY, "shared/gallery", ["patch"]),
     ]
     for name, dirs, out, tags in shared_groups:
         shards.append(

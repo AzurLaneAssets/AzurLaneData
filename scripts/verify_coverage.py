@@ -1,7 +1,8 @@
-"""Audit HuggingFace coverage against the live game manifest.
+"""Audit dataset coverage against the live game manifest.
 
-Pulls the CDN ``hashes.csv`` for every version type, builds the full set of
-top-level directories, then compares it with what the dataset actually holds.
+Compares the top-level directories advertised by the CDN ``hashes*.csv`` files
+with the directories that actually exist in the dataset. Listing only one level
+deep keeps the audit fast even though the dataset holds 200k+ files.
 """
 
 from __future__ import annotations
@@ -17,10 +18,19 @@ from huggingface_hub import HfApi
 from azlassets import config, protobuf
 from azlassets.classes import Client
 
-HF_CLIENT_DIRS = {"ui", "world", "shared"}
+SHARED_GROUPS = [
+    "painting",
+    "char",
+    "spinepainting",
+    "dorm",
+    "island",
+    "art",
+    "misc",
+    "audio",
+]
 
 
-def fetch_manifest(client_name: str):
+def fetch_manifest(client_name: str) -> dict[str, int]:
     """Return ``{top_dir: bundle_count}`` across every version type."""
     client_config = config.load_client_config(Client[client_name])
     response = protobuf.get_version_response(client_config.gateip, client_config.gateport)
@@ -32,7 +42,7 @@ def fetch_manifest(client_name: str):
         url = f"{client_config.cdnurl}/android/hash/" + urllib.parse.quote(version, safe="$")
         request = urllib.request.Request(url, headers={"User-Agent": "AzurLaneDataBot"})
         try:
-            text = urllib.request.urlopen(request, timeout=120).read().decode("utf-8", "replace")
+            text = urllib.request.urlopen(request, timeout=180).read().decode("utf-8", "replace")
         except Exception:
             continue
         for line in text.splitlines():
@@ -44,6 +54,18 @@ def fetch_manifest(client_name: str):
     return tops
 
 
+def children(api: HfApi, repo_id: str, path: str) -> set[str]:
+    """Return the immediate directory names under ``path``."""
+    names: set[str] = set()
+    try:
+        for item in api.list_repo_tree(repo_id, path_in_repo=path, repo_type="dataset"):
+            if item.__class__.__name__ == "RepoFolder":
+                names.add(item.path.split("/")[-1])
+    except Exception:
+        pass
+    return names
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--repo-id", default="w3cww/AzurLaneData")
@@ -52,38 +74,31 @@ def main() -> int:
     args = parser.parse_args()
 
     api = HfApi(token=args.token)
-    remote = set()
-    for root in ("ui", "world", "shared"):
-        try:
-            for item in api.list_repo_tree(
-                args.repo_id, path_in_repo=root, repo_type="dataset", recursive=True
-            ):
-                if getattr(item, "size", None) is None:
-                    continue
-                parts = item.path.split("/")
-                if len(parts) > 2:
-                    # shared/<group>/<dir>/..., ui/<client>/<dir>/...
-                    remote.add(parts[2])
-        except Exception:
-            continue
+
+    shared: set[str] = set()
+    for group in SHARED_GROUPS:
+        shared |= children(api, args.repo_id, f"shared/{group}")
+
+    per_client = children(api, args.repo_id, f"ui/{args.client}") | children(
+        api, args.repo_id, f"world/{args.client}"
+    )
 
     manifest = fetch_manifest(args.client)
     total = sum(manifest.values())
-    print(f"{args.client} 服清单：{len(manifest)} 个顶层目录 / {total} 个 bundle")
+    print(f"{args.client}: manifest lists {len(manifest)} top-level directories / {total} bundles")
 
     missing = sorted(
-        (name for name in manifest if name not in remote and name != "(root)"),
+        (name for name in manifest if name != "(root)" and name not in shared | per_client),
         key=lambda n: -manifest[n],
     )
-    covered = len(manifest) - len(missing)
-    print(f"HF 已覆盖目录：{covered}/{len(manifest)}")
-    if missing:
-        print(f"\n仍缺 {len(missing)} 个目录：")
-        for name in missing:
-            print(f"  {name:38s} {manifest[name]:6d} bundles")
-    else:
-        print("全部目录均已覆盖")
-    return 0
+    if not missing:
+        print("all top-level directories are covered")
+        return 0
+
+    print(f"\nstill missing {len(missing)} directories / {sum(manifest[n] for n in missing)} bundles:")
+    for name in missing:
+        print(f"  {name:38s} {manifest[name]:6d} bundles")
+    return 1
 
 
 if __name__ == "__main__":
