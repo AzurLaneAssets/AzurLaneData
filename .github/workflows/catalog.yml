@@ -2,6 +2,11 @@ name: catalogue
 
 on:
   workflow_dispatch:
+  # Refresh after shards land. The concurrency group below serialises these so
+  # a burst of matrix jobs cannot produce competing catalogue commits.
+  workflow_run:
+    workflows: ["pipeline"]
+    types: [completed]
   schedule:
     # 20:00 China Standard Time, after the daily shard runs have finished.
     - cron: "0 12 * * *"
