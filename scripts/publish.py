@@ -18,14 +18,21 @@ BATCH_SIZE = 4000
 
 
 def list_existing(api: HfApi, repo_id: str, prefix: str) -> set[str]:
-    """Return the set of files already present under ``prefix``."""
+    """Return the set of files already present under ``prefix``.
+
+    ``list_repo_tree`` returns a generator, so the iteration has to sit inside
+    the try block: a missing directory only raises once it is consumed.
+    """
+    existing: set[str] = set()
     try:
-        entries = api.list_repo_tree(
+        for item in api.list_repo_tree(
             repo_id, path_in_repo=prefix, repo_type="dataset", recursive=True
-        )
+        ):
+            if getattr(item, "size", None) is not None:
+                existing.add(item.path)
     except Exception:  # noqa: BLE001
-        return set()
-    return {item.path for item in entries if getattr(item, "size", None) is not None}
+        return existing
+    return existing
 
 
 def gather(

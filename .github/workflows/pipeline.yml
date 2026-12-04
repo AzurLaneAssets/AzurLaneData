@@ -74,6 +74,13 @@ jobs:
           python -m pip install --upgrade pip
           pip install azlassets huggingface_hub pillow tomli-w
 
+      - name: Install Spine renderer
+        if: matrix.shard == 'shared-spine'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev
+          npm install --no-audit --no-fund
+
       - name: Free disk space
         run: |
           sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android || true
@@ -113,6 +120,12 @@ jobs:
           python src/scripts/export_unity.py --source "$SRC" --output "Output/${{ matrix.client }}"
           df -h /
 
+      - name: Render Spine setup poses
+        if: matrix.shard == 'shared-spine'
+        run: |
+          npm install --no-audit --no-fund
+          node src/scripts/render_spine.js "Output/${{ matrix.client }}"
+
       - name: Build index
         run: |
           python src/scripts/build_index.py \
@@ -120,7 +133,6 @@ jobs:
             --output "index/${{ matrix.client }}-${{ matrix.shard }}.json" \
             --client "${{ matrix.client }}" \
             --shard "${{ matrix.shard }}"
-
       - name: Publish to HuggingFace
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}

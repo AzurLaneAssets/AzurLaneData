@@ -186,12 +186,24 @@ def parse_atlas_regions(text: str):
 
 
 def export_spine(bundle_path: Path, out_dir: Path, textures, text_assets) -> list[str]:
-    """Export skeleton data and slice the atlas regions into separate images."""
+    """Export skeleton data, the full atlas sheet, and sliced region parts."""
     written: list[str] = []
     if not text_assets:
         return written
 
     spine_dir = out_dir / "spine"
+    spine_dir.mkdir(parents=True, exist_ok=True)
+
+    # The renderer needs the sheet under the exact filename referenced by the
+    # atlas, so write every texture out using its own asset name.
+    for tex in textures.values():
+        image = decode_texture(tex)
+        if image is None:
+            continue
+        result = save_image(image, spine_dir / f"{safe_name(tex.m_Name)}.png")
+        if result:
+            written.append(str(result))
+
     for name, raw in text_assets:
         target = spine_dir / safe_name(name)
         target.parent.mkdir(parents=True, exist_ok=True)

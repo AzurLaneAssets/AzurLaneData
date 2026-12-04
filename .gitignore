@@ -1,7 +1,8 @@
 ClientAssets/
 ClientExtract/
-AudioOut/
+Output/
 index/
 config/userconfig.toml
+node_modules/
 __pycache__/
 *.pyc
