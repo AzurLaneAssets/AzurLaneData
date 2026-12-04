@@ -99,7 +99,9 @@ jobs:
           unzip -o -q "$RUNNER_TEMP/vgmstream.zip" -d "$RUNNER_TEMP/vgmstream"
           chmod +x "$RUNNER_TEMP/vgmstream/vgmstream-cli"
           echo "$RUNNER_TEMP/vgmstream" >> "$GITHUB_PATH"
-          "$RUNNER_TEMP/vgmstream/vgmstream-cli" > /dev/null 2>&1 || true
+          # Print the first lines of output so a missing shared library is visible
+          # in the log instead of being swallowed.
+          "$RUNNER_TEMP/vgmstream/vgmstream-cli" 2>&1 | head -5 || true
           if ! command -v ffmpeg > /dev/null 2>&1; then
             sudo apt-get update -qq
             sudo apt-get install -y -qq ffmpeg

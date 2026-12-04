@@ -26,6 +26,39 @@ VGMSTREAM = os.environ.get("VGMSTREAM_CLI", "vgmstream-cli")
 FFMPEG = os.environ.get("FFMPEG", "ffmpeg")
 
 _UNSAFE = re.compile(r'[\\/:*?"<>|\x00-\x1f]')
+_DIAGNOSED = False
+
+
+def preflight() -> bool:
+    """Make sure both external tools actually run, not just exist."""
+    for tool in (VGMSTREAM, FFMPEG):
+        if not shutil.which(tool) and not Path(tool).is_file():
+            print(f"ERROR: {tool} is not available on PATH")
+            return False
+    result = subprocess.run(
+        [VGMSTREAM], capture_output=True, text=True, errors="replace", timeout=60
+    )
+    combined = (result.stdout + result.stderr).lower()
+    if "vgmstream" not in combined:
+        print("ERROR: vgmstream-cli did not run properly")
+        print(result.stdout[:600])
+        print(result.stderr[:600])
+        return False
+    return True
+
+
+def diagnose(bundle: Path) -> None:
+    """Print the first vgmstream failure verbatim so CI shows the real reason."""
+    global _DIAGNOSED
+    if _DIAGNOSED:
+        return
+    _DIAGNOSED = True
+    result = subprocess.run(
+        [VGMSTREAM, "-m", str(bundle)], capture_output=True, text=True, errors="replace"
+    )
+    print(f"DIAGNOSTIC vgmstream on {bundle.name}: rc={result.returncode}")
+    print("  stdout:", result.stdout.strip()[:400])
+    print("  stderr:", result.stderr.strip()[:400])
 
 
 def safe_name(name: str, fallback: str) -> str:
@@ -48,6 +81,9 @@ def probe(bundle: Path) -> tuple[int, str]:
             timeout=120,
         )
     except Exception:  # noqa: BLE001
+        return 0, ""
+    if result.returncode != 0 and not result.stdout.strip():
+        diagnose(bundle)
         return 0, ""
     count = 1
     name = ""
@@ -141,6 +177,8 @@ def main() -> int:
         if not shutil.which(tool) and not Path(tool).is_file():
             print(f"ERROR: {tool} is not available on PATH")
             return 2
+    if not preflight():
+        return 2
 
     bundles = sorted(p for p in source.rglob("*") if p.is_file())
     if not bundles:
