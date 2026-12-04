@@ -173,6 +173,11 @@ def main() -> int:
     parser.add_argument("--out", default="catalog_out")
     parser.add_argument("--from-hub", action="store_true", help="拉取 HF 上全部分片索引")
     parser.add_argument("--publish", action="store_true")
+    parser.add_argument(
+        "--upgrade-shards",
+        action="store_true",
+        help="同时把旧版分片索引推回 HF；默认只写本地，避免和正在运行的覆盖",
+    )
     parser.add_argument("--token", default="")
     args = parser.parse_args()
 
@@ -557,6 +562,8 @@ def main() -> int:
                 if path.name == "card.md":
                     target = "README.md"
                 elif rel.startswith("shards/"):
+                    if not args.upgrade_shards:
+                        continue
                     target = f"{INDEX_PATH}/{rel[len('shards/'):]}"
                 else:
                     target = f"{INDEX_PATH}/{rel}"
