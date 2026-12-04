@@ -58,6 +58,41 @@ index/<CLIENT>-<SHARD>.json      classified shard index + compact folder detail
 README.md                        dataset card
 ```
 
+## Entity indexes
+
+For people who want to look things up by **game object** rather than by asset
+folder, `scripts/build_entity_indexes.py` publishes the same style of JSON as
+[Fernando2603/AzurLane](https://github.com/Fernando2603/AzurLane) under
+`entity/` on HF. Every asset URL points back into this dataset, and ship,
+equipment, skill and meowfficer records carry names in all five client
+languages.
+
+| File | Contents |
+|---|---|
+| `ship_names.json` | ship group ID → EN / CN / JP / KR / TW names |
+| `equipment.json`, `equipment_icon.json`, `equipment_skill.json` | equipment metadata, icon links, skills |
+| `skill.json`, `skill_icon.json` | skills and icon links |
+| `ship_skin.json`, `ship_skin_list.json`, `skin.json`, `skin_list.json` | ships → skins, paintings, chibi portraits |
+| `meowfficer*.json` | Meowfficers and their talents |
+| `bgm.json`, `bgm_link.json` | BGM metadata and direct audio links |
+| `voiceline.json`, `voicelink.json` | per-skin voice lines with text and audio links |
+
+```python
+import requests
+base = "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/entity/"
+ships = requests.get(base + "ship_names.json").json()
+print(ships["20101"])  # {'EN': 'Amazon', 'CN': '女将', ...}
+```
+
+The English metadata baseline comes from the public Fernando2603 JSON files;
+names and IDs come from `AzurLaneTools/AzurLaneLuaScripts` config tables for all
+five servers. Regenerate with:
+
+```bash
+python scripts/fetch_configs.py --out config_cache
+python scripts/build_entity_indexes.py --out entity_out --publish
+```
+
 Rebuild and publish the catalogue after shard indexes change:
 
 ```bash

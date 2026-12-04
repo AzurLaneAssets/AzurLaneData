@@ -4,6 +4,10 @@ Output/
 index/
 catalog_out/
 catalog_final/
+ref_cache/
+config_cache/
+entity_cache/
+entity_out/
 config/userconfig.toml
 node_modules/
 __pycache__/

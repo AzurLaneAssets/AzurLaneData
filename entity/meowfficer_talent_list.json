@@ -1,0 +1,5469 @@
+[
+ {
+  "id": 101,
+  "group_id": 10,
+  "name": "Artillery Rookie - Destroyers",
+  "desc": "Your DDs gain 3 FP.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Firepower",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 102,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_paoji_1.png",
+  "available": true,
+  "names": {
+   "EN": "Artillery Rookie - Destroyers",
+   "CN": "炮击新手·驱逐",
+   "JP": "新人砲術士·駆逐",
+   "KR": "루키의 포격술 (구축)",
+   "TW": "炮擊新手·驅逐"
+  }
+ },
+ {
+  "id": 102,
+  "group_id": 10,
+  "name": "Artillery Adept - Destroyers",
+  "desc": "Your DDs gain 4 FP.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Firepower",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 103,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_paoji_2.png",
+  "available": true,
+  "names": {
+   "EN": "Artillery Adept - Destroyers",
+   "CN": "熟练炮手·驱逐",
+   "JP": "熟練砲術士·駆逐",
+   "KR": "숙련된 포격술 (구축)",
+   "TW": "熟練炮手·驅逐"
+  }
+ },
+ {
+  "id": 103,
+  "group_id": 10,
+  "name": "Artillery Ace - Destroyers",
+  "desc": "Your DDs gain 6 FP.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Firepower",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_paoji_3.png",
+  "available": true,
+  "names": {
+   "EN": "Artillery Ace - Destroyers",
+   "CN": "炮术长·驱逐",
+   "JP": "砲術長·駆逐",
+   "KR": "포격 마스터 (구축)",
+   "TW": "炮術長·驅逐"
+  }
+ },
+ {
+  "id": 111,
+  "group_id": 11,
+  "name": "Artillery Rookie - Cruisers",
+  "desc": "Your CLs, CAs, and CBs gain 5 FP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Firepower",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 112,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_paoji_1.png",
+  "available": true,
+  "names": {
+   "EN": "Artillery Rookie - Cruisers",
+   "CN": "炮击新手·巡洋",
+   "JP": "新人砲術士·巡洋",
+   "KR": "루키의 포격술 (순양)",
+   "TW": "炮擊新手·巡洋"
+  }
+ },
+ {
+  "id": 112,
+  "group_id": 11,
+  "name": "Artillery Adept - Cruisers",
+  "desc": "Your CLs, CAs, and CBs gain 7 FP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Firepower",
+    "value": 7,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 113,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_paoji_2.png",
+  "available": true,
+  "names": {
+   "EN": "Artillery Adept - Cruisers",
+   "CN": "熟练炮手·巡洋",
+   "JP": "熟練砲術士·巡洋",
+   "KR": "숙련된 포격술 (순양)",
+   "TW": "熟練炮手·巡洋"
+  }
+ },
+ {
+  "id": 113,
+  "group_id": 11,
+  "name": "Artillery Ace - Cruisers",
+  "desc": "Your CLs, CAs, and CBs gain 10 FP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Firepower",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_paoji_3.png",
+  "available": true,
+  "names": {
+   "EN": "Artillery Ace - Cruisers",
+   "CN": "炮术长·巡洋",
+   "JP": "砲術長·巡洋",
+   "KR": "포격 마스터 (순양)",
+   "TW": "炮術長·巡洋"
+  }
+ },
+ {
+  "id": 121,
+  "group_id": 12,
+  "name": "Artillery Rookie - Main",
+  "desc": "Your BBs, BCs, BBVs, BMs, and IXMs gain 8 FP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "BBV",
+     "BM",
+     "IXM"
+    ],
+    "stats": "Firepower",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 122,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_paoji_1.png",
+  "available": true,
+  "names": {
+   "EN": "Artillery Rookie - Main",
+   "CN": "炮击新手·主力",
+   "JP": "新人砲術士·主力",
+   "KR": "루키의 포격술(주력)",
+   "TW": "炮擊新手·主力"
+  }
+ },
+ {
+  "id": 122,
+  "group_id": 12,
+  "name": "Artillery Adept - Main",
+  "desc": "Your BBs, BCs, BBVs, BMs, and IXMs gain 11 FP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "BBV",
+     "BM",
+     "IXM"
+    ],
+    "stats": "Firepower",
+    "value": 11,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 123,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_paoji_2.png",
+  "available": true,
+  "names": {
+   "EN": "Artillery Adept - Main",
+   "CN": "熟练炮手·主力",
+   "JP": "熟練砲術士·主力",
+   "KR": "숙련된 포격술(주력)",
+   "TW": "熟練炮手·主力"
+  }
+ },
+ {
+  "id": 123,
+  "group_id": 12,
+  "name": "Artillery Ace - Main",
+  "desc": "Your BBs, BCs, BBVs, BMs, and IXMs gain 16 FP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "BBV",
+     "BM",
+     "IXM"
+    ],
+    "stats": "Firepower",
+    "value": 16,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_paoji_3.png",
+  "available": true,
+  "names": {
+   "EN": "Artillery Ace - Main",
+   "CN": "炮术长·主力",
+   "JP": "砲術長·主力",
+   "KR": "포격 마스터(주력)",
+   "TW": "炮術長·主力"
+  }
+ },
+ {
+  "id": 131,
+  "group_id": 13,
+  "name": "Firepower Boost - Main",
+  "desc": "Your BBs, BCs, BBVs, BMs, and IXs gain 10 FP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "BBV",
+     "BM",
+     "IX"
+    ],
+    "stats": "Firepower",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 132,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_paoji_1.png",
+  "available": true,
+  "names": {
+   "EN": "Firepower Boost - Main",
+   "CN": "炮火力量·M",
+   "JP": "火力強化・主力",
+   "KR": "포격 강화·주력",
+   "TW": "炮火力量·M"
+  }
+ },
+ {
+  "id": 132,
+  "group_id": 13,
+  "name": "Firepower Mastery - Main",
+  "desc": "Your BBs, BCs, BBVs, BMs, and IXs gain 14 FP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "BBV",
+     "BM",
+     "IX"
+    ],
+    "stats": "Firepower",
+    "value": 14,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_paoji_2.png",
+  "available": true,
+  "names": {
+   "EN": "Firepower Mastery - Main",
+   "CN": "炮火覆盖·M",
+   "JP": "火力制圧・主力",
+   "KR": "포격 제압·주력",
+   "TW": "炮火覆蓋·M"
+  }
+ },
+ {
+  "id": 141,
+  "group_id": 14,
+  "name": "Firepower Boost - Vanguard",
+  "desc": "Your CLs, CAs, CBs, and IXs gain 6 FP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB",
+     "IX"
+    ],
+    "stats": "Firepower",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 142,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_paoji_1.png",
+  "available": true,
+  "names": {
+   "EN": "Firepower Boost - Vanguard",
+   "CN": "炮火力量·V",
+   "JP": "火力強化・前衛",
+   "KR": "루키의 포격술(선봉)",
+   "TW": "炮火力量·V"
+  }
+ },
+ {
+  "id": 142,
+  "group_id": 14,
+  "name": "Firepower Mastery - Vanguard",
+  "desc": "Your CLs, CAs, CBs, and IXs gain 8 FP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB",
+     "IX"
+    ],
+    "stats": "Firepower",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_paoji_2.png",
+  "available": true,
+  "names": {
+   "EN": "Firepower Mastery - Vanguard",
+   "CN": "炮火覆盖·V",
+   "JP": "火力制圧・前衛",
+   "KR": "숙련된 포격술(선봉)",
+   "TW": "炮火覆蓋·V"
+  }
+ },
+ {
+  "id": 151,
+  "group_id": 15,
+  "name": "Azure Sea Affinity - Rookie",
+  "desc": "Your whole fleet gains 3 FP, TRP, and AVI.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "Firepower",
+    "value": 3,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Torpedo",
+    "value": 3,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Aviation",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 152,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_paoji_1.png",
+  "available": true,
+  "names": {
+   "EN": "Azure Sea Affinity - Rookie",
+   "CN": "碧海亲和性·新手",
+   "JP": "碧き海親和性・新人",
+   "KR": "푸른 바다의 친화성·신참",
+   "TW": "碧海親和性·新手"
+  }
+ },
+ {
+  "id": 152,
+  "group_id": 15,
+  "name": "Azure Sea Affinity - Ace",
+  "desc": "Your whole fleet gains 6 FP, TRP, and AVI.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "Firepower",
+    "value": 6,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Torpedo",
+    "value": 6,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Aviation",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_paoji_2.png",
+  "available": true,
+  "names": {
+   "EN": "Azure Sea Affinity - Ace",
+   "CN": "碧海亲和性·精锐",
+   "JP": "碧き海親和性・達人",
+   "KR": "푸른 바다의 친화성·달인",
+   "TW": "碧海親和性·精銳"
+  }
+ },
+ {
+  "id": 161,
+  "group_id": 16,
+  "name": "Rookie Oceanographer",
+  "desc": "Your fleet gains 6 FP and 3 EVA.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "Firepower",
+    "value": 6,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Evasion",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 162,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_paoji_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Oceanographer",
+   "CN": "海况观测·入门",
+   "JP": "海況観測・新人",
+   "KR": "해역 상황 관측·신참",
+   "TW": "海況觀測·入門"
+  }
+ },
+ {
+  "id": 162,
+  "group_id": 16,
+  "name": "Adept Oceanographer",
+  "desc": "Your fleet gains 12 FP and 5 EVA.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "Firepower",
+    "value": 12,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Evasion",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_paoji_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Oceanographer",
+   "CN": "海况观测·精锐",
+   "JP": "海況観測・達人",
+   "KR": "해역 상황 관측·달인",
+   "TW": "海況觀測·精銳"
+  }
+ },
+ {
+  "id": 201,
+  "group_id": 20,
+  "name": "Torpedo Rookie - Submarines",
+  "desc": "Your SSs and SSVs gain 10 TRP.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Torpedo",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 202,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_leiji_1.png",
+  "available": true,
+  "names": {
+   "EN": "Torpedo Rookie - Submarines",
+   "CN": "新人雷击士·潜艇",
+   "JP": "新人水雷士·潜水",
+   "KR": "루키의 뇌격술 (잠수)",
+   "TW": "新人雷擊士·潛艇"
+  }
+ },
+ {
+  "id": 202,
+  "group_id": 20,
+  "name": "Torpedo Adept - Submarines",
+  "desc": "Your SSs and SSVs gain 14 TRP.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Torpedo",
+    "value": 14,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 203,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_leiji_2.png",
+  "available": true,
+  "names": {
+   "EN": "Torpedo Adept - Submarines",
+   "CN": "熟练雷击士·潜艇",
+   "JP": "熟練水雷士·潜水",
+   "KR": "숙련된 뇌격술 (잠수)",
+   "TW": "熟練雷擊士·潛艇"
+  }
+ },
+ {
+  "id": 203,
+  "group_id": 20,
+  "name": "Torpedo Ace - Submarines",
+  "desc": "Your SSs and SSVs gain 20 TRP.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Torpedo",
+    "value": 20,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_leiji_3.png",
+  "available": true,
+  "names": {
+   "EN": "Torpedo Ace - Submarines",
+   "CN": "雷击长·潜艇",
+   "JP": "水雷長·潜水",
+   "KR": "뇌격 마스터 (잠수)",
+   "TW": "雷擊長·潛艇"
+  }
+ },
+ {
+  "id": 211,
+  "group_id": 21,
+  "name": "Torpedo Rookie - Destroyers",
+  "desc": "Your DDs gain 10 TRP.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Torpedo",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 212,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_leiji_1.png",
+  "available": true,
+  "names": {
+   "EN": "Torpedo Rookie - Destroyers",
+   "CN": "新人雷击士·驱逐",
+   "JP": "新人水雷士·駆逐",
+   "KR": "루키의 뇌격술 (구축)",
+   "TW": "新人雷擊士·驅逐"
+  }
+ },
+ {
+  "id": 212,
+  "group_id": 21,
+  "name": "Torpedo Adept - Destroyers",
+  "desc": "Your DDs gain 14 TRP.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Torpedo",
+    "value": 14,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 213,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_leiji_2.png",
+  "available": true,
+  "names": {
+   "EN": "Torpedo Adept - Destroyers",
+   "CN": "熟练雷击士·驱逐",
+   "JP": "熟練水雷士·駆逐",
+   "KR": "숙련된 뇌격술 (구축)",
+   "TW": "熟練雷擊士·驅逐"
+  }
+ },
+ {
+  "id": 213,
+  "group_id": 21,
+  "name": "Torpedo Ace - Destroyers",
+  "desc": "Your DDs gain 20 TRP.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Torpedo",
+    "value": 20,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_leiji_3.png",
+  "available": true,
+  "names": {
+   "EN": "Torpedo Ace - Destroyers",
+   "CN": "雷击长·驱逐",
+   "JP": "水雷長·駆逐",
+   "KR": "뇌격 마스터 (구축)",
+   "TW": "雷擊長·驅逐"
+  }
+ },
+ {
+  "id": 221,
+  "group_id": 22,
+  "name": "Torpedo Rookie - Cruisers",
+  "desc": "Your CLs and CAs gain 6 TRP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA"
+    ],
+    "stats": "Torpedo",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 222,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_leiji_1.png",
+  "available": true,
+  "names": {
+   "EN": "Torpedo Rookie - Cruisers",
+   "CN": "新人雷击士·巡洋",
+   "JP": "新人水雷士·巡洋",
+   "KR": "루키의 뇌격술 (순양)",
+   "TW": "新人雷擊士·巡洋"
+  }
+ },
+ {
+  "id": 222,
+  "group_id": 22,
+  "name": "Torpedo Adept - Cruisers",
+  "desc": "Your CLs and CAs gain 8 TRP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA"
+    ],
+    "stats": "Torpedo",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 223,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_leiji_2.png",
+  "available": true,
+  "names": {
+   "EN": "Torpedo Adept - Cruisers",
+   "CN": "熟练雷击士·巡洋",
+   "JP": "熟練水雷士·巡洋",
+   "KR": "숙련된 뇌격술 (순양)",
+   "TW": "熟練雷擊士·巡洋"
+  }
+ },
+ {
+  "id": 223,
+  "group_id": 22,
+  "name": "Torpedo Ace - Cruisers",
+  "desc": "Your CLs and CAs gain 12 TRP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA"
+    ],
+    "stats": "Torpedo",
+    "value": 12,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_leiji_3.png",
+  "available": true,
+  "names": {
+   "EN": "Torpedo Ace - Cruisers",
+   "CN": "雷击长·巡洋",
+   "JP": "水雷長·巡洋",
+   "KR": "뇌격 마스터 (순양)",
+   "TW": "雷擊長·巡洋"
+  }
+ },
+ {
+  "id": 301,
+  "group_id": 30,
+  "name": "Aviation Rookie - Carriers",
+  "desc": "Your CVs and CVLs gain 10 AVI.",
+  "stats": [
+   {
+    "apply": [
+     "CV",
+     "CVL"
+    ],
+    "stats": "Aviation",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 302,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_hangkong_1.png",
+  "available": true,
+  "names": {
+   "EN": "Aviation Rookie - Carriers",
+   "CN": "航空新兵·空母",
+   "JP": "ルーキーP·空母",
+   "KR": "루키의 항공지휘 (항모)",
+   "TW": "航空新兵·航母"
+  }
+ },
+ {
+  "id": 302,
+  "group_id": 30,
+  "name": "Aviation Adept - Carriers",
+  "desc": "Your CVs and CVLs gain 14 AVI.",
+  "stats": [
+   {
+    "apply": [
+     "CV",
+     "CVL"
+    ],
+    "stats": "Aviation",
+    "value": 14,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 303,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_hangkong_2.png",
+  "available": true,
+  "names": {
+   "EN": "Aviation Adept - Carriers",
+   "CN": "熟练机师·空母",
+   "JP": "ベテランP·空母",
+   "KR": "숙련된 항공지휘 (항모)",
+   "TW": "熟練機師·航母"
+  }
+ },
+ {
+  "id": 303,
+  "group_id": 30,
+  "name": "Aviation Ace - Carriers",
+  "desc": "Your CVs and CVLs gain 20 AVI.",
+  "stats": [
+   {
+    "apply": [
+     "CV",
+     "CVL"
+    ],
+    "stats": "Aviation",
+    "value": 20,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_hangkong_3.png",
+  "available": true,
+  "names": {
+   "EN": "Aviation Ace - Carriers",
+   "CN": "空中杀手·空母",
+   "JP": "エースP·空母",
+   "KR": "항공지휘 마스터 (항모)",
+   "TW": "空中殺手·航母"
+  }
+ },
+ {
+  "id": 311,
+  "group_id": 31,
+  "name": "Aviation Rookie - Special",
+  "desc": "Your BBVs gain 5 AVI.",
+  "stats": [
+   {
+    "apply": [
+     "BBV"
+    ],
+    "stats": "Aviation",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 312,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_hangkong_1.png",
+  "available": true,
+  "names": {
+   "EN": "Aviation Rookie - Special",
+   "CN": "航空新兵·特殊",
+   "JP": "ルーキーP·特殊",
+   "KR": "루키의 항공지휘 (특수)",
+   "TW": "航空新兵·特殊"
+  }
+ },
+ {
+  "id": 312,
+  "group_id": 31,
+  "name": "Aviation Adept - Special",
+  "desc": "Your BBVs gain 7 AVI.",
+  "stats": [
+   {
+    "apply": [
+     "BBV"
+    ],
+    "stats": "Aviation",
+    "value": 7,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 313,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_hangkong_2.png",
+  "available": true,
+  "names": {
+   "EN": "Aviation Adept - Special",
+   "CN": "熟练机师·特殊",
+   "JP": "ベテランP·特殊",
+   "KR": "숙련된 항공지휘 (특수)",
+   "TW": "熟練機師·特殊"
+  }
+ },
+ {
+  "id": 313,
+  "group_id": 31,
+  "name": "Aviation Ace - Special",
+  "desc": "Your BBVs gain 10 AVI.",
+  "stats": [
+   {
+    "apply": [
+     "BBV"
+    ],
+    "stats": "Aviation",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_hangkong_3.png",
+  "available": true,
+  "names": {
+   "EN": "Aviation Ace - Special",
+   "CN": "空中杀手·特殊",
+   "JP": "エースP·特殊",
+   "KR": "항공지휘 마스터 (특수)",
+   "TW": "空中殺手·特殊"
+  }
+ },
+ {
+  "id": 321,
+  "group_id": 32,
+  "name": "Azure Sky Affinity - Rookie",
+  "desc": "Your CVs and CVLs gain 7 AVI and your IXMs gain 7 FP.",
+  "stats": [
+   {
+    "apply": [
+     "CV",
+     "CVL"
+    ],
+    "stats": "Aviation",
+    "value": 7,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "IXM"
+    ],
+    "stats": "Firepower",
+    "value": 7,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 322,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_hangkong_1.png",
+  "available": true,
+  "names": {
+   "EN": "Azure Sky Affinity - Rookie",
+   "CN": "蓝天亲和性·新手",
+   "JP": "碧き空親和性・新人",
+   "KR": "푸른 하늘의 친화성·신참",
+   "TW": "藍天親和性·新手"
+  }
+ },
+ {
+  "id": 322,
+  "group_id": 32,
+  "name": "Azure Sky Affinity - Ace",
+  "desc": "Your CVs and CVLs gain 10 AVI and your IXMs gain 10 FP.",
+  "stats": [
+   {
+    "apply": [
+     "CV",
+     "CVL"
+    ],
+    "stats": "Aviation",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "IXM"
+    ],
+    "stats": "Firepower",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_hangkong_2.png",
+  "available": true,
+  "names": {
+   "EN": "Azure Sky Affinity - Ace",
+   "CN": "蓝天亲和性·精锐",
+   "JP": "碧き空親和性・達人",
+   "KR": "푸른 하늘의 친화성·달인",
+   "TW": "藍天親和性·精銳"
+  }
+ },
+ {
+  "id": 401,
+  "group_id": 40,
+  "name": "Anti-Air Rookie - Vanguard",
+  "desc": "Your Vanguard gains 8 AA.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Anti-Air",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 402,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_fangkong_1.png",
+  "available": true,
+  "names": {
+   "EN": "Anti-Air Rookie - Vanguard",
+   "CN": "对空炮手·先锋",
+   "JP": "対空砲手·前衛",
+   "KR": "루키의 대공 포격술 (선봉)",
+   "TW": "對空炮手·先鋒"
+  }
+ },
+ {
+  "id": 402,
+  "group_id": 40,
+  "name": "Anti-Air Adept - Vanguard",
+  "desc": "Your Vanguard gains 11 AA.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Anti-Air",
+    "value": 11,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 403,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_fangkong_2.png",
+  "available": true,
+  "names": {
+   "EN": "Anti-Air Adept - Vanguard",
+   "CN": "熟练对空炮手·先锋",
+   "JP": "熟練対空砲手·前衛",
+   "KR": "숙련된 대공 포격술 (선봉)",
+   "TW": "熟練對空炮手·先鋒"
+  }
+ },
+ {
+  "id": 403,
+  "group_id": 40,
+  "name": "Anti-Air Ace - Vanguard",
+  "desc": "Your Vanguard gains 16 AA.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Anti-Air",
+    "value": 16,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_fangkong_3.png",
+  "available": true,
+  "names": {
+   "EN": "Anti-Air Ace - Vanguard",
+   "CN": "敌机克星·先锋",
+   "JP": "対空砲達人·前衛",
+   "KR": "대공 포격 마스터 (선봉)",
+   "TW": "敵機剋星·先鋒"
+  }
+ },
+ {
+  "id": 411,
+  "group_id": 41,
+  "name": "Anti-Air Rookie - Main",
+  "desc": "Your Main Fleet gains 10 AA.",
+  "stats": [
+   {
+    "apply": [
+     "Main"
+    ],
+    "stats": "Anti-Air",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 412,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_fangkong_1.png",
+  "available": true,
+  "names": {
+   "EN": "Anti-Air Rookie - Main",
+   "CN": "对空炮手·主力",
+   "JP": "対空砲手·主力",
+   "KR": "루키의 대공 포격술 (주력)",
+   "TW": "對空炮手·主力"
+  }
+ },
+ {
+  "id": 412,
+  "group_id": 41,
+  "name": "Anti-Air Adept - Main",
+  "desc": "Your Main Fleet gains 14 AA.",
+  "stats": [
+   {
+    "apply": [
+     "Main"
+    ],
+    "stats": "Anti-Air",
+    "value": 14,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 413,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_fangkong_2.png",
+  "available": true,
+  "names": {
+   "EN": "Anti-Air Adept - Main",
+   "CN": "熟练对空炮手·主力",
+   "JP": "熟練対空砲手·主力",
+   "KR": "숙련된 대공 포격술 (주력)",
+   "TW": "熟練對空炮手·主力"
+  }
+ },
+ {
+  "id": 413,
+  "group_id": 41,
+  "name": "Anti-Air Ace - Main",
+  "desc": "Your Main Fleet gains 20 AA.",
+  "stats": [
+   {
+    "apply": [
+     "Main"
+    ],
+    "stats": "Anti-Air",
+    "value": 20,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_fangkong_3.png",
+  "available": true,
+  "names": {
+   "EN": "Anti-Air Ace - Main",
+   "CN": "敌机克星·主力",
+   "JP": "対空砲達人·主力",
+   "KR": "대공 포격 마스터 (주력)",
+   "TW": "敵機剋星·主力"
+  }
+ },
+ {
+  "id": 501,
+  "group_id": 50,
+  "name": "Sonar Rookie - Vanguard",
+  "desc": "Your Vanguard gains 4 ASW.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Anti-Submarine Warfare",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 502,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_fanqian_1.png",
+  "available": true,
+  "names": {
+   "EN": "Sonar Rookie - Vanguard",
+   "CN": "声纳兵·先锋",
+   "JP": "新人聴音手·前衛",
+   "KR": "루키의 청음 능력 (선봉)",
+   "TW": "聲納兵·先鋒"
+  }
+ },
+ {
+  "id": 502,
+  "group_id": 50,
+  "name": "Sonar Adept - Vanguard",
+  "desc": "Your Vanguard gains 5 ASW.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Anti-Submarine Warfare",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 503,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_fanqian_2.png",
+  "available": true,
+  "names": {
+   "EN": "Sonar Adept - Vanguard",
+   "CN": "熟练声纳兵·先锋",
+   "JP": "熟練聴音手·前衛",
+   "KR": "숙련된 청음 능력 (선봉)",
+   "TW": "熟練聲納兵·先鋒"
+  }
+ },
+ {
+  "id": 503,
+  "group_id": 50,
+  "name": "Sonar Ace - Vanguard",
+  "desc": "Your Vanguard gains 8 ASW.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Anti-Submarine Warfare",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_fanqian_3.png",
+  "available": true,
+  "names": {
+   "EN": "Sonar Ace - Vanguard",
+   "CN": "人形声纳·先锋",
+   "JP": "達人聴音手·前衛",
+   "KR": "청음 마스터 (선봉)",
+   "TW": "人形聲納·先鋒"
+  }
+ },
+ {
+  "id": 511,
+  "group_id": 51,
+  "name": "Sonar Rookie - Main",
+  "desc": "Your Main Fleet gains 3 ASW.",
+  "stats": [
+   {
+    "apply": [
+     "Main"
+    ],
+    "stats": "Anti-Submarine Warfare",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 512,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qingmu_fanqian_1.png",
+  "available": true,
+  "names": {
+   "EN": "Sonar Rookie - Main",
+   "CN": "声纳兵·主力",
+   "JP": "新人聴音手·主力",
+   "KR": "루키의 청음 능력 (주력)",
+   "TW": "聲納兵·主力"
+  }
+ },
+ {
+  "id": 512,
+  "group_id": 51,
+  "name": "Sonar Adept - Main",
+  "desc": "Your Main Fleet gains 4 ASW.",
+  "stats": [
+   {
+    "apply": [
+     "Main"
+    ],
+    "stats": "Anti-Submarine Warfare",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 513,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qingmu_fanqian_2.png",
+  "available": true,
+  "names": {
+   "EN": "Sonar Adept - Main",
+   "CN": "熟练声纳兵·主力",
+   "JP": "熟練聴音手·主力",
+   "KR": "숙련된 청음 능력 (주력)",
+   "TW": "熟練聲納兵·主力"
+  }
+ },
+ {
+  "id": 513,
+  "group_id": 51,
+  "name": "Sonar Ace - Main",
+  "desc": "Your Main Fleet gains 6 ASW.",
+  "stats": [
+   {
+    "apply": [
+     "Main"
+    ],
+    "stats": "Anti-Submarine Warfare",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qingmu_fanqian_3.png",
+  "available": true,
+  "names": {
+   "EN": "Sonar Ace - Main",
+   "CN": "人形声纳·主力",
+   "JP": "達人聴音手·主力",
+   "KR": "청음 마스터 (주력)",
+   "TW": "人形聲納·主力"
+  }
+ },
+ {
+  "id": 601,
+  "group_id": 60,
+  "name": "Loading Rookie - Submarines",
+  "desc": "Your SSs and SSVs gain 3 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Reload",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 602,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Rookie - Submarines",
+   "CN": "装填新手·潜艇",
+   "JP": "新人装填手·潜水",
+   "KR": "루키의 장전술 (잠수)",
+   "TW": "裝填新手·潛艇"
+  }
+ },
+ {
+  "id": 602,
+  "group_id": 60,
+  "name": "Loading Adept - Submarines",
+  "desc": "Your SSs and SSVs gain 4 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 603,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Adept - Submarines",
+   "CN": "熟练装填手·潜艇",
+   "JP": "熟練装填手·潜水",
+   "KR": "숙련된 장전술 (잠수)",
+   "TW": "熟練裝填手·潛艇"
+  }
+ },
+ {
+  "id": 603,
+  "group_id": 60,
+  "name": "Loading Ace - Submarines",
+  "desc": "Your SSs and SSVs gain 6 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Reload",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Ace - Submarines",
+   "CN": "无影手·潜艇",
+   "JP": "高速装填手·潜水",
+   "KR": "장전 마스터 (잠수)",
+   "TW": "無影手·潛艇"
+  }
+ },
+ {
+  "id": 611,
+  "group_id": 61,
+  "name": "Loading Rookie - Destroyers",
+  "desc": "Your DDs gain 5 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Reload",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 612,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Rookie - Destroyers",
+   "CN": "装填新手·驱逐",
+   "JP": "新人装填手·駆逐",
+   "KR": "루키의 장전술 (구축)",
+   "TW": "裝填新手·驅逐"
+  }
+ },
+ {
+  "id": 612,
+  "group_id": 61,
+  "name": "Loading Adept - Destroyers",
+  "desc": "Your DDs gain 7 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Reload",
+    "value": 7,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 613,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Adept - Destroyers",
+   "CN": "熟练装填手·驱逐",
+   "JP": "熟練装填手·駆逐",
+   "KR": "숙련된 장전술 (구축)",
+   "TW": "熟練裝填手·驅逐"
+  }
+ },
+ {
+  "id": 613,
+  "group_id": 61,
+  "name": "Loading Ace - Destroyers",
+  "desc": "Your DDs gain 10 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Reload",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Ace - Destroyers",
+   "CN": "无影手·驱逐",
+   "JP": "高速装填手·駆逐",
+   "KR": "장전 마스터 (구축)",
+   "TW": "無影手·驅逐"
+  }
+ },
+ {
+  "id": 621,
+  "group_id": 62,
+  "name": "Loading Rookie - Cruisers",
+  "desc": "Your CLs, CAs, and CBs gain 4 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 622,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Rookie - Cruisers",
+   "CN": "装填新手·巡洋",
+   "JP": "新人装填手·巡洋",
+   "KR": "루키의 장전술 (순양)",
+   "TW": "裝填新手·巡洋"
+  }
+ },
+ {
+  "id": 622,
+  "group_id": 62,
+  "name": "Loading Adept - Cruisers",
+  "desc": "Your CLs, CAs, and CBs gain 5 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Reload",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 623,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Adept - Cruisers",
+   "CN": "熟练装填手·巡洋",
+   "JP": "熟練装填手·巡洋",
+   "KR": "숙련된 장전술 (순양)",
+   "TW": "熟練裝填手·巡洋"
+  }
+ },
+ {
+  "id": 623,
+  "group_id": 62,
+  "name": "Loading Ace - Cruisers",
+  "desc": "Your CLs, CAs, and CBs gain 8 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Reload",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Ace - Cruisers",
+   "CN": "无影手·巡洋",
+   "JP": "高速装填手·巡洋",
+   "KR": "장전 마스터 (순양)",
+   "TW": "無影手·巡洋"
+  }
+ },
+ {
+  "id": 631,
+  "group_id": 63,
+  "name": "Loading Rookie - Battleships",
+  "desc": "Your BBs, BCs, and BBVs gain 3 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "BBV"
+    ],
+    "stats": "Reload",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 632,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Rookie - Battleships",
+   "CN": "装填新手·战列",
+   "JP": "新人装填手·戦艦",
+   "KR": "루키의 장전술 (전함)",
+   "TW": "裝填新手·戰列"
+  }
+ },
+ {
+  "id": 632,
+  "group_id": 63,
+  "name": "Loading Adept - Battleships",
+  "desc": "Your BBs, BCs, and BBVs gain 4 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "BBV"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 633,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Adept - Battleships",
+   "CN": "熟练装填手·战列",
+   "JP": "熟練装填手·戦艦",
+   "KR": "숙련된 장전술 (전함)",
+   "TW": "熟練裝填手·戰列"
+  }
+ },
+ {
+  "id": 633,
+  "group_id": 63,
+  "name": "Loading Ace - Battleships",
+  "desc": "Your BBs, BCs, and BBVs gain 6 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "BBV"
+    ],
+    "stats": "Reload",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Ace - Battleships",
+   "CN": "无影手·战列",
+   "JP": "高速装填手·戦艦",
+   "KR": "장전 마스터 (전함)",
+   "TW": "無影手·戰列"
+  }
+ },
+ {
+  "id": 641,
+  "group_id": 64,
+  "name": "Rookie Mechanic",
+  "desc": "Your CVs and CVLs gain 3 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CV",
+     "CVL"
+    ],
+    "stats": "Reload",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 642,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Mechanic",
+   "CN": "新手整备士",
+   "JP": "新人整備士",
+   "KR": "루키의 정비 능력",
+   "TW": "新手整備士"
+  }
+ },
+ {
+  "id": 642,
+  "group_id": 64,
+  "name": "Adept Mechanic",
+  "desc": "Your CVs and CVLs gain 4 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CV",
+     "CVL"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 643,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Mechanic",
+   "CN": "熟练技师",
+   "JP": "熟練整備士",
+   "KR": "숙련된 정비 능력",
+   "TW": "熟練技師"
+  }
+ },
+ {
+  "id": 643,
+  "group_id": 64,
+  "name": "Ace Mechanic",
+  "desc": "Your CVs and CVLs gain 6 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CV",
+     "CVL"
+    ],
+    "stats": "Reload",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Mechanic",
+   "CN": "格纳库之主",
+   "JP": "達人整備士",
+   "KR": "정비 마스터",
+   "TW": "格納庫之主"
+  }
+ },
+ {
+  "id": 651,
+  "group_id": 65,
+  "name": "Loading Rookie - Miscellaneous",
+  "desc": "Your BMs, ARs, AEs, and IXs gain 3 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "BM",
+     "AR",
+     "AE",
+     "IX"
+    ],
+    "stats": "Reload",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 652,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Rookie - Miscellaneous",
+   "CN": "装填新手·特殊",
+   "JP": "新人装填手·特殊",
+   "KR": "신참 장전수·특수",
+   "TW": "裝填新手·特殊"
+  }
+ },
+ {
+  "id": 652,
+  "group_id": 65,
+  "name": "Loading Adept - Miscellaneous",
+  "desc": "Your BMs, ARs, AEs, and IXs gain 4 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "BM",
+     "AR",
+     "AE",
+     "IX"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 653,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Adept - Miscellaneous",
+   "CN": "熟练装填手·特殊",
+   "JP": "熟練装填手·特殊",
+   "KR": "고참 장전수·특수",
+   "TW": "熟練裝填手·特殊"
+  }
+ },
+ {
+  "id": 653,
+  "group_id": 65,
+  "name": "Loading Ace - Miscellaneous",
+  "desc": "Your BMs, ARs, AEs, and IXs gain 6 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "BM",
+     "AR",
+     "AE",
+     "IX"
+    ],
+    "stats": "Reload",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Loading Ace - Miscellaneous",
+   "CN": "无影手·特殊",
+   "JP": "達人装填手·特殊",
+   "KR": "달인 장전수·특수",
+   "TW": "無影手·特殊"
+  }
+ },
+ {
+  "id": 701,
+  "group_id": 70,
+  "name": "Rookie Engineer - Submarines",
+  "desc": "Your SSs and SSVs gain 25 HP.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Health",
+    "value": 25,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 702,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_naijiu_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Engineer - Submarines",
+   "CN": "轮机手·潜艇",
+   "JP": "新人機関士·潜水",
+   "KR": "기관사 루키 (잠수)",
+   "TW": "輪機手·潛艇"
+  }
+ },
+ {
+  "id": 702,
+  "group_id": 70,
+  "name": "Adept Engineer - Submarines",
+  "desc": "Your SSs and SSVs gain 35 HP.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Health",
+    "value": 35,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 703,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_naijiu_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Engineer - Submarines",
+   "CN": "熟练轮机手·潜艇",
+   "JP": "熟練機関士·潜水",
+   "KR": "숙련된 기관사 (잠수)",
+   "TW": "熟練輪機手·潛艇"
+  }
+ },
+ {
+  "id": 703,
+  "group_id": 70,
+  "name": "Ace Engineer - Submarines",
+  "desc": "Your SSs and SSVs gain 50 HP.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Health",
+    "value": 50,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_naijiu_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Engineer - Submarines",
+   "CN": "轮机长·潜艇",
+   "JP": "機関長·潜水",
+   "KR": "기관장 (잠수)",
+   "TW": "輪機長·潛艇"
+  }
+ },
+ {
+  "id": 711,
+  "group_id": 71,
+  "name": "Rookie Engineer - Destroyers",
+  "desc": "Your DDs gain 30 HP.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Health",
+    "value": 30,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 712,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_naijiu_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Engineer - Destroyers",
+   "CN": "轮机手·驱逐",
+   "JP": "新人機関士·駆逐",
+   "KR": "기관사 루키 (구축)",
+   "TW": "輪機手·驅逐"
+  }
+ },
+ {
+  "id": 712,
+  "group_id": 71,
+  "name": "Adept Engineer - Destroyers",
+  "desc": "Your DDs gain 42 HP.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Health",
+    "value": 42,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 713,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_naijiu_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Engineer - Destroyers",
+   "CN": "熟练轮机手·驱逐",
+   "JP": "熟練機関士·駆逐",
+   "KR": "숙련된 기관사 (구축)",
+   "TW": "熟練輪機手·驅逐"
+  }
+ },
+ {
+  "id": 713,
+  "group_id": 71,
+  "name": "Ace Engineer - Destroyers",
+  "desc": "Your DDs gain 60 HP.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Health",
+    "value": 60,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_naijiu_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Engineer - Destroyers",
+   "CN": "轮机长·驱逐",
+   "JP": "機関長·駆逐",
+   "KR": "기관장 (구축)",
+   "TW": "輪機長·驅逐"
+  }
+ },
+ {
+  "id": 721,
+  "group_id": 72,
+  "name": "Rookie Engineer - Cruisers",
+  "desc": "Your CLs, CAs, and CBs gain 50 HP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Health",
+    "value": 50,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 722,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_naijiu_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Engineer - Cruisers",
+   "CN": "轮机手·巡洋",
+   "JP": "新人機関士·巡洋",
+   "KR": "기관사 루키 (순양)",
+   "TW": "輪機手·巡洋"
+  }
+ },
+ {
+  "id": 722,
+  "group_id": 72,
+  "name": "Adept Engineer - Cruisers",
+  "desc": "Your CLs, CAs, and CBs gain 70 HP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Health",
+    "value": 70,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 723,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_naijiu_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Engineer - Cruisers",
+   "CN": "熟练轮机手·巡洋",
+   "JP": "熟練機関士·巡洋",
+   "KR": "숙련된 기관사 (순양)",
+   "TW": "熟練輪機手·巡洋"
+  }
+ },
+ {
+  "id": 723,
+  "group_id": 72,
+  "name": "Ace Engineer - Cruisers",
+  "desc": "Your CLs, CAs, and CBs gain 100 HP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Health",
+    "value": 100,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_naijiu_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Engineer - Cruisers",
+   "CN": "轮机长·巡洋",
+   "JP": "機関長·巡洋",
+   "KR": "기관장 (순양)",
+   "TW": "輪機長·巡洋"
+  }
+ },
+ {
+  "id": 731,
+  "group_id": 73,
+  "name": "Rookie Engineer - Battleships",
+  "desc": "Your BBs, BCs, and BBVs gain 75 HP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "BBV"
+    ],
+    "stats": "Health",
+    "value": 75,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 732,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_naijiu_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Engineer - Battleships",
+   "CN": "轮机手·战列",
+   "JP": "新人機関士·戦艦",
+   "KR": "기관사 루키 (전함)",
+   "TW": "輪機手·戰列"
+  }
+ },
+ {
+  "id": 732,
+  "group_id": 73,
+  "name": "Adept Engineer - Battleships",
+  "desc": "Your BBs, BCs, and BBVs gain 105 HP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "BBV"
+    ],
+    "stats": "Health",
+    "value": 105,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 733,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_naijiu_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Engineer - Battleships",
+   "CN": "熟练轮机手·战列",
+   "JP": "熟練機関士·戦艦",
+   "KR": "숙련된 기관사 (전함)",
+   "TW": "熟練輪機手·戰列"
+  }
+ },
+ {
+  "id": 733,
+  "group_id": 73,
+  "name": "Ace Engineer - Battleships",
+  "desc": "Your BBs, BCs, and BBVs gain 150 HP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "BBV"
+    ],
+    "stats": "Health",
+    "value": 150,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_naijiu_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Engineer - Battleships",
+   "CN": "轮机长·战列",
+   "JP": "機関長·戦艦",
+   "KR": "기관장 (전함)",
+   "TW": "輪機長·戰列"
+  }
+ },
+ {
+  "id": 741,
+  "group_id": 74,
+  "name": "Rookie Engineer - Carriers",
+  "desc": "Your CVs and CVLs gain 50 HP.",
+  "stats": [
+   {
+    "apply": [
+     "CV",
+     "CVL"
+    ],
+    "stats": "Health",
+    "value": 50,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 742,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_naijiu_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Engineer - Carriers",
+   "CN": "轮机手·空母",
+   "JP": "新人機関士·空母",
+   "KR": "기관사 루키 (항모)",
+   "TW": "輪機手·航母"
+  }
+ },
+ {
+  "id": 742,
+  "group_id": 74,
+  "name": "Adept Engineer - Carriers",
+  "desc": "Your CVs and CVLs gain 70 HP.",
+  "stats": [
+   {
+    "apply": [
+     "CV",
+     "CVL"
+    ],
+    "stats": "Health",
+    "value": 70,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 743,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_naijiu_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Engineer - Carriers",
+   "CN": "熟练轮机手·空母",
+   "JP": "熟練機関士·空母",
+   "KR": "숙련된 기관사 (항모)",
+   "TW": "熟練輪機手·航母"
+  }
+ },
+ {
+  "id": 743,
+  "group_id": 74,
+  "name": "Ace Engineer - Carriers",
+  "desc": "Your CVs and CVLs gain 100 HP.",
+  "stats": [
+   {
+    "apply": [
+     "CV",
+     "CVL"
+    ],
+    "stats": "Health",
+    "value": 100,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_naijiu_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Engineer - Carriers",
+   "CN": "轮机长·空母",
+   "JP": "機関長·空母",
+   "KR": "기관장 (항모)",
+   "TW": "輪機長·航母"
+  }
+ },
+ {
+  "id": 751,
+  "group_id": 75,
+  "name": "Rookie Engineer - Miscellaneous",
+  "desc": "Your BMs, ARs, AEs, and IXs gain 40 HP.",
+  "stats": [
+   {
+    "apply": [
+     "BM",
+     "AR",
+     "AE",
+     "IX"
+    ],
+    "stats": "Health",
+    "value": 40,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 752,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_naijiu_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Engineer - Miscellaneous",
+   "CN": "轮机手·特殊",
+   "JP": "新人機関士·特殊",
+   "KR": "신참 기관사·특수",
+   "TW": "輪機手·特殊"
+  }
+ },
+ {
+  "id": 752,
+  "group_id": 75,
+  "name": "Adept Engineer - Miscellaneous",
+  "desc": "Your BMs, ARs, AEs, and IXs gain 56 HP.",
+  "stats": [
+   {
+    "apply": [
+     "BM",
+     "AR",
+     "AE",
+     "IX"
+    ],
+    "stats": "Health",
+    "value": 56,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 753,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_naijiu_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Engineer - Miscellaneous",
+   "CN": "熟练轮机手·特殊",
+   "JP": "熟練機関士·特殊",
+   "KR": "고참 기관사·특수",
+   "TW": "熟練輪機手·特殊"
+  }
+ },
+ {
+  "id": 753,
+  "group_id": 75,
+  "name": "Ace Engineer - Miscellaneous",
+  "desc": "Your BMs, ARs, AEs, and IXs gain 80 HP.",
+  "stats": [
+   {
+    "apply": [
+     "BM",
+     "AR",
+     "AE",
+     "IX"
+    ],
+    "stats": "Health",
+    "value": 80,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_naijiu_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Engineer - Miscellaneous",
+   "CN": "轮机长·特殊",
+   "JP": "機関長·特殊",
+   "KR": "달인 기관사·특수",
+   "TW": "輪機長·特殊"
+  }
+ },
+ {
+  "id": 761,
+  "group_id": 76,
+  "name": "Rookie Engineer - Small Ships",
+  "desc": "Your SSs, SSVs, DDs, and IXs gain 30 HP.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV",
+     "DD",
+     "IX"
+    ],
+    "stats": "Health",
+    "value": 30,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 762,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_naijiu_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Engineer - Small Ships",
+   "CN": "轮机手·小型舰",
+   "JP": "新人機関士・小型",
+   "KR": "기관사 루키(소형)",
+   "TW": "輪機手·小型艦"
+  }
+ },
+ {
+  "id": 762,
+  "group_id": 76,
+  "name": "Adept Engineer - Small Ships",
+  "desc": "Your SSs, SSVs, DDs, and IXs gain 42 HP.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV",
+     "DD",
+     "IX"
+    ],
+    "stats": "Health",
+    "value": 42,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 763,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_naijiu_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Engineer - Small Ships",
+   "CN": "熟练轮机手·小型舰",
+   "JP": "熟練機関士・小型",
+   "KR": "숙련된 기관사(소형)",
+   "TW": "熟練輪機手·小型艦"
+  }
+ },
+ {
+  "id": 763,
+  "group_id": 76,
+  "name": "Ace Engineer - Small Ships",
+  "desc": "Your SSs, SSVs, DDs, and IXs gain 60 HP.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV",
+     "DD",
+     "IX"
+    ],
+    "stats": "Health",
+    "value": 60,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_naijiu_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Engineer - Small Ships",
+   "CN": "轮机长·小型舰",
+   "JP": "機関長・小型",
+   "KR": "기관장(소형)",
+   "TW": "輪機長·小型艦"
+  }
+ },
+ {
+  "id": 771,
+  "group_id": 77,
+  "name": "Rookie Engineer - Vanguard",
+  "desc": "Your Vanguard gains 30 HP.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Health",
+    "value": 30,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 772,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_naijiu_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Engineer - Vanguard",
+   "CN": "轮机手·先锋",
+   "JP": "新人機関士・前衛",
+   "KR": "신참 기관사·선봉",
+   "TW": "輪機手·先鋒"
+  }
+ },
+ {
+  "id": 772,
+  "group_id": 77,
+  "name": "Adept Engineer - Vanguard",
+  "desc": "Your Vanguard gains 42 HP.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Health",
+    "value": 42,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 773,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_naijiu_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Engineer - Vanguard",
+   "CN": "熟练轮机手·先锋",
+   "JP": "熟練機関士・前衛",
+   "KR": "고참 기관사·선봉",
+   "TW": "熟練輪機手·先鋒"
+  }
+ },
+ {
+  "id": 773,
+  "group_id": 77,
+  "name": "Ace Engineer - Vanguard",
+  "desc": "Your Vanguard gains 60 HP.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Health",
+    "value": 60,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_naijiu_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Engineer - Vanguard",
+   "CN": "轮机长·先锋",
+   "JP": "機関長・前衛",
+   "KR": "기관장·선봉",
+   "TW": "輪機長·先鋒"
+  }
+ },
+ {
+  "id": 801,
+  "group_id": 80,
+  "name": "Rookie Lookout - Submarines",
+  "desc": "Your SSs and SSVs gain 2 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Accuracy",
+    "value": 2,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 802,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Lookout - Submarines",
+   "CN": "新手观测士·潜艇",
+   "JP": "新人見張員·潜水",
+   "KR": "견시원 루키 (잠수)",
+   "TW": "新手觀測士·潛艇"
+  }
+ },
+ {
+  "id": 802,
+  "group_id": 80,
+  "name": "Adept Lookout - Submarines",
+  "desc": "Your SSs and SSVs gain 3 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Accuracy",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 803,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Lookout - Submarines",
+   "CN": "熟练观测士·潜艇",
+   "JP": "熟練見張員·潜水",
+   "KR": "숙련된 견시원 (잠수)",
+   "TW": "熟練觀測士·潛艇"
+  }
+ },
+ {
+  "id": 803,
+  "group_id": 80,
+  "name": "Ace Lookout - Submarines",
+  "desc": "Your SSs and SSVs gain 5 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Accuracy",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Lookout - Submarines",
+   "CN": "鹰眼·潜艇",
+   "JP": "達人見張員·潜水",
+   "KR": "매의 눈을 가진 견시원 (잠수)",
+   "TW": "鷹眼·潛艇"
+  }
+ },
+ {
+  "id": 811,
+  "group_id": 81,
+  "name": "Rookie Lookout - Vanguard",
+  "desc": "Your Vanguard gains 3 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Accuracy",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 812,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Lookout - Vanguard",
+   "CN": "新手观测士·先锋",
+   "JP": "新人見張員·前衛",
+   "KR": "견시원 루키 (선봉)",
+   "TW": "新手觀測士·先鋒"
+  }
+ },
+ {
+  "id": 812,
+  "group_id": 81,
+  "name": "Adept Lookout - Vanguard",
+  "desc": "Your Vanguard gains 4 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Accuracy",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 813,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Lookout - Vanguard",
+   "CN": "熟练观测士·先锋",
+   "JP": "熟練見張員·前衛",
+   "KR": "숙련된 견시원 (선봉)",
+   "TW": "熟練觀測士·先鋒"
+  }
+ },
+ {
+  "id": 813,
+  "group_id": 81,
+  "name": "Ace Lookout - Vanguard",
+  "desc": "Your Vanguard gains 6 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Vanguard"
+    ],
+    "stats": "Accuracy",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Lookout - Vanguard",
+   "CN": "鹰眼·先锋",
+   "JP": "達人見張員·前衛",
+   "KR": "매의 눈을 가진 견시원 (선봉)",
+   "TW": "鷹眼·先鋒"
+  }
+ },
+ {
+  "id": 821,
+  "group_id": 82,
+  "name": "Rookie Lookout - Main",
+  "desc": "Your Main Fleet gains 1 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Main"
+    ],
+    "stats": "Accuracy",
+    "value": 1,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 822,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Lookout - Main",
+   "CN": "新手观测士·主力",
+   "JP": "新人見張員·主力",
+   "KR": "견시원 루키 (주력)",
+   "TW": "新手觀測士·主力"
+  }
+ },
+ {
+  "id": 822,
+  "group_id": 82,
+  "name": "Adept Lookout - Main",
+  "desc": "Your Main Fleet gains 2 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Main"
+    ],
+    "stats": "Accuracy",
+    "value": 2,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 823,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Lookout - Main",
+   "CN": "熟练观测士·主力",
+   "JP": "熟練見張員·主力",
+   "KR": "숙련된 견시원 (주력)",
+   "TW": "熟練觀測士·主力"
+  }
+ },
+ {
+  "id": 823,
+  "group_id": 82,
+  "name": "Ace Lookout - Main",
+  "desc": "Your Main Fleet gains 3 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Main"
+    ],
+    "stats": "Accuracy",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Lookout - Main",
+   "CN": "鹰眼·主力",
+   "JP": "達人見張員·主力",
+   "KR": "매의 눈을 가진 견시원 (주력)",
+   "TW": "鷹眼·主力"
+  }
+ },
+ {
+  "id": 831,
+  "group_id": 83,
+  "name": "Tempesta Lookout - Rookie",
+  "desc": "Your whole fleet gains 1 ACC.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "ACC",
+    "value": 1,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 832,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Tempesta Lookout - Rookie",
+   "CN": "飓风观测士·新手",
+   "JP": "テンペスタ見張員・新人",
+   "KR": "템페스타 감시원·신참",
+   "TW": "颶風觀測士·新手"
+  }
+ },
+ {
+  "id": 832,
+  "group_id": 83,
+  "name": "Tempesta Lookout - Adept",
+  "desc": "Your whole fleet gains 2 ACC.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "ACC",
+    "value": 2,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 833,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Tempesta Lookout - Adept",
+   "CN": "飓风观测士·熟练",
+   "JP": "テンペスタ見張員・熟練",
+   "KR": "템페스타 감시원·숙련",
+   "TW": "颶風觀測士·熟練"
+  }
+ },
+ {
+  "id": 833,
+  "group_id": 83,
+  "name": "Tempesta's Eyes",
+  "desc": "Your whole fleet gains 3 ACC.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "ACC",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/teshu_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Tempesta's Eyes",
+   "CN": "飓风之眼",
+   "JP": "テンペスタ・アイ",
+   "KR": "템페스타 아이",
+   "TW": "颶風之眼"
+  }
+ },
+ {
+  "id": 901,
+  "group_id": 90,
+  "name": "Rookie Helmsman - Small Ships",
+  "desc": "Your SSs, SSVs, DDs, and IXs gain 5 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV",
+     "DD",
+     "IX"
+    ],
+    "stats": "Evasion",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 902,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Helmsman - Small Ships",
+   "CN": "操舵手·小型舰",
+   "JP": "操舵手·小型艦",
+   "KR": "조타수 루키(소형)",
+   "TW": "操舵手·小型艦"
+  }
+ },
+ {
+  "id": 902,
+  "group_id": 90,
+  "name": "Adept Helmsman - Small Ships",
+  "desc": "Your SSs, SSVs, DDs, and IXs gain 7 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV",
+     "DD",
+     "IX"
+    ],
+    "stats": "Evasion",
+    "value": 7,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 903,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Helmsman - Small Ships",
+   "CN": "熟练舵手·小型舰",
+   "JP": "熟練操舵手·小型艦",
+   "KR": "숙련된 조타수(소형)",
+   "TW": "熟練舵手·小型艦"
+  }
+ },
+ {
+  "id": 903,
+  "group_id": 90,
+  "name": "Ace Helmsman - Small Ships",
+  "desc": "Your SSs, SSVs, DDs, and IXs gain 10 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV",
+     "DD",
+     "IX"
+    ],
+    "stats": "Evasion",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Helmsman - Small Ships",
+   "CN": "航海长·小型舰",
+   "JP": "航海長·小型艦",
+   "KR": "항해사(소형)",
+   "TW": "航海長·小型艦"
+  }
+ },
+ {
+  "id": 911,
+  "group_id": 91,
+  "name": "Rookie Helmsman - Medium Ships",
+  "desc": "Your CLs, CAs, CVLs, BMs, ARs, and AEs gain 3 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CVL",
+     "BM",
+     "AR",
+     "AE"
+    ],
+    "stats": "Evasion",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 912,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Helmsman - Medium Ships",
+   "CN": "操舵手·中型舰",
+   "JP": "操舵手·中型艦",
+   "KR": "조타수 루키 (중형함)",
+   "TW": "操舵手·中型艦"
+  }
+ },
+ {
+  "id": 912,
+  "group_id": 91,
+  "name": "Adept Helmsman - Medium Ships",
+  "desc": "Your CLs, CAs, CVLs, BMs, ARs, and AEs gain 4 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CVL",
+     "BM",
+     "AR",
+     "AE"
+    ],
+    "stats": "Evasion",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 913,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Helmsman - Medium Ships",
+   "CN": "熟练舵手·中型舰",
+   "JP": "熟練操舵手·中型艦",
+   "KR": "숙련된 조타수 (중형함)",
+   "TW": "熟練舵手·中型艦"
+  }
+ },
+ {
+  "id": 913,
+  "group_id": 91,
+  "name": "Ace Helmsman - Medium Ships",
+  "desc": "Your CLs, CAs, CVLs, BMs, ARs, and AEs gain 6 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CVL",
+     "BM",
+     "AR",
+     "AE"
+    ],
+    "stats": "Evasion",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Helmsman - Medium Ships",
+   "CN": "航海长·中型舰",
+   "JP": "航海長·中型艦",
+   "KR": "항해사 (중형함)",
+   "TW": "航海長·中型艦"
+  }
+ },
+ {
+  "id": 921,
+  "group_id": 92,
+  "name": "Rookie Helmsman - Large Ships",
+  "desc": "Your BBs, BCs, CVs, BBVs, and CBs gain 1 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "CV",
+     "BBV",
+     "CB"
+    ],
+    "stats": "Evasion",
+    "value": 1,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 922,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Helmsman - Large Ships",
+   "CN": "操舵手·大型舰",
+   "JP": "操舵手·大型艦",
+   "KR": "조타수 루키 (대형함)",
+   "TW": "操舵手·大型艦"
+  }
+ },
+ {
+  "id": 922,
+  "group_id": 92,
+  "name": "Adept Helmsman - Large Ships",
+  "desc": "Your BBs, BCs, CVs, BBVs, and CBs gain 2 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "CV",
+     "BBV",
+     "CB"
+    ],
+    "stats": "Evasion",
+    "value": 2,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 923,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Helmsman - Large Ships",
+   "CN": "熟练舵手·大型舰",
+   "JP": "熟練操舵手·大型艦",
+   "KR": "숙련된 조타수 (대형함)",
+   "TW": "熟練舵手·大型艦"
+  }
+ },
+ {
+  "id": 923,
+  "group_id": 92,
+  "name": "Ace Helmsman - Large Ships",
+  "desc": "Your BBs, BCs, CVs, BBVs, and CBs gain 3 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "CV",
+     "BBV",
+     "CB"
+    ],
+    "stats": "Evasion",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Helmsman - Large Ships",
+   "CN": "航海长·大型舰",
+   "JP": "航海長·大型艦",
+   "KR": "항해사 (대형함)",
+   "TW": "航海長·大型艦"
+  }
+ },
+ {
+  "id": 931,
+  "group_id": 93,
+  "name": "Rookie Helmsman - Vanguard",
+  "desc": "Your Vanguard gains 4 EVA.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "<Vanguard>EVA",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 932,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Helmsman - Vanguard",
+   "CN": "操舵手·先锋",
+   "JP": "操舵手・前衛",
+   "KR": "조타수·선봉",
+   "TW": "操舵手·先鋒"
+  }
+ },
+ {
+  "id": 932,
+  "group_id": 93,
+  "name": "Adept Helmsman - Vanguard",
+  "desc": "Your Vanguard gains 6 EVA.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "<Vanguard>EVA",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 933,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Adept Helmsman - Vanguard",
+   "CN": "熟练舵手·先锋",
+   "JP": "熟練操舵手・前衛",
+   "KR": "고참 조타수·선봉",
+   "TW": "熟練舵手·先鋒"
+  }
+ },
+ {
+  "id": 933,
+  "group_id": 93,
+  "name": "Ace Helmsman - Vanguard",
+  "desc": "Your Vanguard gains 8 EVA.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "<Vanguard>EVA",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Helmsman - Vanguard",
+   "CN": "航海长·先锋",
+   "JP": "航海長・前衛",
+   "KR": "항해장·선봉",
+   "TW": "航海長·先鋒"
+  }
+ },
+ {
+  "id": 2001,
+  "group_id": 200,
+  "name": "Rookie Officer - Destroyers",
+  "desc": "Your DDs gain 8 TRP and 4 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Torpedo",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2002,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Destroyers",
+   "CN": "新晋指挥官·驱逐",
+   "JP": "新人参謀·駆逐",
+   "KR": "루키의 참모 능력 (구축)",
+   "TW": "新晉指揮官·驅逐"
+  }
+ },
+ {
+  "id": 2002,
+  "group_id": 200,
+  "name": "Elite Officer - Destroyers",
+  "desc": "Your DDs gain 11 TRP and 5 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Torpedo",
+    "value": 11,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Reload",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2003,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Destroyers",
+   "CN": "精锐指挥官·驱逐",
+   "JP": "熟練参謀·駆逐",
+   "KR": "숙련된 참모 능력 (구축)",
+   "TW": "精銳指揮官·驅逐"
+  }
+ },
+ {
+  "id": 2003,
+  "group_id": 200,
+  "name": "Chief of Staff - Destroyers",
+  "desc": "Your DDs gain 16 TRP and 8 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Torpedo",
+    "value": 16,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "DD"
+    ],
+    "stats": "Reload",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/quzhu_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Destroyers",
+   "CN": "海上先锋",
+   "JP": "歴戦参謀·駆逐",
+   "KR": "참모 마스터 (구축)",
+   "TW": "海上先鋒"
+  }
+ },
+ {
+  "id": 2011,
+  "group_id": 201,
+  "name": "Rookie Officer - Cruisers",
+  "desc": "Your CLs and CAs gain 5 FP and 5 TRP and your CBs gain 5 FP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Firepower",
+    "value": 5,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CL",
+     "CA"
+    ],
+    "stats": "Torpedo",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2012,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Cruisers",
+   "CN": "新晋指挥官·巡洋",
+   "JP": "新人参謀·巡洋",
+   "KR": "루키의 참모 능력 (순양)",
+   "TW": "新晉指揮官·巡洋"
+  }
+ },
+ {
+  "id": 2012,
+  "group_id": 201,
+  "name": "Elite Officer - Cruisers",
+  "desc": "Your CLs and CAs gain 7 FP and 7 TRP and your CBs gain 7 FP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Firepower",
+    "value": 7,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CL",
+     "CA"
+    ],
+    "stats": "Torpedo",
+    "value": 7,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2013,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Cruisers",
+   "CN": "精锐指挥官·巡洋",
+   "JP": "熟練参謀·巡洋",
+   "KR": "숙련된 참모 능력 (순양)",
+   "TW": "精銳指揮官·巡洋"
+  }
+ },
+ {
+  "id": 2013,
+  "group_id": 201,
+  "name": "Chief of Staff - Cruisers",
+  "desc": "Your CLs and CAs gain 10 FP and 10 TRP and your CBs gain 10 FP.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Firepower",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CL",
+     "CA"
+    ],
+    "stats": "Torpedo",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/xunyang_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Cruisers",
+   "CN": "中坚力量",
+   "JP": "歴戦参謀·巡洋",
+   "KR": "참모 마스터 (순양)",
+   "TW": "中堅力量"
+  }
+ },
+ {
+  "id": 2021,
+  "group_id": 202,
+  "name": "Rookie Officer - Battleships",
+  "desc": "Your BBs and BCs gain 50 HP and 8 FP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC"
+    ],
+    "stats": "Health",
+    "value": 50,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "BB",
+     "BC"
+    ],
+    "stats": "Firepower",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2022,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Battleships",
+   "CN": "新晋指挥官·战列",
+   "JP": "新人参謀·戦艦",
+   "KR": "루키의 참모 능력 (전함)",
+   "TW": "新晉指揮官·戰列"
+  }
+ },
+ {
+  "id": 2022,
+  "group_id": 202,
+  "name": "Elite Officer - Battleships",
+  "desc": "Your BBs and BCs gain 70 HP and 11 FP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC"
+    ],
+    "stats": "Health",
+    "value": 70,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "BB",
+     "BC"
+    ],
+    "stats": "Firepower",
+    "value": 11,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2023,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Battleships",
+   "CN": "精锐指挥官·战列",
+   "JP": "熟練参謀·戦艦",
+   "KR": "숙련된 참모 능력 (전함)",
+   "TW": "精銳指揮官·戰列"
+  }
+ },
+ {
+  "id": 2023,
+  "group_id": 202,
+  "name": "Chief of Staff - Battleships",
+  "desc": "Your BBs and BCs gain 100 HP and 16 FP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC"
+    ],
+    "stats": "Health",
+    "value": 100,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "BB",
+     "BC"
+    ],
+    "stats": "Firepower",
+    "value": 16,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/zhanlie_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Battleships",
+   "CN": "钢铁巨兽",
+   "JP": "歴戦参謀·戦艦",
+   "KR": "참모 마스터 (전함)",
+   "TW": "鋼鐵巨獸"
+  }
+ },
+ {
+  "id": 2031,
+  "group_id": 203,
+  "name": "Rookie Officer - Carriers",
+  "desc": "Your CVs gain 10 AVI and 3 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CV"
+    ],
+    "stats": "Aviation",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CV"
+    ],
+    "stats": "Reload",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2032,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Carriers",
+   "CN": "新晋指挥官·空母",
+   "JP": "新人参謀·空母",
+   "KR": "루키의 참모 능력 (항모)",
+   "TW": "新晉指揮官·航母"
+  }
+ },
+ {
+  "id": 2032,
+  "group_id": 203,
+  "name": "Elite Officer - Carriers",
+  "desc": "Your CVs gain 14 AVI and 4 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CV"
+    ],
+    "stats": "Aviation",
+    "value": 14,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CV"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2033,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Carriers",
+   "CN": "精锐指挥官·空母",
+   "JP": "熟練参謀·空母",
+   "KR": "숙련된 참모 능력 (항모)",
+   "TW": "精銳指揮官·航母"
+  }
+ },
+ {
+  "id": 2033,
+  "group_id": 203,
+  "name": "Chief of Staff - Carriers",
+  "desc": "Your CVs gain 20 AVI and 6 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CV"
+    ],
+    "stats": "Aviation",
+    "value": 20,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CV"
+    ],
+    "stats": "Reload",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/hangmu_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Carriers",
+   "CN": "苍穹猎手",
+   "JP": "歴戦参謀·空母",
+   "KR": "참모 마스터 (항모)",
+   "TW": "蒼穹獵手"
+  }
+ },
+ {
+  "id": 2041,
+  "group_id": 204,
+  "name": "Rookie Officer - Submarines",
+  "desc": "Your SSs and SSVs gain 10 TRP and 3 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Torpedo",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Reload",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2042,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_one_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Submarines",
+   "CN": "新晋指挥官·潜艇",
+   "JP": "新人参謀·潜水",
+   "KR": "루키의 참모 능력 (잠수)",
+   "TW": "新晉指揮官·潛艇"
+  }
+ },
+ {
+  "id": 2042,
+  "group_id": 204,
+  "name": "Elite Officer - Submarines",
+  "desc": "Your SSs and SSVs gain 14 TRP and 4 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Torpedo",
+    "value": 14,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2043,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_one_2.png",
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Submarines",
+   "CN": "精锐指挥官·潜艇",
+   "JP": "熟練参謀·潜水",
+   "KR": "숙련된 참모 능력 (잠수)",
+   "TW": "精銳指揮官·潛艇"
+  }
+ },
+ {
+  "id": 2043,
+  "group_id": 204,
+  "name": "Chief of Staff - Submarines",
+  "desc": "Your SSs and SSVs gain 20 TRP and 6 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Torpedo",
+    "value": 20,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Reload",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/qianting_one_3.png",
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Submarines",
+   "CN": "沉默杀手",
+   "JP": "歴戦参謀·潜水",
+   "KR": "참모 마스터 (잠수)",
+   "TW": "沉默殺手"
+  }
+ },
+ {
+  "id": 2111,
+  "group_id": 211,
+  "name": "Rookie Officer - Union",
+  "desc": "Your Eagle Union ships gain 8 AA, 8 AVI, and 3 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "Eagle Union"
+    ],
+    "stats": "Anti-Air",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Eagle Union"
+    ],
+    "stats": "Aviation",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Eagle Union"
+    ],
+    "stats": "Reload",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2112,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/baiying_two_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Union",
+   "CN": "新晋指挥官·白鹰",
+   "JP": "新人参謀·ユニオン",
+   "KR": "루키의 참모 능력 (USS)",
+   "TW": "新晉指揮官·白鷹"
+  }
+ },
+ {
+  "id": 2112,
+  "group_id": 211,
+  "name": "Elite Officer - Union",
+  "desc": "Your Eagle Union ships gain 11 AA, 11 AVI, and 4 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "Eagle Union"
+    ],
+    "stats": "Anti-Air",
+    "value": 11,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Eagle Union"
+    ],
+    "stats": "Aviation",
+    "value": 11,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Eagle Union"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2113,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/baiying_two_2.png",
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Union",
+   "CN": "精锐指挥官·白鹰",
+   "JP": "熟練参謀·ユニオン",
+   "KR": "숙련된 참모 능력 (USS)",
+   "TW": "精銳指揮官·白鷹"
+  }
+ },
+ {
+  "id": 2113,
+  "group_id": 211,
+  "name": "Chief of Staff - Union",
+  "desc": "Your Eagle Union ships gain 16 AA, 16 AVI, and 6 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "Eagle Union"
+    ],
+    "stats": "Anti-Air",
+    "value": 16,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Eagle Union"
+    ],
+    "stats": "Aviation",
+    "value": 16,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Eagle Union"
+    ],
+    "stats": "Reload",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/baiying_two_3.png",
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Union",
+   "CN": "王牌指挥官·白鹰",
+   "JP": "歴戦参謀·ユニオン",
+   "KR": "참모 마스터 (USS)",
+   "TW": "王牌指揮官·白鷹"
+  }
+ },
+ {
+  "id": 2121,
+  "group_id": 212,
+  "name": "Rookie Officer - Royal",
+  "desc": "Your Royal Navy ships gain 7 FP, 8 AA, and 1 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "Royal Navy"
+    ],
+    "stats": "Firepower",
+    "value": 7,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Royal Navy"
+    ],
+    "stats": "Anti-Air",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Royal Navy"
+    ],
+    "stats": "Evasion",
+    "value": 1,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2122,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/huangjia_two_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Royal",
+   "CN": "新晋指挥官·皇家",
+   "JP": "新人参謀·ロイヤル",
+   "KR": "루키의 참모 능력 (HMS)",
+   "TW": "新晉指揮官·皇家"
+  }
+ },
+ {
+  "id": 2122,
+  "group_id": 212,
+  "name": "Elite Officer - Royal",
+  "desc": "Your Royal Navy ships gain 10 FP, 11 AA, and 2 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "Royal Navy"
+    ],
+    "stats": "Firepower",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Royal Navy"
+    ],
+    "stats": "Anti-Air",
+    "value": 11,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Royal Navy"
+    ],
+    "stats": "Evasion",
+    "value": 2,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2123,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/huangjia_two_2.png",
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Royal",
+   "CN": "精锐指挥官·皇家",
+   "JP": "熟練参謀·ロイヤル",
+   "KR": "숙련된 참모 능력 (HMS)",
+   "TW": "精銳指揮官·皇家"
+  }
+ },
+ {
+  "id": 2123,
+  "group_id": 212,
+  "name": "Chief of Staff - Royal",
+  "desc": "Your Royal Navy ships gain 14 FP, 16 AA, and 3 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "Royal Navy"
+    ],
+    "stats": "Firepower",
+    "value": 14,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Royal Navy"
+    ],
+    "stats": "Anti-Air",
+    "value": 16,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Royal Navy"
+    ],
+    "stats": "Evasion",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/huangjia_two_3.png",
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Royal",
+   "CN": "王牌指挥官·皇家",
+   "JP": "歴戦参謀·ロイヤル",
+   "KR": "참모 마스터 (HMS)",
+   "TW": "王牌指揮官·皇家"
+  }
+ },
+ {
+  "id": 2131,
+  "group_id": 213,
+  "name": "Rookie Officer - Sakura",
+  "desc": "Your Sakura Empire ships gain 8 TRP, 6 AVI, and 1 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "Sakura Empire"
+    ],
+    "stats": "Torpedo",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Sakura Empire"
+    ],
+    "stats": "Aviation",
+    "value": 6,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Sakura Empire"
+    ],
+    "stats": "Evasion",
+    "value": 1,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2132,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/chongying_two_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Sakura",
+   "CN": "新晋指挥官·重樱",
+   "JP": "新人参謀·重桜",
+   "KR": "루키의 참모 능력 (IJN)",
+   "TW": "新晉指揮官·重櫻"
+  }
+ },
+ {
+  "id": 2132,
+  "group_id": 213,
+  "name": "Elite Officer - Sakura",
+  "desc": "Your Sakura Empire ships gain 11 TRP, 8 AVI, and 2 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "Sakura Empire"
+    ],
+    "stats": "Torpedo",
+    "value": 11,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Sakura Empire"
+    ],
+    "stats": "Aviation",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Sakura Empire"
+    ],
+    "stats": "Evasion",
+    "value": 2,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2133,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/chongying_two_2.png",
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Sakura",
+   "CN": "精锐指挥官·重樱",
+   "JP": "熟練参謀·重桜",
+   "KR": "숙련된 참모 능력 (IJN)",
+   "TW": "精銳指揮官·重櫻"
+  }
+ },
+ {
+  "id": 2133,
+  "group_id": 213,
+  "name": "Chief of Staff - Sakura",
+  "desc": "Your Sakura Empire ships gain 16 TRP, 12 AVI, and 3 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "Sakura Empire"
+    ],
+    "stats": "Torpedo",
+    "value": 16,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Sakura Empire"
+    ],
+    "stats": "Aviation",
+    "value": 12,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Sakura Empire"
+    ],
+    "stats": "Evasion",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/chongying_two_3.png",
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Sakura",
+   "CN": "王牌指挥官·重樱",
+   "JP": "歴戦参謀·重桜",
+   "KR": "참모 마스터 (IJN)",
+   "TW": "王牌指揮官·重櫻"
+  }
+ },
+ {
+  "id": 2141,
+  "group_id": 214,
+  "name": "Rookie Officer - Iron Blood",
+  "desc": "Your Iron Blood ships gain 6 FP, 7 TRP, and 1 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Iron Blood"
+    ],
+    "stats": "Firepower",
+    "value": 6,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iron Blood"
+    ],
+    "stats": "Torpedo",
+    "value": 7,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iron Blood"
+    ],
+    "stats": "Accuracy",
+    "value": 1,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2142,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/tiexue_two_1.png",
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Iron Blood",
+   "CN": "新晋指挥官·铁血",
+   "JP": "新人参謀·鉄血",
+   "KR": "루키의 참모 능력 (KMS)",
+   "TW": "新晉指揮官·鐵血"
+  }
+ },
+ {
+  "id": 2142,
+  "group_id": 214,
+  "name": "Elite Officer - Iron Blood",
+  "desc": "Your Iron Blood ships gain 8 FP, 10 TRP, and 2 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Iron Blood"
+    ],
+    "stats": "Firepower",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iron Blood"
+    ],
+    "stats": "Torpedo",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iron Blood"
+    ],
+    "stats": "Accuracy",
+    "value": 2,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2143,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/tiexue_two_2.png",
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Iron Blood",
+   "CN": "精锐指挥官·铁血",
+   "JP": "熟練参謀·鉄血",
+   "KR": "숙련된 참모 능력 (KMS)",
+   "TW": "精銳指揮官·鐵血"
+  }
+ },
+ {
+  "id": 2143,
+  "group_id": 214,
+  "name": "Chief of Staff - Iron Blood",
+  "desc": "Your Iron Blood ships gain 12 FP, 14 TRP, and 3 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Iron Blood"
+    ],
+    "stats": "Firepower",
+    "value": 12,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iron Blood"
+    ],
+    "stats": "Torpedo",
+    "value": 14,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iron Blood"
+    ],
+    "stats": "Accuracy",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/tiexue_two_3.png",
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Iron Blood",
+   "CN": "王牌指挥官·铁血",
+   "JP": "歴戦参謀·鉄血",
+   "KR": "참모 마스터 (KMS)",
+   "TW": "王牌指揮官·鐵血"
+  }
+ },
+ {
+  "id": 2151,
+  "group_id": 215,
+  "name": "Rookie Officer - Empery",
+  "desc": "Your Dragon Empery ships gain 7 FP, 8 AA, and 3 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "Dragon Empery"
+    ],
+    "stats": "Firepower",
+    "value": 7,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Dragon Empery"
+    ],
+    "stats": "Anti-Air",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Dragon Empery"
+    ],
+    "stats": "Reload",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2152,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Empery",
+   "CN": "新晋指挥官·东煌",
+   "JP": "新人参謀·東煌",
+   "KR": "루키의 참모 능력 (ROC)",
+   "TW": "新晉指揮官·東煌"
+  }
+ },
+ {
+  "id": 2152,
+  "group_id": 215,
+  "name": "Elite Officer - Empery",
+  "desc": "Your Dragon Empery ships gain 10 FP, 11 AA, and 4 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "Dragon Empery"
+    ],
+    "stats": "Firepower",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Dragon Empery"
+    ],
+    "stats": "Anti-Air",
+    "value": 11,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Dragon Empery"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2153,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Empery",
+   "CN": "精锐指挥官·东煌",
+   "JP": "熟練参謀·東煌",
+   "KR": "숙련된 참모 능력 (ROC)",
+   "TW": "精銳指揮官·東煌"
+  }
+ },
+ {
+  "id": 2153,
+  "group_id": 215,
+  "name": "Chief of Staff - Empery",
+  "desc": "Your Dragon Empery ships gain 14 FP, 16 AA, and 6 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "Dragon Empery"
+    ],
+    "stats": "Firepower",
+    "value": 14,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Dragon Empery"
+    ],
+    "stats": "Anti-Air",
+    "value": 16,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Dragon Empery"
+    ],
+    "stats": "Reload",
+    "value": 6,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Empery",
+   "CN": "王牌指挥官·东煌",
+   "JP": "歴戦参謀·東煌",
+   "KR": "참모 마스터 (ROC)",
+   "TW": "王牌指揮官·東煌"
+  }
+ },
+ {
+  "id": 2171,
+  "group_id": 217,
+  "name": "Rookie Officer - Parliament",
+  "desc": "Your Northern Parliament ships gain 8 FP, 4 RLD, and 1 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Northern Parliament"
+    ],
+    "stats": "Firepower",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Northern Parliament"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Northern Parliament"
+    ],
+    "stats": "Accuracy",
+    "value": 1,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2172,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Parliament",
+   "CN": "新晋指挥官·北联",
+   "JP": "新人参謀·北連",
+   "KR": "루키의 참모 능력 (SN)",
+   "TW": "新晉指揮官·北聯"
+  }
+ },
+ {
+  "id": 2172,
+  "group_id": 217,
+  "name": "Elite Officer - Parliament",
+  "desc": "Your Northern Parliament ships gain 11 FP, 5 RLD, and 2 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Northern Parliament"
+    ],
+    "stats": "Firepower",
+    "value": 11,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Northern Parliament"
+    ],
+    "stats": "Reload",
+    "value": 5,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Northern Parliament"
+    ],
+    "stats": "Accuracy",
+    "value": 2,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2173,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Parliament",
+   "CN": "精锐指挥官·北联",
+   "JP": "熟練参謀·北連",
+   "KR": "숙련된 참모 능력 (SN)",
+   "TW": "精銳指揮官·北聯"
+  }
+ },
+ {
+  "id": 2173,
+  "group_id": 217,
+  "name": "Chief of Staff - Parliament",
+  "desc": "Your Northern Parliament ships gain 16 FP, 8 RLD, and 3 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Northern Parliament"
+    ],
+    "stats": "Firepower",
+    "value": 16,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Northern Parliament"
+    ],
+    "stats": "Reload",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Northern Parliament"
+    ],
+    "stats": "Accuracy",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Parliament",
+   "CN": "王牌指挥官·北联",
+   "JP": "歴戦参謀·北連",
+   "KR": "참모 마스터 (SN)",
+   "TW": "王牌指揮官·北聯"
+  }
+ },
+ {
+  "id": 2181,
+  "group_id": 218,
+  "name": "Rookie Officer - Iris",
+  "desc": "Your Iris Libre ships gain 8 FP, 3 RLD, and 2 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "Iris Libre"
+    ],
+    "stats": "Firepower",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iris Libre"
+    ],
+    "stats": "Reload",
+    "value": 3,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iris Libre"
+    ],
+    "stats": "Evasion",
+    "value": 2,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2182,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Iris",
+   "CN": "新晋指挥官·鸢尾",
+   "JP": "新人参謀·アイリス",
+   "KR": "루키의 참모 능력 (FFNF)",
+   "TW": "新晉指揮官·鳶尾"
+  }
+ },
+ {
+  "id": 2182,
+  "group_id": 218,
+  "name": "Elite Officer - Iris",
+  "desc": "Your Iris Libre ships gain 11 FP, 4 RLD, and 3 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "Iris Libre"
+    ],
+    "stats": "Firepower",
+    "value": 11,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iris Libre"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iris Libre"
+    ],
+    "stats": "Evasion",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2183,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Iris",
+   "CN": "精锐指挥官·鸢尾",
+   "JP": "熟練参謀·アイリス",
+   "KR": "숙련된 참모 능력 (FFNF)",
+   "TW": "精銳指揮官·鳶尾"
+  }
+ },
+ {
+  "id": 2183,
+  "group_id": 218,
+  "name": "Chief of Staff - Iris",
+  "desc": "Your Iris Libre ships gain 16 FP, 6 RLD, and 5 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "Iris Libre"
+    ],
+    "stats": "Firepower",
+    "value": 16,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iris Libre"
+    ],
+    "stats": "Reload",
+    "value": 6,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Iris Libre"
+    ],
+    "stats": "Evasion",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Iris",
+   "CN": "王牌指挥官·鸢尾",
+   "JP": "歴戦参謀·アイリス",
+   "KR": "참모 마스터 (FFNF)",
+   "TW": "王牌指揮官·鳶尾"
+  }
+ },
+ {
+  "id": 2191,
+  "group_id": 219,
+  "name": "Rookie Officer - Vichya",
+  "desc": "Your Vichiya Dominion ships gain 8 FP, 3 RLD, and 2 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Vichya Dominion"
+    ],
+    "stats": "Firepower",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Vichya Dominion"
+    ],
+    "stats": "Reload",
+    "value": 3,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Vichya Dominion"
+    ],
+    "stats": "Accuracy",
+    "value": 2,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 2192,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Rookie Officer - Vichya",
+   "CN": "新晋指挥官·维希",
+   "JP": "新人参謀·ヴィシア",
+   "KR": "루키의 참모 능력 (MNF)",
+   "TW": "新晉指揮官·維希"
+  }
+ },
+ {
+  "id": 2192,
+  "group_id": 219,
+  "name": "Elite Officer - Vichya",
+  "desc": "Your Vichiya Dominion ships gain 11 FP, 4 RLD, and 3 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Vichya Dominion"
+    ],
+    "stats": "Firepower",
+    "value": 11,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Vichya Dominion"
+    ],
+    "stats": "Reload",
+    "value": 4,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Vichya Dominion"
+    ],
+    "stats": "Accuracy",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 2,
+  "next": 2193,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Elite Officer - Vichya",
+   "CN": "精锐指挥官·维希",
+   "JP": "熟練参謀·ヴィシア",
+   "KR": "숙련된 참모 능력 (MNF)",
+   "TW": "精銳指揮官·維希"
+  }
+ },
+ {
+  "id": 2193,
+  "group_id": 219,
+  "name": "Chief of Staff - Vichya",
+  "desc": "Your Vichiya Dominion ships gain 16 FP, 6 RLD, and 5 Accuracy.",
+  "stats": [
+   {
+    "apply": [
+     "Vichya Dominion"
+    ],
+    "stats": "Firepower",
+    "value": 16,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Vichya Dominion"
+    ],
+    "stats": "Reload",
+    "value": 6,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "Vichya Dominion"
+    ],
+    "stats": "Accuracy",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 3,
+  "next": 0,
+  "image": null,
+  "available": true,
+  "names": {
+   "EN": "Chief of Staff - Vichya",
+   "CN": "王牌指挥官·维希",
+   "JP": "歴戦参謀·ヴィシア",
+   "KR": "참모 마스터 (MNF)",
+   "TW": "王牌指揮官·維希"
+  }
+ },
+ {
+  "id": 5011,
+  "group_id": 501,
+  "name": "Tireless Warrior",
+  "desc": "Your CLs, CAs, and CBs gain 10 FP and 12 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Firepower",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB"
+    ],
+    "stats": "Reload",
+    "value": 12,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/jiandibizhan.png",
+  "available": true,
+  "names": {
+   "EN": "Tireless Warrior",
+   "CN": "见敌必战",
+   "JP": "見敵必戦",
+   "KR": "임전무퇴",
+   "TW": "見敵必戰"
+  }
+ },
+ {
+  "id": 5021,
+  "group_id": 502,
+  "name": "Soulful Warrior",
+  "desc": "Your BBs and BCs gain 15 FP and 3.0% Main Gun Crit Rate.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC"
+    ],
+    "stats": "Firepower",
+    "value": 15,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "BB",
+     "BB"
+    ],
+    "stats": "Main Gun Critical Rate",
+    "value": 3,
+    "type": "percentage"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/yifaruhun.png",
+  "available": true,
+  "names": {
+   "EN": "Soulful Warrior",
+   "CN": "一发入魂",
+   "JP": "一発入魂",
+   "KR": "생즉사 사즉생",
+   "TW": "一發入魂"
+  }
+ },
+ {
+  "id": 5031,
+  "group_id": 503,
+  "name": "Heart of the Torpedo",
+  "desc": "Your DDs and CLs gain 15 TRP and 3.0% Torpedo Crit Rate.",
+  "stats": [
+   {
+    "apply": [
+     "DD",
+     "CL"
+    ],
+    "stats": "Torpedo",
+    "value": 15,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "DD",
+     "CL"
+    ],
+    "stats": "Torpedo Critical Rate",
+    "value": 3,
+    "type": "percentage"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/shuileihun.png",
+  "available": true,
+  "names": {
+   "EN": "Heart of the Torpedo",
+   "CN": "水雷魂",
+   "JP": "水雷魂",
+   "KR": "회심의 어뢰",
+   "TW": "水雷魂"
+  }
+ },
+ {
+  "id": 5041,
+  "group_id": 504,
+  "name": "Ace Pilot",
+  "desc": "Your CVs gain 15 AVI and 8 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CV"
+    ],
+    "stats": "Aviation",
+    "value": 15,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CV"
+    ],
+    "stats": "Reload",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/wangpaijishi.png",
+  "available": true,
+  "names": {
+   "EN": "Ace Pilot",
+   "CN": "王牌机师",
+   "JP": "エースパイロット",
+   "KR": "하늘의 에이스",
+   "TW": "王牌機師"
+  }
+ },
+ {
+  "id": 5051,
+  "group_id": 505,
+  "name": "Alpha Wolf",
+  "desc": "Your SSs and SSVs gain 15 TRP and 8 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Torpedo",
+    "value": 15,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "SS",
+     "SSV"
+    ],
+    "stats": "Reload",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/langqunzhishou.png",
+  "available": true,
+  "names": {
+   "EN": "Alpha Wolf",
+   "CN": "狼群之首",
+   "JP": "ウルフハウンド",
+   "KR": "울프 하운드",
+   "TW": "狼群之首"
+  }
+ },
+ {
+  "id": 5061,
+  "group_id": 506,
+  "name": "Rising Star",
+  "desc": "This Meowfficer gains 10.0% more EXP from battles.",
+  "stats": [],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_exp.png",
+  "available": true,
+  "names": {
+   "EN": "Rising Star",
+   "CN": "被期待的新星",
+   "JP": "ニュースター",
+   "KR": "주목받는 샛별",
+   "TW": "被期待的新星"
+  }
+ },
+ {
+  "id": 5071,
+  "group_id": 507,
+  "name": "Best Friend",
+  "desc": "This Meowfficer gives 10.0% more EXP when used as Enhancement Material.",
+  "stats": [],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_exp.png",
+  "available": true,
+  "names": {
+   "EN": "Best Friend",
+   "CN": "最佳玩伴",
+   "JP": "ベストフレンド",
+   "KR": "베스트 프렌드",
+   "TW": "最佳玩伴"
+  }
+ },
+ {
+  "id": 5081,
+  "group_id": 508,
+  "name": "Wind's Alacrity",
+  "desc": "Your whole fleet gains 3 Speed.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "Speed",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Wind's Alacrity",
+   "CN": "其疾如风",
+   "JP": "疾きこと風の如く",
+   "KR": "빠르기는 바람과 같이",
+   "TW": "其疾如風"
+  }
+ },
+ {
+  "id": 5091,
+  "group_id": 509,
+  "name": "Forest's Serenity",
+  "desc": "Your whole fleet gains 15 AA and ASW as well as 3 Accuracy and EVA.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "Anti-Air",
+    "value": 15,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Anti-Submarine Warfare",
+    "value": 15,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Accuracy",
+    "value": 3,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Evasion",
+    "value": 3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Forest's Serenity",
+   "CN": "其徐如林",
+   "JP": "徐かなること林の如く",
+   "KR": "차분하기는 숲과 같이",
+   "TW": "其徐如林"
+  }
+ },
+ {
+  "id": 5101,
+  "group_id": 510,
+  "name": "Flame's Aggression",
+  "desc": "Your whole fleet deals 3.0% more DMG.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "Damage Dealt",
+    "value": 3,
+    "type": "percentage"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Flame's Aggression",
+   "CN": "侵略如火",
+   "JP": "侵掠すること火の如く",
+   "KR": "돌진은 불과 같이",
+   "TW": "侵略如火"
+  }
+ },
+ {
+  "id": 5111,
+  "group_id": 511,
+  "name": "Mountain's Tenacity",
+  "desc": "Your whole fleet takes 3.0% less DMG.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "Damage Taken",
+    "value": -3,
+    "type": "percentage"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Mountain's Tenacity",
+   "CN": "不动如山",
+   "JP": "動かざること山の如し",
+   "KR": "흔들리지 않기는 산과 같이",
+   "TW": "不動如山"
+  }
+ },
+ {
+  "id": 5121,
+  "group_id": 512,
+  "name": "Miracle",
+  "desc": "Your whole fleet gains 5 LCK.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "Luck",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Miracle",
+   "CN": "小小的奇迹",
+   "JP": "ミラクル",
+   "KR": "미라클",
+   "TW": "小小的奇蹟"
+  }
+ },
+ {
+  "id": 5131,
+  "group_id": 513,
+  "name": "Destiny",
+  "desc": "Your whole fleet gains 10 FP, TRP, and AVI, but loses 3 LCK.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "Firepower",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Torpedo",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Aviation",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Luck",
+    "value": -3,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Destiny",
+   "CN": "既定的命运",
+   "JP": "デスティニー",
+   "KR": "데스티니",
+   "TW": "既定的命運"
+  }
+ },
+ {
+  "id": 5141,
+  "group_id": 514,
+  "name": "Combat Ready",
+  "desc": "Your BBs, BCs, and IXMs gain 25 FP.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "IXM"
+    ],
+    "stats": "Firepower",
+    "value": 25,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Combat Ready",
+   "CN": "战备状态",
+   "JP": "戦闘準備",
+   "KR": "전투 준비",
+   "TW": "戰備狀態"
+  }
+ },
+ {
+  "id": 5151,
+  "group_id": 515,
+  "name": "Hoist Sails!",
+  "desc": "Your CLs, CAs, CBs, and IXVs gain 10 FP and 5 EVA.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB",
+     "IXV"
+    ],
+    "stats": "Firepower",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "CB",
+     "IXV"
+    ],
+    "stats": "Evasion",
+    "value": 5,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Hoist Sails!",
+   "CN": "展旗扬帆",
+   "JP": "帆を下ろせ！",
+   "KR": "돛을 내려라!",
+   "TW": "展旗揚帆"
+  }
+ },
+ {
+  "id": 5161,
+  "group_id": 516,
+  "name": "Ready for Battle",
+  "desc": "Your BBs, BCs, and IXMs gain 20 FP and your CVs gain 20 AVI.",
+  "stats": [
+   {
+    "apply": [
+     "BB",
+     "BC",
+     "IXM"
+    ],
+    "stats": "Firepower",
+    "value": 20,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CV"
+    ],
+    "stats": "Aviation",
+    "value": 20,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Ready for Battle",
+   "CN": "攻夺预备",
+   "JP": "攻守予備",
+   "KR": "공수 예비",
+   "TW": "攻奪預備"
+  }
+ },
+ {
+  "id": 5171,
+  "group_id": 517,
+  "name": "A Bold Challenge",
+  "desc": "Your CVs gain 10 AVI and RLD and your IXs gain 15 FP.",
+  "stats": [
+   {
+    "apply": [
+     "CV"
+    ],
+    "stats": "Aviation",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CV"
+    ],
+    "stats": "Reload",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "IX"
+    ],
+    "stats": "Firepower",
+    "value": 15,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "A Bold Challenge",
+   "CN": "大胆的尝试",
+   "JP": "大胆な挑戦",
+   "KR": "대담한 도전",
+   "TW": "大膽的嘗試"
+  }
+ },
+ {
+  "id": 5181,
+  "group_id": 518,
+  "name": "Hoist Sails Again",
+  "desc": "Your CLs, CAs, and IXVs gain 10 FP and 10 RLD.",
+  "stats": [
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "IXV"
+    ],
+    "stats": "Firepower",
+    "value": 10,
+    "type": "value"
+   },
+   {
+    "apply": [
+     "CL",
+     "CA",
+     "IXV"
+    ],
+    "stats": "Reload",
+    "value": 10,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Hoist Sails Again",
+   "CN": "战旗重扬",
+   "JP": "再び旗揚げを",
+   "KR": "다시 깃발을 걸고",
+   "TW": "戰旗重揚"
+  }
+ },
+ {
+  "id": 5191,
+  "group_id": 519,
+  "name": "Banner of the Brave",
+  "desc": "Your whole fleet gains 8 FP, TRP, and AVI.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "Firepower",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Torpedo",
+    "value": 8,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "Aviation",
+    "value": 8,
+    "type": "value"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Banner of the Brave",
+   "CN": "勇战之帜",
+   "JP": "勇戦の旗",
+   "KR": "용맹의 깃발",
+   "TW": "勇戰之幟"
+  }
+ },
+ {
+  "id": 5201,
+  "group_id": 520,
+  "name": "Hardened Formation",
+  "desc": "Your BC, BB, and IXV gain 15 FP, and take 1.5% less DMG.",
+  "stats": [
+   {
+    "apply": [],
+    "stats": "<BC>FP",
+    "value": 15,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "<BB>FP",
+    "value": 15,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "<IXV>FP",
+    "value": 15,
+    "type": "value"
+   },
+   {
+    "apply": [],
+    "stats": "<BC>DMG Taken",
+    "value": -1.5,
+    "type": "percentage"
+   },
+   {
+    "apply": [],
+    "stats": "<BB>DMG Taken",
+    "value": -1.5,
+    "type": "percentage"
+   },
+   {
+    "apply": [],
+    "stats": "<IXV>DMG Taken",
+    "value": -1.5,
+    "type": "percentage"
+   }
+  ],
+  "level": 1,
+  "next": 0,
+  "image": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/ui/EN/commandertalenticon/special_one.png",
+  "available": true,
+  "names": {
+   "EN": "Hardened Formation",
+   "CN": "紧固坚阵",
+   "JP": "布陣を固めよ",
+   "KR": "포진을 굳건히 하라",
+   "TW": "緊固堅陣"
+  }
+ }
+]

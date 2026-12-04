@@ -1,0 +1,4646 @@
+{
+ "airraidalarm": {
+  "title": "airRaidAlarm",
+  "size": 60279,
+  "duration": 11.888616780045352,
+  "bitrate": 57.0,
+  "sample_rate": 11025,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-airraidalarm/airRaidAlarm.ogg"
+ },
+ "aoi_hougeki-full": {
+  "title": "Aoi Hougeki-full",
+  "size": 4576555,
+  "duration": 230.55092970521542,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": null
+ },
+ "aoi_hougeki-inst-short": {
+  "title": "Aoi Hougeki-inst-short",
+  "size": 1907718,
+  "duration": 99.8225850340136,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": null
+ },
+ "aoi_hougeki-short": {
+  "title": "Aoi Hougeki-short",
+  "size": 1924871,
+  "duration": 99.8225850340136,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": null
+ },
+ "azumaster": {
+  "title": "main_AZURLANE_0918 mix",
+  "size": 5382066,
+  "duration": 251.49866666666668,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-azumaster/main_AZURLANE_0918%20mix.ogg"
+ },
+ "azumaster-ins": {
+  "title": "inst_AZURLANE_1018 mix",
+  "size": 5375633,
+  "duration": 251.49866666666668,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-azumaster-ins/inst_AZURLANE_1018%20mix.ogg"
+ },
+ "backyard": {
+  "title": "BGM2-后宅-循环-01",
+  "size": 922363,
+  "duration": 45.023492063492064,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-backyard/BGM2-%E5%90%8E%E5%AE%85-%E5%BE%AA%E7%8E%AF-01.ogg"
+ },
+ "bar-soft": {
+  "title": "bgm-bar-soft",
+  "size": 1363525,
+  "duration": 70.21714285714286,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bar-soft/bgm-bar-soft.ogg"
+ },
+ "battle-1": {
+  "title": "BGM4-謌俶沫1-蠕ｪ邇ｯ",
+  "size": 2490162,
+  "duration": 120.69732426303855,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-1/BGM4-%E6%88%98%E6%96%971-%E5%BE%AA%E7%8E%AF.ogg"
+ },
+ "battle-2": {
+  "title": "BGM5-謌俶沫2-蠕ｪ邇ｯ",
+  "size": 3229033,
+  "duration": 149.65260770975055,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-2/BGM5-%E6%88%98%E6%96%972-%E5%BE%AA%E7%8E%AF.ogg"
+ },
+ "battle-af": {
+  "title": "AZR03_08_R2",
+  "size": 2506418,
+  "duration": 125.5502947845805,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-af/AZR03_08_R2.ogg"
+ },
+ "battle-againstfate": {
+  "title": "01_ワタツミを越えて",
+  "size": 2220252,
+  "duration": 103.1198185941043,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-againstfate/01_%E3%83%AF%E3%82%BF%E3%83%84%E3%83%9F%E3%82%92%E8%B6%8A%E3%81%88%E3%81%A6.ogg"
+ },
+ "battle-arbitrator-type1": {
+  "title": "world_02_re1",
+  "size": 2081743,
+  "duration": 100.65850340136055,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-arbitrator-type1/world_02_re1.ogg"
+ },
+ "battle-arcticocean": {
+  "title": "11",
+  "size": 1956574,
+  "duration": 98.38294784580499,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-arcticocean/11.battle%20in%20arctic%20ocean.ogg"
+ },
+ "battle-ash-strong": {
+  "title": "battle-ash-strong霑ｫ繧翫￥繧区雰",
+  "size": 1976715,
+  "duration": 96.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-ash-strong/battle-ash-strong%E8%BF%AB%E3%82%8A%E3%81%8F%E3%82%8B%E6%95%B5.ogg"
+ },
+ "battle-ashes-theme": {
+  "title": "13_re1_菴咏Ξ",
+  "size": 2305723,
+  "duration": 116.26231292517006,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-ashes-theme/13_re1_%E4%BD%99%E7%83%AC.ogg"
+ },
+ "battle-boss-1": {
+  "title": "BGM7-BOSS战1-循环",
+  "size": 2154864,
+  "duration": 98.84734693877552,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-1/BGM7-BOSS%E6%88%981-%E5%BE%AA%E7%8E%AF.ogg"
+ },
+ "battle-boss-2": {
+  "title": "BGM8-BOSS战2-循环",
+  "size": 2953538,
+  "duration": 137.97297052154195,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-2/BGM8-BOSS%E6%88%982-%E5%BE%AA%E7%8E%AF.ogg"
+ },
+ "battle-boss-3": {
+  "title": "BGM9-BOSS战3-改-循环",
+  "size": 4103418,
+  "duration": 204.75356009070296,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-3/BGM9-BOSS%E6%88%983-%E6%94%B9-%E5%BE%AA%E7%8E%AF.ogg"
+ },
+ "battle-boss-4": {
+  "title": "AL_battle_boss_2",
+  "size": 1291821,
+  "duration": 58.65360544217687,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-4/AL_battle_boss_2.ogg"
+ },
+ "battle-boss-5": {
+  "title": "皇家战斗女仆团，出击！",
+  "size": 2780867,
+  "duration": 137.16027210884354,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-5/%E7%9A%87%E5%AE%B6%E6%88%98%E6%96%97%E5%A5%B3%E4%BB%86%E5%9B%A2%EF%BC%8C%E5%87%BA%E5%87%BB%EF%BC%81.ogg"
+ },
+ "battle-boss-6": {
+  "title": "17-强敌",
+  "size": 1741008,
+  "duration": 88.58412698412698,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-6/17-%E5%BC%BA%E6%95%8C.ogg"
+ },
+ "battle-boss-camelot": {
+  "title": "battle-boss-camelot",
+  "size": 2412193,
+  "duration": 119.21124716553288,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-camelot/battle-boss-camelot.ogg"
+ },
+ "battle-boss-deepecho": {
+  "title": "bgm-battle-boss-deepecho",
+  "size": 2505985,
+  "duration": 120.02394557823129,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-deepecho/bgm-battle-boss-deepecho.ogg"
+ },
+ "battle-boss-italy": {
+  "title": "AL005_ItalyBoss_demo03_1",
+  "size": 1000055,
+  "duration": 98.03464852607709,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-italy/AL005_ItalyBoss_demo03_1.ogg"
+ },
+ "battle-boss-longgong": {
+  "title": "battle-boss-longgong",
+  "size": 1825620,
+  "duration": 90.45333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-longgong/battle-boss-longgong.ogg"
+ },
+ "battle-boss-nep1": {
+  "title": "nepu_048_URANUS_1411",
+  "size": 3617385,
+  "duration": 177.214693877551,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-nep1/nepu_048_URANUS_1411.ogg"
+ },
+ "battle-boss-nep2": {
+  "title": "nepu_004_Outside The Dimension",
+  "size": 3197121,
+  "duration": 150.784,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-nep2/nepu_004_Outside%20The%20Dimension.ogg"
+ },
+ "battle-boss-nep3": {
+  "title": "nepu_008_ABSOLUTE_1411",
+  "size": 3019247,
+  "duration": 155.01641723356008,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-nep3/nepu_008_ABSOLUTE_1411.ogg"
+ },
+ "battle-boss-temepest-1": {
+  "title": "鮟第ｰｴ豁ｻ譁誉eden",
+  "size": 1833849,
+  "duration": 88.81066666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-temepest-1/%E9%BB%91%E6%B0%B4%E6%AD%BB%E6%96%97_eden.ogg"
+ },
+ "battle-boss-tiancheng": {
+  "title": "al譌･邉ｻbossR",
+  "size": 1950985,
+  "duration": 90.6507029478458,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-tiancheng/al%E6%97%A5%E7%B3%BBbossR.ogg"
+ },
+ "battle-boss-ucnf": {
+  "title": "理事会舰队_G",
+  "size": 1649611,
+  "duration": 84.00979591836735,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-ucnf/%E7%90%86%E4%BA%8B%E4%BC%9A%E8%88%B0%E9%98%9F_G.K_loop.ogg"
+ },
+ "battle-boss-uta": {
+  "title": "uta-battle-boss-戦火の狼煙",
+  "size": 6279881,
+  "duration": 301.95229024943313,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-boss-uta/uta-battle-boss-%E6%88%A6%E7%81%AB%E3%81%AE%E7%8B%BC%E7%85%99.ogg"
+ },
+ "battle-camelot": {
+  "title": "battle-camelot",
+  "size": 2216638,
+  "duration": 109.66784580498866,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-camelot/battle-camelot.ogg"
+ },
+ "battle-crosstheline-elegant": {
+  "title": "霍ｨ雜顔阜髯神6th3",
+  "size": 2192378,
+  "duration": 107.22975056689343,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-crosstheline-elegant/%E8%B7%A8%E8%B6%8A%E7%95%8C%E9%99%90_6th3.ogg"
+ },
+ "battle-deepecho": {
+  "title": "bgm-battle-deepecho",
+  "size": 1910892,
+  "duration": 96.64145124716553,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-deepecho/bgm-battle-deepecho.ogg"
+ },
+ "battle-deepecho2": {
+  "title": "bgm-battle-deepecho2",
+  "size": 1601550,
+  "duration": 77.6475283446712,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-deepecho2/bgm-battle-deepecho2.ogg"
+ },
+ "battle-donghuang-static": {
+  "title": "蝗帶ｵｷ貂ｸ鮴兩AL",
+  "size": 1826711,
+  "duration": 92.04390022675737,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-donghuang-static/%E5%9B%9B%E6%B5%B7%E6%B8%B8%E9%BE%99_AL.ogg"
+ },
+ "battle-dos-onstage": {
+  "title": "维序展开_PX",
+  "size": 1703291,
+  "duration": 76.65066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-dos-onstage/%E7%BB%B4%E5%BA%8F%E5%B1%95%E5%BC%80_PX.ogg"
+ },
+ "battle-eagleunion": {
+  "title": "鮖ｰ蜃ｻ髟ｿ遨ｺ_AL",
+  "size": 2180036,
+  "duration": 111.45578231292517,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-eagleunion/%E9%B9%B0%E5%87%BB%E9%95%BF%E7%A9%BA_AL.ogg"
+ },
+ "battle-executor-type1": {
+  "title": "world_07",
+  "size": 2612847,
+  "duration": 131.56426303854875,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-executor-type1/world_07.ogg"
+ },
+ "battle-heroines-image": {
+  "title": "11_超弩級_HEROINES",
+  "size": 1745140,
+  "duration": 89.77066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-heroines-image/11_%E8%B6%85%E5%BC%A9%E7%B4%9A_HEROINES.ogg"
+ },
+ "battle-highseasfleet-reborn": {
+  "title": "battle-highseasfleet-reborn",
+  "size": 2717614,
+  "duration": 137.76399092970522,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-highseasfleet-reborn/battle-highseasfleet-reborn.ogg"
+ },
+ "battle-hightech": {
+  "title": "battle-hightech",
+  "size": 2427731,
+  "duration": 116.3784126984127,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-hightech/battle-hightech.ogg"
+ },
+ "battle-hrr": {
+  "title": "battle-hrr",
+  "size": 1749720,
+  "duration": 93.184,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-hrr/%E5%9C%A3%E5%8D%B0%E5%90%8C%E7%9B%9F%E5%86%9B_AL.ogg"
+ },
+ "battle-inthememory": {
+  "title": "battle in the memory",
+  "size": 1901593,
+  "duration": 90.00533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-inthememory/battle%20in%20the%20memory.ogg"
+ },
+ "battle-ironblood-brisk": {
+  "title": "04_ブリッツクリーグ",
+  "size": 2129498,
+  "duration": 107.8334693877551,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-ironblood-brisk/04_%E3%83%96%E3%83%AA%E3%83%83%E3%83%84%E3%82%AF%E3%83%AA%E3%83%BC%E3%82%B0.ogg"
+ },
+ "battle-ironblood-defence": {
+  "title": "集结抵抗舰队_AL",
+  "size": 973214,
+  "duration": 50.13333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-ironblood-defence/%E9%9B%86%E7%BB%93%E6%8A%B5%E6%8A%97%E8%88%B0%E9%98%9F_AL.ogg"
+ },
+ "battle-italy": {
+  "title": "AL005_ItalyBattle_demo02_1",
+  "size": 911183,
+  "duration": 91.67238095238095,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-italy/AL005_ItalyBattle_demo02_1.ogg"
+ },
+ "battle-longgong": {
+  "title": "battle-longgong",
+  "size": 1873095,
+  "duration": 90.45333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-longgong/battle-longgong.ogg"
+ },
+ "battle-maid": {
+  "title": "05_闖ｯ鮗励↑繧九Ο繧､繝､繝ｫ繝｡繧､繝蛾嚏 (1)",
+  "size": 2302056,
+  "duration": 116.3784126984127,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-maid/05_%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%83%A1%E3%82%A4%E3%83%89%E9%9A%8A%20%281%29.ogg"
+ },
+ "battle-midgard": {
+  "title": "battle-midgard",
+  "size": 1766847,
+  "duration": 89.792,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-midgard/battle-midgard.ogg"
+ },
+ "battle-midgard-hunting": {
+  "title": "battle-midgard-hunting",
+  "size": 1744018,
+  "duration": 88.90920634920634,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-midgard-hunting/battle-midgard-hunting.ogg"
+ },
+ "battle-midgard-up": {
+  "title": "battle-midgard-up",
+  "size": 1727878,
+  "duration": 88.42666666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-midgard-up/battle-midgard-up.ogg"
+ },
+ "battle-nep": {
+  "title": "nepu_025_The Code~Noisy And Calm~",
+  "size": 3513766,
+  "duration": 165.26933333333332,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-nep/nepu_025_The%20Code~Noisy%20And%20Calm~.ogg"
+ },
+ "battle-nep2": {
+  "title": "nepu_009_VOLTAGE_1411",
+  "size": 4572458,
+  "duration": 236.33269841269842,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-nep2/nepu_009_VOLTAGE_1411.ogg"
+ },
+ "battle-newwind": {
+  "title": "霑主髄譁ｰ鬟酸PX",
+  "size": 2466531,
+  "duration": 127.03637188208617,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-newwind/%E8%BF%8E%E5%90%91%E6%96%B0%E9%A3%8E_PX.ogg"
+ },
+ "battle-nightmare-theme": {
+  "title": "众魂汇聚之地_AL",
+  "size": 2080731,
+  "duration": 108.04244897959184,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-nightmare-theme/%E4%BC%97%E9%AD%82%E6%B1%87%E8%81%9A%E4%B9%8B%E5%9C%B0_AL.ogg"
+ },
+ "battle-ods-onstage": {
+  "title": "维序展开_PX",
+  "size": 1703291,
+  "duration": 76.65066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": null
+ },
+ "battle-pacific": {
+  "title": "10",
+  "size": 2578069,
+  "duration": 128.01160997732427,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-pacific/10.battle%20in%20pacific.ogg"
+ },
+ "battle-roma-image": {
+  "title": "bgm-battle-roma-image",
+  "size": 1834940,
+  "duration": 89.68533333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-roma-image/bgm-battle-roma-image.ogg"
+ },
+ "battle-roma-sky": {
+  "title": "bgm-battle-roma-sky",
+  "size": 1789176,
+  "duration": 87.296,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-roma-sky/bgm-battle-roma-sky.ogg"
+ },
+ "battle-seiren-theme": {
+  "title": "16_血塗られた輪廻の果てに_～SEIREN",
+  "size": 1868547,
+  "duration": 91.584,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-seiren-theme/16_%E8%A1%80%E5%A1%97%E3%82%89%E3%82%8C%E3%81%9F%E8%BC%AA%E5%BB%BB%E3%81%AE%E6%9E%9C%E3%81%A6%E3%81%AB_%EF%BD%9ESEIREN.ogg"
+ },
+ "battle-seirenbasicsystam-theme": {
+  "title": "06_コンダクターのテーマ",
+  "size": 2327280,
+  "duration": 111.43256235827664,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-seirenbasicsystam-theme/06_%E3%82%B3%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF%E3%83%BC%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E.ogg"
+ },
+ "battle-seirencleaner-theme": {
+  "title": "05_オミッターのテーマ",
+  "size": 2098950,
+  "duration": 101.6105215419501,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-seirencleaner-theme/05_%E3%82%AA%E3%83%9F%E3%83%83%E3%82%BF%E3%83%BC%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E.ogg"
+ },
+ "battle-shenguang-freely": {
+  "title": "閾ｪ逕ｱ鬩ｰ鬪祇PX",
+  "size": 1973956,
+  "duration": 101.73866666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-shenguang-freely/%E8%87%AA%E7%94%B1%E9%A9%B0%E9%AA%8B_PX.ogg"
+ },
+ "battle-shenguang-holy": {
+  "title": "驥榊｡第ｭ｣蜈ｸ_AL",
+  "size": 1927248,
+  "duration": 89.344,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-shenguang-holy/%E9%87%8D%E5%A1%91%E6%AD%A3%E5%85%B8_AL.ogg"
+ },
+ "battle-siren-centraltower": {
+  "title": "自律式作战系统_2nd7",
+  "size": 1859653,
+  "duration": 90.00533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-siren-centraltower/%E8%87%AA%E5%BE%8B%E5%BC%8F%E4%BD%9C%E6%88%98%E7%B3%BB%E7%BB%9F_2nd7.ogg"
+ },
+ "battle-starsea-elec": {
+  "title": "星海的战斗_2nd2",
+  "size": 1762468,
+  "duration": 90.688,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-starsea-elec/%E6%98%9F%E6%B5%B7%E7%9A%84%E6%88%98%E6%96%97_2nd2.ogg"
+ },
+ "battle-temepest-1": {
+  "title": "水栖构造体_eden2nd11",
+  "size": 1896365,
+  "duration": 92.07466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-temepest-1/%E6%B0%B4%E6%A0%96%E6%9E%84%E9%80%A0%E4%BD%93_eden2nd11.ogg"
+ },
+ "battle-temepest-2": {
+  "title": "髯ｨ譏溷擒關ｽ荵句綾_eden5th09",
+  "size": 2064844,
+  "duration": 93.35466666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-temepest-2/%E9%99%A8%E6%98%9F%E5%9D%A0%E8%90%BD%E4%B9%8B%E5%88%BB_eden5th09.ogg"
+ },
+ "battle-thechariotvii": {
+  "title": "螳｡蛻､譛ｺ譚･陲ｭ_PX",
+  "size": 2261414,
+  "duration": 115.37066666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-thechariotvii/%E5%AE%A1%E5%88%A4%E6%9C%BA%E6%9D%A5%E8%A2%AD_PX.ogg"
+ },
+ "battle-thedevilxv-control": {
+  "title": "恶魔的裁决_Eden",
+  "size": 1745007,
+  "duration": 91.43466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-thedevilxv-control/%E6%81%B6%E9%AD%94%E7%9A%84%E8%A3%81%E5%86%B3_Eden.ogg"
+ },
+ "battle-theemperoriv-question": {
+  "title": "皇帝质询_Eden",
+  "size": 1845490,
+  "duration": 93.01333333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-theemperoriv-question/%E7%9A%87%E5%B8%9D%E8%B4%A8%E8%AF%A2_Eden.ogg"
+ },
+ "battle-thehierophantv": {
+  "title": "Call me Hierophant_shade",
+  "size": 2465559,
+  "duration": 123.87845804988662,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-thehierophantv/Call%20me%20Hierophant_shade.ogg"
+ },
+ "battle-torch-theme": {
+  "title": "16_re1_轣ｫ轤ｬ",
+  "size": 1921907,
+  "duration": 95.34113378684808,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-torch-theme/16_re1_%E7%81%AB%E7%82%AC.ogg"
+ },
+ "battle-tulipa": {
+  "title": "魎懆干荳手陸阡謎ｹ区ｭ契AL",
+  "size": 1838818,
+  "duration": 93.09866666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-tulipa/%E9%B2%9C%E8%8A%B1%E4%B8%8E%E8%97%A4%E8%94%93%E4%B9%8B%E6%AD%8C_AL.ogg"
+ },
+ "battle-ucnf": {
+  "title": "豬ｮ遨ｺ謌倩芦_G",
+  "size": 1954901,
+  "duration": 93.8550566893424,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-ucnf/%E6%B5%AE%E7%A9%BA%E6%88%98%E8%88%B0_G.K_loop.ogg"
+ },
+ "battle-underholyflag": {
+  "title": "03_アイリスの旗の元で",
+  "size": 2192624,
+  "duration": 112.15238095238095,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-underholyflag/03_%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E3%81%AE%E6%97%97%E3%81%AE%E5%85%83%E3%81%A7.ogg"
+ },
+ "battle-undermoon": {
+  "title": "09_月下の安眠",
+  "size": 2416633,
+  "duration": 119.11836734693877,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-undermoon/09_%E6%9C%88%E4%B8%8B%E3%81%AE%E5%AE%89%E7%9C%A0.ogg"
+ },
+ "battle-unknown-approaching": {
+  "title": "SOMETHINGISAPPROACHING_G",
+  "size": 2360627,
+  "duration": 120.02394557823129,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-unknown-approaching/SOMETHINGISAPPROACHING_G.K_loop.ogg"
+ },
+ "battle-unzen-1": {
+  "title": "一叶渡黄泉_eden5th07",
+  "size": 1816674,
+  "duration": 90.45333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-unzen-1/%E4%B8%80%E5%8F%B6%E6%B8%A1%E9%BB%84%E6%B3%89_eden5th07.ogg"
+ },
+ "battle-unzen-2": {
+  "title": "陜ｶ蠖ｱ鄙ｩ辟ｶ_eden5th08",
+  "size": 2013137,
+  "duration": 90.45333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-unzen-2/%E8%9D%B6%E5%BD%B1%E7%BF%A9%E7%84%B6_eden5th08.ogg"
+ },
+ "battle-uta": {
+  "title": "uta-battle-天啓の地",
+  "size": 3231789,
+  "duration": 160.49632653061224,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-uta/uta-battle-%E5%A4%A9%E5%95%93%E3%81%AE%E5%9C%B0.ogg"
+ },
+ "battle-warprotocol": {
+  "title": "謌倅ｺ牙刻隶ｮ蟾ｲ謗･蜈･_eden5th12",
+  "size": 1816090,
+  "duration": 90.15466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-warprotocol/%E6%88%98%E4%BA%89%E5%8D%8F%E8%AE%AE%E5%B7%B2%E6%8E%A5%E5%85%A5_eden5th12.ogg"
+ },
+ "battle-whaling-normal": {
+  "title": "不准确狩猎_6th02",
+  "size": 3118702,
+  "duration": 151.06902494331067,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-whaling-normal/%E4%B8%8D%E5%87%86%E7%A1%AE%E7%8B%A9%E7%8C%8E_6th02.ogg"
+ },
+ "battle-xinnong-image": {
+  "title": "battle-xinnong-image",
+  "size": 3208606,
+  "duration": 156.096,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-xinnong-image/battle-xinnong-image.ogg"
+ },
+ "beat-song01": {
+  "title": "bgm-test",
+  "size": 2008196,
+  "duration": 103.50933333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": null
+ },
+ "beat-song02": {
+  "title": "bgm-beat-song02",
+  "size": 8442403,
+  "duration": 429.90933333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": null
+ },
+ "beat-song_intro": {
+  "title": "bgm-beat-song_intro",
+  "size": 127292,
+  "duration": 6.741333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": null
+ },
+ "beverly_short_eng": {
+  "title": "Beverly_short_eng",
+  "size": 2132280,
+  "duration": 105.00266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-beverly_short_eng/Beverly_short_eng.ogg"
+ },
+ "beverly_short_inst": {
+  "title": "Beverly_short_inst",
+  "size": 2125167,
+  "duration": 105.00266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-beverly_short_inst/Beverly_short_inst.ogg"
+ },
+ "beverly_short_jp": {
+  "title": "Beverly_short_jp",
+  "size": 2138726,
+  "duration": 105.00266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-beverly_short_jp/Beverly_short_jp.ogg"
+ },
+ "bgm-cccp": {
+  "title": "bgm-cccp",
+  "size": 2569676,
+  "duration": 123.87845804988662,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bgm-cccp/bgm-cccp.ogg"
+ },
+ "bgm-cccp2": {
+  "title": "bgm-cccp2",
+  "size": 2524085,
+  "duration": 127.52399092970522,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bgm-cccp2/bgm-cccp2.ogg"
+ },
+ "bgm-cccp3": {
+  "title": "bgm-cccp3",
+  "size": 2345304,
+  "duration": 123.99455782312926,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bgm-cccp3/bgm-cccp3.ogg"
+ },
+ "bgm-royalnavy": {
+  "title": "06我らの栄光に集え　～ROYAL NAVY",
+  "size": 1774408,
+  "duration": 91.072,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bgm-royalnavy/06%E6%88%91%E3%82%89%E3%81%AE%E6%A0%84%E5%85%89%E3%81%AB%E9%9B%86%E3%81%88%20%EF%BD%9EROYAL%20NAVY.ogg"
+ },
+ "bgm-waterwave": {
+  "title": "bgm-waterwave",
+  "size": 314094,
+  "duration": 19.17866666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bgm-waterwave/bgm-waterwave.ogg"
+ },
+ "blueocean-image": {
+  "title": "大洋",
+  "size": 1808399,
+  "duration": 90.88290249433106,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-blueocean-image/%E5%A4%A7%E6%B4%8B.ogg"
+ },
+ "brs-1": {
+  "title": "ブラック★ロックシューター",
+  "size": 5871629,
+  "duration": 293.01260770975057,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-brs-1/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E2%98%85%E3%83%AD%E3%83%83%E3%82%AF%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%BC.ogg"
+ },
+ "brs-1-inst": {
+  "title": "ブラック★ロックシューター_Inst",
+  "size": 5602232,
+  "duration": 304.9386666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-brs-1-inst/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E2%98%85%E3%83%AD%E3%83%83%E3%82%AF%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%BC_Inst.ogg"
+ },
+ "bsm-1": {
+  "title": "b1-11_始まりの災厄",
+  "size": 1083529,
+  "duration": 108.29786848072563,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bsm-1/b1-11_%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%AE%E7%81%BD%E5%8E%84.ogg"
+ },
+ "bsm-10": {
+  "title": "b10-PV01_remix",
+  "size": 1140293,
+  "duration": 55.3795918367347,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bsm-10/b10-PV01_remix.ogg"
+ },
+ "bsm-2": {
+  "title": "b2-13_過去の観測者",
+  "size": 1267898,
+  "duration": 126.1772335600907,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bsm-2/b2-13_%E9%81%8E%E5%8E%BB%E3%81%AE%E8%A6%B3%E6%B8%AC%E8%80%85.ogg"
+ },
+ "bsm-3": {
+  "title": "b3-背水一战",
+  "size": 1224400,
+  "duration": 122.04408163265306,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bsm-3/b3-%E8%83%8C%E6%B0%B4%E4%B8%80%E6%88%98.ogg"
+ },
+ "bsm-4": {
+  "title": "b4-Also sprach Zarathustra",
+  "size": 669585,
+  "duration": 66.13043083900227,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bsm-4/b4-Also%20sprach%20Zarathustra.ogg"
+ },
+ "bsm-5": {
+  "title": "b5-蝗樊雷譖ｲ",
+  "size": 710749,
+  "duration": 67.75582766439909,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bsm-5/b5-%E5%9B%9E%E6%97%8B%E6%9B%B2.ogg"
+ },
+ "bsm-6": {
+  "title": "b6-铁血(piano)",
+  "size": 555560,
+  "duration": 67.52362811791383,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bsm-6/b6-%E9%93%81%E8%A1%80%28piano%29.ogg"
+ },
+ "bsm-7": {
+  "title": "b7-土耳其进行曲",
+  "size": 1120973,
+  "duration": 111.2235827664399,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bsm-7/b7-%E5%9C%9F%E8%80%B3%E5%85%B6%E8%BF%9B%E8%A1%8C%E6%9B%B2.ogg"
+ },
+ "bsm-8": {
+  "title": "b8-18_cut",
+  "size": 1188425,
+  "duration": 61.46321995464853,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bsm-8/b8-18_cut.ogg"
+ },
+ "bsm-9": {
+  "title": "b9-AL_theme_siren_2",
+  "size": 1390420,
+  "duration": 65.68925170068027,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-bsm-9/b9-AL_theme_siren_2.ogg"
+ },
+ "china-party": {
+  "title": "bgm-china-party",
+  "size": 2124331,
+  "duration": 108.39074829931972,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-china-party/bgm-china-party.ogg"
+ },
+ "cw-battle-boss": {
+  "title": "12_響け撃音、轟かせ雷光　～SAKURA EMPIRE",
+  "size": 2004898,
+  "duration": 99.66933333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-cw-battle-boss/12_%E9%9F%BF%E3%81%91%E6%92%83%E9%9F%B3%E3%80%81%E8%BD%9F%E3%81%8B%E3%81%9B%E9%9B%B7%E5%85%89%20%EF%BD%9ESAKURA%20EMPIRE.ogg"
+ },
+ "cw-level": {
+  "title": "bgm-cw-level",
+  "size": 4707227,
+  "duration": 223.40266666666668,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-cw-level/bgm-cw-level.ogg"
+ },
+ "cw-story": {
+  "title": "bgm-cw-story",
+  "size": 3797458,
+  "duration": 180.58666666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-cw-story/bgm-cw-story.ogg"
+ },
+ "dal-az-battle": {
+  "title": "Ancient Realm_AL",
+  "size": 1086198,
+  "duration": 52.373333333333335,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-dal-az-battle/Ancient%20Realm_AL.ogg"
+ },
+ "dal-az-story-up": {
+  "title": "A.L",
+  "size": 1327369,
+  "duration": 65.62133333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-dal-az-story-up/A.L.Shining%20Date_AL.ogg"
+ },
+ "dal-az-theme": {
+  "title": "Date a Lane_AL",
+  "size": 1997927,
+  "duration": 89.10933333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-dal-az-theme/Date%20a%20Lane_AL.ogg"
+ },
+ "danmachi-1": {
+  "title": "1",
+  "size": 2014316,
+  "duration": 108.92480725623582,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-danmachi-1/1.M01B_%E8%BF%B7%E5%AE%AE%E9%83%BD%E5%B8%82%E3%82%AA%E3%83%A9%E3%83%AA%E3%82%AA.ogg"
+ },
+ "danmachi-2": {
+  "title": "2",
+  "size": 2971134,
+  "duration": 157.76,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-danmachi-2/2.M159_%E3%82%B3%E3%82%B3%E3%83%8E%E3%82%A8.ogg"
+ },
+ "danmachi-3": {
+  "title": "3",
+  "size": 3307244,
+  "duration": 180.33066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-danmachi-3/3.M166_TheVesta.ogg"
+ },
+ "danmachi-az-story": {
+  "title": "街巷酒馆_AL",
+  "size": 1922681,
+  "duration": 92.33066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-danmachi-az-story/%E8%A1%97%E5%B7%B7%E9%85%92%E9%A6%86_AL.ogg"
+ },
+ "deepblue-image": {
+  "title": "08_月下の戦闘",
+  "size": 1860803,
+  "duration": 97.96498866213152,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-deepblue-image/08_%E6%9C%88%E4%B8%8B%E3%81%AE%E6%88%A6%E9%97%98.ogg"
+ },
+ "diego": {
+  "title": "私はNo",
+  "size": 842406,
+  "duration": 72.95709750566894,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-diego/%E7%A7%81%E3%81%AFNo.ogg"
+ },
+ "doa-az-pv-1": {
+  "title": "假日航线~启航~_PV",
+  "size": 1143478,
+  "duration": 58.794666666666664,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa-az-pv-1/%E5%81%87%E6%97%A5%E8%88%AA%E7%BA%BF~%E5%90%AF%E8%88%AA~_PV.ogg"
+ },
+ "doa-az-story-1": {
+  "title": "闪耀海滨漫步曲_AL",
+  "size": 1927133,
+  "duration": 93.824,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa-az-story-1/%E9%97%AA%E8%80%80%E6%B5%B7%E6%BB%A8%E6%BC%AB%E6%AD%A5%E6%9B%B2_AL.ogg"
+ },
+ "doa-song-day03": {
+  "title": "2_When I Think About You（bgm_home_day03_doaxvv）",
+  "size": 3873466,
+  "duration": 186.83733333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa-song-day03/2_When%20I%20Think%20About%20You%EF%BC%88bgm_home_day03_doaxvv%EF%BC%89.ogg"
+ },
+ "doa-song-day05": {
+  "title": "6_Put Me On Top（bgm_home_day05_doaxvv）",
+  "size": 4787803,
+  "duration": 236.88533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa-song-day05/6_Put%20Me%20On%20Top%EF%BC%88bgm_home_day05_doaxvv%EF%BC%89.ogg"
+ },
+ "doa-song-night03": {
+  "title": "9_Eye To Eye（bgm_act_night03_doaxvv）",
+  "size": 4503441,
+  "duration": 214.86933333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa-song-night03/9_Eye%20To%20Eye%EF%BC%88bgm_act_night03_doaxvv%EF%BC%89.ogg"
+ },
+ "doa-song-night06": {
+  "title": "3_Suddenly（bgm_home_night06_doaxvv）",
+  "size": 3949863,
+  "duration": 195.54133333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa-song-night06/3_Suddenly%EF%BC%88bgm_home_night06_doaxvv%EF%BC%89.ogg"
+ },
+ "doa_boss": {
+  "title": "bgm_doa_boss",
+  "size": 4417372,
+  "duration": 210.60266666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_boss/bgm_doa_boss.ogg"
+ },
+ "doa_daozhong": {
+  "title": "bgm_doa_daozhong",
+  "size": 1071180,
+  "duration": 55.104,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_daozhong/bgm_doa_daozhong.ogg"
+ },
+ "doa_guanqia": {
+  "title": "bgm_doa_guanqia",
+  "size": 3120474,
+  "duration": 142.656,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_guanqia/bgm_doa_guanqia.ogg"
+ },
+ "doa_huanzhuang": {
+  "title": "bgm_doa_huanzhuang",
+  "size": 2641528,
+  "duration": 117.568,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_huanzhuang/bgm_doa_huanzhuang.ogg"
+ },
+ "doa_main_day": {
+  "title": "bgm_doa_main_day",
+  "size": 4191897,
+  "duration": 197.12,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_main_day/bgm_doa_main_day.ogg"
+ },
+ "doa_main_night": {
+  "title": "bgm_doa_main_night",
+  "size": 3181734,
+  "duration": 142.016,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_main_night/bgm_doa_main_night.ogg"
+ },
+ "doa_minigame": {
+  "title": "bgm_doa_minigame",
+  "size": 3905500,
+  "duration": 194.15466666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_minigame/bgm_doa_minigame.ogg"
+ },
+ "doa_story1": {
+  "title": "bgm_doa_story1",
+  "size": 2051324,
+  "duration": 100.43733333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_story1/bgm_doa_story1.ogg"
+ },
+ "doa_story3": {
+  "title": "bgm_doa_story3",
+  "size": 4059014,
+  "duration": 198.25066666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_story3/bgm_doa_story3.ogg"
+ },
+ "echo-loop": {
+  "title": "声呐扫描",
+  "size": 236055,
+  "duration": 32.04353741496599,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-echo-loop/%E5%A3%B0%E5%91%90%E6%89%AB%E6%8F%8F.ogg"
+ },
+ "guangbo": {
+  "title": "guangbo",
+  "size": 167631,
+  "duration": 9.557333333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-guangbo/guangbo.ogg"
+ },
+ "holo-aqua": {
+  "title": "holo_湊阿库娅_楽しい時間はあっという間に",
+  "size": 2157158,
+  "duration": 99.00988662131519,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-aqua/holo_%E6%B9%8A%E9%98%BF%E5%BA%93%E5%A8%85_%E6%A5%BD%E3%81%97%E3%81%84%E6%99%82%E9%96%93%E3%81%AF%E3%81%82%E3%81%A3%E3%81%A8%E3%81%84%E3%81%86%E9%96%93%E3%81%AB.ogg"
+ },
+ "holo-ayame": {
+  "title": "holo_百鬼绫目_Yumesakura【和風EDM】",
+  "size": 4658013,
+  "duration": 209.83873015873016,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-ayame/holo_%E7%99%BE%E9%AC%BC%E7%BB%AB%E7%9B%AE_Yumesakura%E3%80%90%E5%92%8C%E9%A2%A8EDM%E3%80%91.ogg"
+ },
+ "holo-control": {
+  "title": "holo_I_can't_control_my_self",
+  "size": 4121570,
+  "duration": 204.68390022675737,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-control/holo_I_can%27t_control_my_self.ogg"
+ },
+ "holo-control-inst": {
+  "title": "holo_I_can't_control_my_self_inst",
+  "size": 4088102,
+  "duration": 204.68390022675737,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-control-inst/holo_I_can%27t_control_my_self_inst.ogg"
+ },
+ "holo-fbk": {
+  "title": "holo_逋ｽ荳雁聖髮ｪ_Brand New Life_inst",
+  "size": 2881470,
+  "duration": 135.76707482993197,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-fbk/holo_%E7%99%BD%E4%B8%8A%E5%90%B9%E9%9B%AA_Brand%20New%20Life_inst.ogg"
+ },
+ "holo-fff": {
+  "title": "holo_Fake_Fake_Fake",
+  "size": 5215501,
+  "duration": 230.59736961451247,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-fff/holo_Fake_Fake_Fake.ogg"
+ },
+ "holo-fff-inst": {
+  "title": "holo_Fake_Fake_Fake_inst",
+  "size": 5072007,
+  "duration": 230.59736961451247,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-fff-inst/holo_Fake_Fake_Fake_inst.ogg"
+ },
+ "holo-inochi": {
+  "title": "holo_inochi",
+  "size": 5467524,
+  "duration": 271.6734693877551,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-inochi/holo_inochi.ogg"
+ },
+ "holo-inochi-inst": {
+  "title": "holo_inochi_inst",
+  "size": 5353750,
+  "duration": 271.6734693877551,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-inochi-inst/holo_inochi_inst.ogg"
+ },
+ "holo-matsuri": {
+  "title": "holo_螟剰牡逾ｭ_縺顔･ｭ繧翫ョ繧｣繧ｹ繧ｳ",
+  "size": 2943812,
+  "duration": 133.42185941043084,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-matsuri/holo_%E5%A4%8F%E8%89%B2%E7%A5%AD_%E3%81%8A%E7%A5%AD%E3%82%8A%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3.ogg"
+ },
+ "holo-mio": {
+  "title": "holo_螟ｧ逾樊ｾｪ_Hometown",
+  "size": 2036838,
+  "duration": 87.33024943310657,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-mio/holo_%E5%A4%A7%E7%A5%9E%E6%BE%AA_Hometown.ogg"
+ },
+ "holo-shion": {
+  "title": "holo_邏ｫ蜥ｲ隸鈴浹_Shopping day",
+  "size": 2185582,
+  "duration": 104.35047619047619,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-shion/holo_%E7%B4%AB%E5%92%B2%E8%AF%97%E9%9F%B3_Shopping%20day.ogg"
+ },
+ "holo-sora": {
+  "title": "holo_时乃空_あめあがりのカレイドスコープ",
+  "size": 2985820,
+  "duration": 142.76266666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-sora/holo_%E6%97%B6%E4%B9%83%E7%A9%BA_%E3%81%82%E3%82%81%E3%81%82%E3%81%8C%E3%82%8A%E3%81%AE%E3%82%AB%E3%83%AC%E3%82%A4%E3%83%89%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97.ogg"
+ },
+ "holo-sss": {
+  "title": "holo_ShinySmilyStory",
+  "size": 5380091,
+  "duration": 255.72266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-sss/holo_ShinySmilyStory.ogg"
+ },
+ "holo-sss-inst": {
+  "title": "holo_ShinySmilyStory_inst",
+  "size": 5471987,
+  "duration": 255.72266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-sss-inst/holo_ShinySmilyStory_inst.ogg"
+ },
+ "holo-tokiwa": {
+  "title": "holo_TOKIWA",
+  "size": 2651332,
+  "duration": 118.72362811791383,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-holo-tokiwa/holo_TOKIWA.ogg"
+ },
+ "hunhe-battle": {
+  "title": "bgm-hunhe-battle",
+  "size": 2356228,
+  "duration": 118.39854875283447,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-hunhe-battle/bgm-hunhe-battle.ogg"
+ },
+ "hunhe-boss": {
+  "title": "bgm-hunhe-boss",
+  "size": 2411078,
+  "duration": 120.02394557823129,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-hunhe-boss/bgm-hunhe-boss.ogg"
+ },
+ "hunhe-eagle": {
+  "title": "07輝ける大海を征く翼　～EAGLEUNION",
+  "size": 2104814,
+  "duration": 103.01866666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-hunhe-eagle/07%E8%BC%9D%E3%81%91%E3%82%8B%E5%A4%A7%E6%B5%B7%E3%82%92%E5%BE%81%E3%81%8F%E7%BF%BC%20%EF%BD%9EEAGLEUNION.ogg"
+ },
+ "hunhe-level": {
+  "title": "bgm-hunhe-level",
+  "size": 2429953,
+  "duration": 127.75619047619048,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-hunhe-level/bgm-hunhe-level.ogg"
+ },
+ "hunhe-story": {
+  "title": "BGM002",
+  "size": 1680004,
+  "duration": 90.96533333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-hunhe-story/BGM002.ogg"
+ },
+ "idol-bluespirit-inst": {
+  "title": "Blue Spirit ShortSize Inst Mixed",
+  "size": 2088649,
+  "duration": 107.648,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idol-bluespirit-inst/Blue%20Spirit%20ShortSize%20Inst%20Mixed.ogg"
+ },
+ "idol-inorinouta-inst": {
+  "title": "逾医ｊ繝弱え繧ｿ ShortSize Inst Mixed",
+  "size": 2972385,
+  "duration": 145.00266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idol-inorinouta-inst/%E7%A5%88%E3%82%8A%E3%83%8E%E3%82%A6%E3%82%BF%20ShortSize%20Inst%20Mixed.ogg"
+ },
+ "idol-kannjouloyalty-inst": {
+  "title": "濶ｦ荳貝OYALTY ShortSize Inst Mixed",
+  "size": 2037578,
+  "duration": 106.19733333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idol-kannjouloyalty-inst/%E8%89%A6%E4%B8%8ALOYALTY%20ShortSize%20Inst%20Mixed.ogg"
+ },
+ "idol-wishness-inst": {
+  "title": "繧｢繧ｺ繝ｼ繝ｫ繝ｬ繝ｼ繝ｳ_WISHNESS_ShortSize_Final_Inst",
+  "size": 2032564,
+  "duration": 99.136,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idol-wishness-inst/%E3%82%A2%E3%82%BA%E3%83%BC%E3%83%AB%E3%83%AC%E3%83%BC%E3%83%B3_WISHNESS_ShortSize_Final_Inst.ogg"
+ },
+ "idom-appeal": {
+  "title": "APPEAL_RMX",
+  "size": 1416681,
+  "duration": 64.48181405895691,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idom-appeal/APPEAL_RMX.ogg"
+ },
+ "idom-gomyway": {
+  "title": "34 GO MY WAY!! (SHORT VERSION)",
+  "size": 2606444,
+  "duration": 123.78557823129252,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idom-gomyway/34%20GO%20MY%20WAY%21%21%20%28SHORT%20VERSION%29.ogg"
+ },
+ "idom-mainbgm": {
+  "title": "MAINBGM_RMX",
+  "size": 2527986,
+  "duration": 116.74993197278911,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idom-mainbgm/MAINBGM_RMX.ogg"
+ },
+ "idom-speed": {
+  "title": "SPEED_RMX",
+  "size": 1624175,
+  "duration": 76.69551020408163,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idom-speed/SPEED_RMX.ogg"
+ },
+ "idom-tender": {
+  "title": "TENDER_RMX",
+  "size": 1984844,
+  "duration": 91.50984126984127,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idom-tender/TENDER_RMX.ogg"
+ },
+ "idom-theidolm@ster": {
+  "title": "THE IDOLM@STER(Movie ver)",
+  "size": 3535801,
+  "duration": 167.8338321995465,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idom-theidolm%40ster/THE%20IDOLM%40STER%28Movie%20ver%29.ogg"
+ },
+ "idom-thinking": {
+  "title": "THINKING_RMX",
+  "size": 980549,
+  "duration": 49.11020408163265,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idom-thinking/THINKING_RMX.ogg"
+ },
+ "idom-town": {
+  "title": "TOWN_RMX",
+  "size": 2427954,
+  "duration": 109.04090702947846,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-idom-town/TOWN_RMX.ogg"
+ },
+ "level": {
+  "title": "BGM3-出征-循环",
+  "size": 2271852,
+  "duration": 108.8087074829932,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-level/BGM3-%E5%87%BA%E5%BE%81-%E5%BE%AA%E7%8E%AF.ogg"
+ },
+ "level-french1": {
+  "title": "bgm-level-freanch1",
+  "size": 2666569,
+  "duration": 125.38775510204081,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-level-french1/bgm-level-freanch1.ogg"
+ },
+ "level-french2": {
+  "title": "bgm-level-french2",
+  "size": 1994472,
+  "duration": 94.22657596371882,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-level-french2/bgm-level-french2.ogg"
+ },
+ "level-nep": {
+  "title": "nepu_001_Sailing Of A Day dream",
+  "size": 3061788,
+  "duration": 139.92533333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-level-nep/nepu_001_Sailing%20Of%20A%20Day%20dream.ogg"
+ },
+ "level-nep2": {
+  "title": "nepu_037_WILL BE VENUS_1411",
+  "size": 2828024,
+  "duration": 139.45904761904762,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-level-nep2/nepu_037_WILL%20BE%20VENUS_1411.ogg"
+ },
+ "level-uta": {
+  "title": "uta-level-乱世の到来",
+  "size": 3589302,
+  "duration": 179.86176870748298,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-level-uta/uta-level-%E4%B9%B1%E4%B8%96%E3%81%AE%E5%88%B0%E6%9D%A5.ogg"
+ },
+ "level02": {
+  "title": "AL_battle_normal",
+  "size": 1203459,
+  "duration": 63.0421768707483,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-level02/AL_battle_normal.ogg"
+ },
+ "level03": {
+  "title": "皇家主场BGM",
+  "size": 3411094,
+  "duration": 171.45614512471656,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-level03/%E7%9A%87%E5%AE%B6%E4%B8%BB%E5%9C%BABGM.ogg"
+ },
+ "login": {
+  "title": "BGM12-逋ｻ蠖慕阜髱｢",
+  "size": 1325915,
+  "duration": 66.08399092970521,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login/BGM12-%E7%99%BB%E5%BD%95%E7%95%8C%E9%9D%A2.ogg"
+ },
+ "login-2022401jp": {
+  "title": "Azurlane2022_BGM16_EDEN_2mix_0214",
+  "size": 2093297,
+  "duration": 102.272,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login-2022401jp/Azurlane2022_BGM16_EDEN_2mix_0214.ogg"
+ },
+ "login-2022401us": {
+  "title": "Azur Lane - Remix - Loading Page JoJo April Fools - SMAMIX1B (Vocals Up)",
+  "size": 3326081,
+  "duration": 157.94213151927437,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login-2022401us/Azur%20Lane%20-%20Remix%20-%20Loading%20Page%20JoJo%20April%20Fools%20-%20SMAMIX1B%20%28Vocals%20Up%29.ogg"
+ },
+ "login-20240401jp": {
+  "title": "AZ6_M6_2mix_20240220",
+  "size": 2177345,
+  "duration": 120.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login-20240401jp/AZ6_M6_2mix_20240220.ogg"
+ },
+ "login-20240401us": {
+  "title": "24年美服愚人节-热烈的碧海决斗者",
+  "size": 2022592,
+  "duration": 102.42133333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login-20240401us/24%E5%B9%B4%E7%BE%8E%E6%9C%8D%E6%84%9A%E4%BA%BA%E8%8A%82-%E7%83%AD%E7%83%88%E7%9A%84%E7%A2%A7%E6%B5%B7%E5%86%B3%E6%96%97%E8%80%85.ogg"
+ },
+ "login-20250401us": {
+  "title": "25年美服愚人节-决战机甲准备中",
+  "size": 1601884,
+  "duration": 82.304,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login-20250401us/25%E5%B9%B4%E7%BE%8E%E6%9C%8D%E6%84%9A%E4%BA%BA%E8%8A%82-%E5%86%B3%E6%88%98%E6%9C%BA%E7%94%B2%E5%87%86%E5%A4%87%E4%B8%AD.ogg"
+ },
+ "login-20260401us": {
+  "title": "26年美服愚人节-魔法☆启航",
+  "size": 2289949,
+  "duration": 108.59972789115646,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": null
+ },
+ "login-jp-20230914": {
+  "title": "日服6周年登陆界面主题曲",
+  "size": 1975031,
+  "duration": 95.296,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login-jp-20230914/%E6%97%A5%E6%9C%8D6%E5%91%A8%E5%B9%B4%E7%99%BB%E9%99%86%E7%95%8C%E9%9D%A2%E4%B8%BB%E9%A2%98%E6%9B%B2.ogg"
+ },
+ "login-orchestral-ver": {
+  "title": "azln_qo_pr_azjam_蜃ｺ闊ｪ_豈肴ｸｯ",
+  "size": 2766810,
+  "duration": 148.01066666666668,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login-orchestral-ver/azln_qo_pr_azjam_%E5%87%BA%E8%88%AA_%E6%AF%8D%E6%B8%AF.ogg"
+ },
+ "login_0401": {
+  "title": "8bit",
+  "size": 1461543,
+  "duration": 64.2960544217687,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login_0401/8bit.ogg"
+ },
+ "login_us_0401": {
+  "title": "login_us_0401",
+  "size": 3101405,
+  "duration": 160.264126984127,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login_us_0401/login_us_0401.ogg"
+ },
+ "logo-amagi": {
+  "title": "闍咲ｺ｢蜊ｰ雎｡_AZ",
+  "size": 413194,
+  "duration": 21.504,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-logo-amagi/%E8%8B%8D%E7%BA%A2%E5%8D%B0%E8%B1%A1_AZ.ogg"
+ },
+ "main": {
+  "title": "BGM-荳ｻ逡碁擇17-5-12",
+  "size": 1257052,
+  "duration": 56.726349206349205,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main/BGM-%E4%B8%BB%E7%95%8C%E9%9D%A217-5-12.ogg"
+ },
+ "main-arbitrationsystem-theme": {
+  "title": "14_莉ｲ陬∵惻蜈ｳ",
+  "size": 2714306,
+  "duration": 131.56426303854875,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-arbitrationsystem-theme/14_%E4%BB%B2%E8%A3%81%E6%9C%BA%E5%85%B3.ogg"
+ },
+ "main-ashes-theme": {
+  "title": "12_菴咏Ξ_2",
+  "size": 2296472,
+  "duration": 116.26231292517006,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-ashes-theme/12_%E4%BD%99%E7%83%AC_2.ogg"
+ },
+ "main-christmas": {
+  "title": "BGM-圣诞",
+  "size": 2585881,
+  "duration": 116.88925170068028,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-christmas/BGM-%E5%9C%A3%E8%AF%9E.ogg"
+ },
+ "main-chunjie": {
+  "title": "bgm-spring",
+  "size": 1673789,
+  "duration": 78.39056689342404,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-chunjie/bgm-spring.ogg"
+ },
+ "main-chunjie-pv": {
+  "title": "main-chunjie-pv",
+  "size": 3243222,
+  "duration": 157.5241723356009,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-chunjie-pv/main-chunjie-pv.ogg"
+ },
+ "main-chunjie2": {
+  "title": "spring_2021",
+  "size": 2901804,
+  "duration": 136.98133333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-chunjie2/spring_2021.ogg"
+ },
+ "main-chunjie3": {
+  "title": "main-chunjie3",
+  "size": 2413559,
+  "duration": 117.60907029478459,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-chunjie3/main-chunjie3.ogg"
+ },
+ "main-chunjie4-1": {
+  "title": "main-chunjie4-1",
+  "size": 884123,
+  "duration": 44.00181405895692,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-chunjie4-1/main-chunjie4-1.ogg"
+ },
+ "main-chunjie4-2": {
+  "title": "main-chunjie4-2",
+  "size": 1875218,
+  "duration": 90.67392290249433,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-chunjie4-2/main-chunjie4-2.ogg"
+ },
+ "main-chunjie5-1": {
+  "title": "寰昌宇定家事忙_G",
+  "size": 1807157,
+  "duration": 87.51600907029479,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-chunjie5-1/%E5%AF%B0%E6%98%8C%E5%AE%87%E5%AE%9A%E5%AE%B6%E4%BA%8B%E5%BF%99_G.K_PV.ogg"
+ },
+ "main-newyear": {
+  "title": "bgm-譁ｰ蟷ｴ2",
+  "size": 2437825,
+  "duration": 123.43727891156463,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-newyear/bgm-%E6%96%B0%E5%B9%B42.ogg"
+ },
+ "main-seaandsun": {
+  "title": "海风与夏日的无人岛_G",
+  "size": 2102231,
+  "duration": 99.008,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-seaandsun/%E6%B5%B7%E9%A3%8E%E4%B8%8E%E5%A4%8F%E6%97%A5%E7%9A%84%E6%97%A0%E4%BA%BA%E5%B2%9B_G.K_PV.ogg"
+ },
+ "main-uta": {
+  "title": "uta-main-ウタツグミ",
+  "size": 4449933,
+  "duration": 204.21950113378685,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-main-uta/uta-main-%E3%82%A6%E3%82%BF%E3%83%84%E3%82%B0%E3%83%9F.ogg"
+ },
+ "map-longgong": {
+  "title": "map-longgong",
+  "size": 1795944,
+  "duration": 92.33066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-map-longgong/map-longgong.ogg"
+ },
+ "musashi-1": {
+  "title": "bgm-musashi-1",
+  "size": 1971102,
+  "duration": 90.816,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-musashi-1/bgm-musashi-1.ogg"
+ },
+ "musashi-2": {
+  "title": "bgm-musashi-2",
+  "size": 3021533,
+  "duration": 150.50666666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-musashi-2/bgm-musashi-2.ogg"
+ },
+ "nagato-boss": {
+  "title": "nagato_boss",
+  "size": 2525049,
+  "duration": 126.1772335600907,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nagato-boss/nagato_boss.ogg"
+ },
+ "nagato-map": {
+  "title": "nagato_map",
+  "size": 3042329,
+  "duration": 144.63709750566895,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nagato-map/nagato_map.ogg"
+ },
+ "newyear": {
+  "title": "BGM-譁ｰ蟷ｴ",
+  "size": 1938952,
+  "duration": 94.43555555555555,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-newyear/BGM-%E6%96%B0%E5%B9%B4.ogg"
+ },
+ "newyear2": {
+  "title": "BGM-譁ｰ蟷ｴ",
+  "size": 1938952,
+  "duration": 94.43555555555555,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-newyear2/BGM-%E6%96%B0%E5%B9%B4.ogg"
+ },
+ "qe-ova-1": {
+  "title": "01_Divertimento",
+  "size": 1938660,
+  "duration": 103.76533333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-qe-ova-1/01_Divertimento.ogg"
+ },
+ "qe-ova-10": {
+  "title": "10_Barcarole con gioia",
+  "size": 2288116,
+  "duration": 119.63733333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-qe-ova-10/10_Barcarole%20con%20gioia.ogg"
+ },
+ "qe-ova-12": {
+  "title": "12_Merci mille fois",
+  "size": 1565218,
+  "duration": 82.77333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-qe-ova-12/12_Merci%20mille%20fois.ogg"
+ },
+ "qe-ova-13": {
+  "title": "13_Trèfle à quatre feuilles_48000_24",
+  "size": 2125481,
+  "duration": 105.25866666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-qe-ova-13/13_Tr%C3%A8fle%20%C3%A0%20quatre%20feuilles_48000_24.ogg"
+ },
+ "qe-ova-15": {
+  "title": "15_Waltz of Water Ripples (Elizabeth size)",
+  "size": 825486,
+  "duration": 41.00266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-qe-ova-15/15_Waltz%20of%20Water%20Ripples%20%28Elizabeth%20size%29.ogg"
+ },
+ "qe-ova-2": {
+  "title": "02_Waltz of Water Ripples",
+  "size": 1819379,
+  "duration": 93.504,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-qe-ova-2/02_Waltz%20of%20Water%20Ripples.ogg"
+ },
+ "qe-ova-3": {
+  "title": "03_Minuetto",
+  "size": 2492978,
+  "duration": 123.008,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-qe-ova-3/03_Minuetto.ogg"
+ },
+ "qe-ova-4": {
+  "title": "04_March Scherzando",
+  "size": 2045561,
+  "duration": 107.75466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-qe-ova-4/04_March%20Scherzando.ogg"
+ },
+ "qe-ova-9": {
+  "title": "09_Allegro alla marcia",
+  "size": 1527381,
+  "duration": 81.77066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-qe-ova-9/09_Allegro%20alla%20marcia.ogg"
+ },
+ "ryza-1": {
+  "title": "ryza-1",
+  "size": 2944680,
+  "duration": 147.24266666666668,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-1/ryza-1.ogg"
+ },
+ "ryza-10": {
+  "title": "ryza-10",
+  "size": 1010138,
+  "duration": 51.584,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-10/ryza-10.ogg"
+ },
+ "ryza-11": {
+  "title": "ryza-11",
+  "size": 1727302,
+  "duration": 82.688,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-11/ryza-11.ogg"
+ },
+ "ryza-12": {
+  "title": "ryza-12",
+  "size": 688925,
+  "duration": 38.165333333333336,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-12/ryza-12.ogg"
+ },
+ "ryza-13": {
+  "title": "ryza-13",
+  "size": 1987971,
+  "duration": 97.68533333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-13/ryza-13.ogg"
+ },
+ "ryza-2": {
+  "title": "ryza-2",
+  "size": 2037578,
+  "duration": 96.96,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-2/ryza-2.ogg"
+ },
+ "ryza-3": {
+  "title": "ryza-3",
+  "size": 2788594,
+  "duration": 146.19733333333335,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-3/ryza-3.ogg"
+ },
+ "ryza-4": {
+  "title": "ryza-4",
+  "size": 2755299,
+  "duration": 127.808,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-4/ryza-4.ogg"
+ },
+ "ryza-5": {
+  "title": "ryza-5",
+  "size": 2372181,
+  "duration": 120.064,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-5/ryza-5.ogg"
+ },
+ "ryza-6": {
+  "title": "ryza-6",
+  "size": 2729493,
+  "duration": 135.50933333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-6/ryza-6.ogg"
+ },
+ "ryza-7": {
+  "title": "ryza-7",
+  "size": 2539917,
+  "duration": 124.8,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-7/ryza-7.ogg"
+ },
+ "ryza-8": {
+  "title": "ryza-8",
+  "size": 3203665,
+  "duration": 164.13866666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-8/ryza-8.ogg"
+ },
+ "ryza-9": {
+  "title": "ryza-9",
+  "size": 3249897,
+  "duration": 160.93866666666668,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-9/ryza-9.ogg"
+ },
+ "ryza-az-battle": {
+  "title": "ryza-az-battle",
+  "size": 2415068,
+  "duration": 116.33197278911565,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-az-battle/ryza-az-battle.ogg"
+ },
+ "ryza-az-pv": {
+  "title": "ryza-az-pv",
+  "size": 1891149,
+  "duration": 97.15229024943311,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-az-pv/ryza-az-pv.ogg"
+ },
+ "ryza-az-theme": {
+  "title": "ryza-az-theme",
+  "size": 2463909,
+  "duration": 121.1849433106576,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ryza-az-theme/ryza-az-theme.ogg"
+ },
+ "sailawayjustice": {
+  "title": "繧｢繧ｺ繝ｼ繝ｫ繝ｬ繝ｼ繝ｳ_Sail Away Justice_Final mix",
+  "size": 4823987,
+  "duration": 233.94133333333335,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sailawayjustice/%E3%82%A2%E3%82%BA%E3%83%BC%E3%83%AB%E3%83%AC%E3%83%BC%E3%83%B3_Sail%20Away%20Justice_Final%20mix.ogg"
+ },
+ "sailawayjustice-inst": {
+  "title": "繧｢繧ｺ繝ｼ繝ｫ繝ｬ繝ｼ繝ｳ_Sail Away Justice_Final mix_inst",
+  "size": 4756859,
+  "duration": 233.94133333333335,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sailawayjustice-inst/%E3%82%A2%E3%82%BA%E3%83%BC%E3%83%AB%E3%83%AC%E3%83%BC%E3%83%B3_Sail%20Away%20Justice_Final%20mix_inst.ogg"
+ },
+ "sk-az-battle": {
+  "title": "突入！风云城！_G",
+  "size": 2540235,
+  "duration": 116.63383219954649,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-az-battle/%E7%AA%81%E5%85%A5%EF%BC%81%E9%A3%8E%E4%BA%91%E5%9F%8E%EF%BC%81_G.K_loop.ogg"
+ },
+ "sk-az-battle-2": {
+  "title": "激战！风云城！_eden5th11",
+  "size": 1857303,
+  "duration": 90.688,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-az-battle-2/%E6%BF%80%E6%88%98%EF%BC%81%E9%A3%8E%E4%BA%91%E5%9F%8E%EF%BC%81_eden5th11.ogg"
+ },
+ "sk-az-battle-boss": {
+  "title": "实验型战忍机铠武装_G",
+  "size": 2199585,
+  "duration": 112.57034013605443,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-az-battle-boss/%E5%AE%9E%E9%AA%8C%E5%9E%8B%E6%88%98%E5%BF%8D%E6%9C%BA%E9%93%A0%E6%AD%A6%E8%A3%85_G.K_loop.ogg"
+ },
+ "sk-az-pv1": {
+  "title": "闪乱缤纷大作战_G",
+  "size": 1264357,
+  "duration": 67.87192743764173,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-az-pv1/%E9%97%AA%E4%B9%B1%E7%BC%A4%E7%BA%B7%E5%A4%A7%E4%BD%9C%E6%88%98_G.K_PV.ogg"
+ },
+ "sk-az-pv2": {
+  "title": "悠然夏日_G",
+  "size": 1328100,
+  "duration": 62.902857142857144,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-az-pv2/%E6%82%A0%E7%84%B6%E5%A4%8F%E6%97%A5_G.K_PV.ogg"
+ },
+ "sk-az-story": {
+  "title": "闍埼略鬟惹ｺ大沁_G",
+  "size": 2497979,
+  "duration": 120.55800453514739,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-az-story/%E8%8B%8D%E9%97%AA%E9%A3%8E%E4%BA%91%E5%9F%8E_G.K.ogg"
+ },
+ "sk-gachamenu": {
+  "title": "sk-gachamenu",
+  "size": 1259784,
+  "duration": 57.55733333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-gachamenu/sk-gachamenu.ogg"
+ },
+ "sk-home": {
+  "title": "sk-home",
+  "size": 1309575,
+  "duration": 62.86933333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-home/sk-home.ogg"
+ },
+ "sk-menu": {
+  "title": "sk-menu",
+  "size": 1418032,
+  "duration": 63.59466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-menu/sk-menu.ogg"
+ },
+ "sk-theme": {
+  "title": "sk-豎滓虻縺ｮ闖ｯ",
+  "size": 1779460,
+  "duration": 78.36734693877551,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-theme/sk-%E6%B1%9F%E6%88%B8%E3%81%AE%E8%8F%AF.ogg"
+ },
+ "sk-theme-gessen": {
+  "title": "sk-theme-gessen",
+  "size": 1516502,
+  "duration": 64.72533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-theme-gessen/sk-theme-gessen.ogg"
+ },
+ "sk-theme-guren": {
+  "title": "sk-theme-guren",
+  "size": 1393391,
+  "duration": 64.17066666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-theme-guren/sk-theme-guren.ogg"
+ },
+ "sk-theme-hanzo": {
+  "title": "sk-theme-hanzo",
+  "size": 1404939,
+  "duration": 65.62133333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-theme-hanzo/sk-theme-hanzo.ogg"
+ },
+ "sk-theme-hebijo": {
+  "title": "sk-theme-hebijo",
+  "size": 1378659,
+  "duration": 65.10933333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-theme-hebijo/sk-theme-hebijo.ogg"
+ },
+ "sk-theme-touno": {
+  "title": "sk-theme-touno",
+  "size": 1237458,
+  "duration": 61.717333333333336,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-sk-theme-touno/sk-theme-touno.ogg"
+ },
+ "song-alizarin-full": {
+  "title": "逶ｲ逶ｮ繝ｪ繝輔Ξ繧､繝ｳ_FinalMix[Full]",
+  "size": 4782883,
+  "duration": 234.688,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song-alizarin-full/%E7%9B%B2%E7%9B%AE%E3%83%AA%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3_FinalMix%5BFull%5D.ogg"
+ },
+ "song-alizarin-full-inst": {
+  "title": "逶ｲ逶ｮ繝ｪ繝輔Ξ繧､繝ｳ_FinalInst[Full]",
+  "size": 4833538,
+  "duration": 234.688,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song-alizarin-full-inst/%E7%9B%B2%E7%9B%AE%E3%83%AA%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3_FinalInst%5BFull%5D.ogg"
+ },
+ "song-cyanidin-full": {
+  "title": "辟｡髯仙､ｧHearT_FinalMix[Full]",
+  "size": 4537504,
+  "duration": 213.696,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song-cyanidin-full/%E7%84%A1%E9%99%90%E5%A4%A7HearT_FinalMix%5BFull%5D.ogg"
+ },
+ "song-cyanidin-full-inst": {
+  "title": "辟｡髯仙､ｧHearT_FinalInst[Full]",
+  "size": 4624072,
+  "duration": 213.696,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song-cyanidin-full-inst/%E7%84%A1%E9%99%90%E5%A4%A7HearT_FinalInst%5BFull%5D.ogg"
+ },
+ "song01": {
+  "title": "s01_band",
+  "size": 2181586,
+  "duration": 103.424,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song01/s01_band.ogg"
+ },
+ "song02": {
+  "title": "s02_私はNo_1！",
+  "size": 1661321,
+  "duration": 78.99428571428571,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song02/s02_%E7%A7%81%E3%81%AFNo_1%EF%BC%81.ogg"
+ },
+ "song03": {
+  "title": "s03_Unicorn_FinalMix",
+  "size": 3168494,
+  "duration": 156.13097505668935,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song03/s03_Unicorn_FinalMix.ogg"
+ },
+ "song04": {
+  "title": "s04_Phantom9",
+  "size": 2367525,
+  "duration": 119.89333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song04/s04_Phantom9.ogg"
+ },
+ "song05": {
+  "title": "s05_Cleveland_13 BRIGHT BATTLE STARS",
+  "size": 2093074,
+  "duration": 104.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song05/s05_Cleveland_13%20BRIGHT%20BATTLE%20STARS.ogg"
+ },
+ "song06": {
+  "title": "Blue Spirit ShortSize Final Mixed",
+  "size": 2108250,
+  "duration": 107.648,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song06/Blue%20Spirit%20ShortSize%20Final%20Mixed.ogg"
+ },
+ "song07": {
+  "title": "逾医ｊ繝弱え繧ｿ ShortSize Final Mixed",
+  "size": 2937911,
+  "duration": 145.00266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song07/%E7%A5%88%E3%82%8A%E3%83%8E%E3%82%A6%E3%82%BF%20ShortSize%20Final%20Mixed.ogg"
+ },
+ "song08": {
+  "title": "濶ｦ荳貝OYALTY ShortSize Final Mixed",
+  "size": 2049752,
+  "duration": 106.19733333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song08/%E8%89%A6%E4%B8%8ALOYALTY%20ShortSize%20Final%20Mixed.ogg"
+ },
+ "song09": {
+  "title": "加斯科涅remix_short",
+  "size": 2174970,
+  "duration": 104.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song09/%E5%8A%A0%E6%96%AF%E7%A7%91%E6%B6%85remix_short.ogg"
+ },
+ "song10": {
+  "title": "繧｢繧ｺ繝ｼ繝ｫ繝ｬ繝ｼ繝ｳ_WISHNESS_ShortSize_Final",
+  "size": 2060053,
+  "duration": 99.136,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song10/%E3%82%A2%E3%82%BA%E3%83%BC%E3%83%AB%E3%83%AC%E3%83%BC%E3%83%B3_WISHNESS_ShortSize_Final.ogg"
+ },
+ "song11": {
+  "title": "辟｡髯仙､ｧHearT_Short_FinalMix[9632]",
+  "size": 2118370,
+  "duration": 102.208,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song11/%E7%84%A1%E9%99%90%E5%A4%A7HearT_Short_FinalMix%5B9632%5D.ogg"
+ },
+ "song12": {
+  "title": "逶ｲ逶ｮ繝ｪ繝輔Ξ繧､繝ｳ_FinalMix[GameSize]",
+  "size": 1921305,
+  "duration": 96.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-song12/%E7%9B%B2%E7%9B%AE%E3%83%AA%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3_FinalMix%5BGameSize%5D.ogg"
+ },
+ "ssss-1114a": {
+  "title": "ssss-1114A",
+  "size": 3007638,
+  "duration": 158.03501133786847,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ssss-1114a/ssss-1114A.ogg"
+ },
+ "ssss-az-battle": {
+  "title": "ssss-az-battle",
+  "size": 2680562,
+  "duration": 123.43727891156463,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ssss-az-battle/ssss-az-battle.ogg"
+ },
+ "ssss-az-battle-boss": {
+  "title": "ssss-az-battle-boss",
+  "size": 2529614,
+  "duration": 114.72979591836734,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ssss-az-battle-boss/ssss-az-battle-boss.ogg"
+ },
+ "ssss-az-pv": {
+  "title": "ssss-az-pv",
+  "size": 2726556,
+  "duration": 123.83201814058957,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ssss-az-pv/ssss-az-pv.ogg"
+ },
+ "ssss-az-story": {
+  "title": "ssss-az-story",
+  "size": 2493399,
+  "duration": 121.20816326530613,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ssss-az-story/ssss-az-story.ogg"
+ },
+ "ssss-strobememory": {
+  "title": "ssss-StrobeMemory",
+  "size": 5839081,
+  "duration": 283.49242630385487,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-ssss-strobememory/ssss-StrobeMemory.ogg"
+ },
+ "star": {
+  "title": "05 髮ｪ荵玖干2",
+  "size": 1996148,
+  "duration": 94.89995464852608,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-star/05%20%E9%9B%AA%E4%B9%8B%E8%8A%B12.ogg"
+ },
+ "story-1": {
+  "title": "BGM10-剧情BGM1-循环",
+  "size": 2298773,
+  "duration": 105.9526530612245,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-1/BGM10-%E5%89%A7%E6%83%85BGM1-%E5%BE%AA%E7%8E%AF.ogg"
+ },
+ "story-2": {
+  "title": "BGM11-剧情BGM2-自然循环",
+  "size": 702961,
+  "duration": 35.22467120181406,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-2/BGM11-%E5%89%A7%E6%83%85BGM2-%E8%87%AA%E7%84%B6%E5%BE%AA%E7%8E%AF.ogg"
+ },
+ "story-3": {
+  "title": "BGM12-剧情BGM3-自然结尾",
+  "size": 1325917,
+  "duration": 66.08399092970521,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-3/BGM12-%E5%89%A7%E6%83%85BGM3-%E8%87%AA%E7%84%B6%E7%BB%93%E5%B0%BE.ogg"
+ },
+ "story-4": {
+  "title": "AL_theme_japanese_style_cut",
+  "size": 1239335,
+  "duration": 57.7015873015873,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-4/AL_theme_japanese_style_cut.ogg"
+ },
+ "story-5": {
+  "title": "AL_theme_siren_2_cut",
+  "size": 1356547,
+  "duration": 65.66603174603175,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-5/AL_theme_siren_2_cut.ogg"
+ },
+ "story-6": {
+  "title": "AL_theme_siren_NEW",
+  "size": 1480682,
+  "duration": 66.52517006802721,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-6/AL_theme_siren_NEW.ogg"
+ },
+ "story-7": {
+  "title": "Az_check_T2",
+  "size": 1798750,
+  "duration": 87.28380952380952,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-7/Az_check_T2.ogg"
+ },
+ "story-8": {
+  "title": "18G",
+  "size": 1851598,
+  "duration": 98.28266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-8/18G.ogg"
+ },
+ "story-afterrain-soft": {
+  "title": "晴空细雨_G",
+  "size": 1573516,
+  "duration": 75.02367346938776,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-afterrain-soft/%E6%99%B4%E7%A9%BA%E7%BB%86%E9%9B%A8_G.K_PV.ogg"
+ },
+ "story-amagi-up": {
+  "title": "苏醒的苍红之炎_AL",
+  "size": 1302804,
+  "duration": 60.116462585034014,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-amagi-up/%E8%8B%8F%E9%86%92%E7%9A%84%E8%8B%8D%E7%BA%A2%E4%B9%8B%E7%82%8E_AL.ogg"
+ },
+ "story-amahara-stage1": {
+  "title": "螟ｩ蝓滉ｹ句ｼ廟AL",
+  "size": 1732915,
+  "duration": 90.00533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-amahara-stage1/%E5%A4%A9%E5%9F%9F%E4%B9%8B%E5%BC%95_AL.ogg"
+ },
+ "story-amahara-stage2": {
+  "title": "莠第ｵｷ螟ｩ蜴歙AL_PV",
+  "size": 1868548,
+  "duration": 91.69066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-amahara-stage2/%E4%BA%91%E6%B5%B7%E5%A4%A9%E5%8E%9F_AL_PV.ogg"
+ },
+ "story-amahara-stage3": {
+  "title": "螟ｩ蜴溷ｮｴ荵神AL",
+  "size": 2064125,
+  "duration": 97.89866666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-amahara-stage3/%E5%A4%A9%E5%8E%9F%E5%AE%B4%E4%B9%90_AL.ogg"
+ },
+ "story-antarctica-serious": {
+  "title": "晦暗明星_G",
+  "size": 1726087,
+  "duration": 80.64290249433107,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-antarctica-serious/%E6%99%A6%E6%9A%97%E6%98%8E%E6%98%9F_G.K_PV.ogg"
+ },
+ "story-antix-past": {
+  "title": "陲ｫ驕怜ｿ倡噪闍ｱ髮Юshade",
+  "size": 2043267,
+  "duration": 96.9665306122449,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-antix-past/%E8%A2%AB%E9%81%97%E5%BF%98%E7%9A%84%E8%8B%B1%E9%9B%84_shade.ogg"
+ },
+ "story-battle-16bit": {
+  "title": "AZ6_M2_20240126",
+  "size": 1361134,
+  "duration": 63.89333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-battle-16bit/AZ6_M2_20240126.ogg"
+ },
+ "story-battle-16bit-sfc": {
+  "title": "AZ6_M2_SFC_20240126",
+  "size": 1166204,
+  "duration": 63.40266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-battle-16bit-sfc/AZ6_M2_SFC_20240126.ogg"
+ },
+ "story-bismark-determination": {
+  "title": "铁与血之路_G",
+  "size": 1232439,
+  "duration": 62.5081179138322,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-bismark-determination/%E9%93%81%E4%B8%8E%E8%A1%80%E4%B9%8B%E8%B7%AF_G.K_PV.ogg"
+ },
+ "story-cccp-soft": {
+  "title": "晨雾中的行军_PX",
+  "size": 2583749,
+  "duration": 124.56533333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-cccp-soft/%E6%99%A8%E9%9B%BE%E4%B8%AD%E7%9A%84%E8%A1%8C%E5%86%9B_PX.ogg"
+ },
+ "story-china": {
+  "title": "BGM-China",
+  "size": 2032876,
+  "duration": 103.392,
+  "bitrate": 150.0,
+  "sample_rate": 32000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-china/BGM-China.ogg"
+ },
+ "story-china-0226-pv": {
+  "title": "一堂春色_PV",
+  "size": 1854574,
+  "duration": 89.62133333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-china-0226-pv/%E4%B8%80%E5%A0%82%E6%98%A5%E8%89%B2_PV.ogg"
+ },
+ "story-chunjie2025-1": {
+  "title": "蜊手｣ｳ蟾ｧ陬∬ｿ取眠譏･_AL",
+  "size": 1749713,
+  "duration": 85.888,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-chunjie2025-1/%E5%8D%8E%E8%A3%B3%E5%B7%A7%E8%A3%81%E8%BF%8E%E6%96%B0%E6%98%A5_AL.ogg"
+ },
+ "story-clemenceau-judgement": {
+  "title": "宣告裁决之日_G",
+  "size": 1148183,
+  "duration": 55.913650793650795,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-clemenceau-judgement/%E5%AE%A3%E5%91%8A%E8%A3%81%E5%86%B3%E4%B9%8B%E6%97%A5_G.K_PV.ogg"
+ },
+ "story-commander-up": {
+  "title": "自变量_PX",
+  "size": 2245862,
+  "duration": 114.944,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-commander-up/%E8%87%AA%E5%8F%98%E9%87%8F_PX.ogg"
+ },
+ "story-concert-delight": {
+  "title": "庆典与金色乐音_G",
+  "size": 1908320,
+  "duration": 96.38603174603175,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-concert-delight/%E5%BA%86%E5%85%B8%E4%B8%8E%E9%87%91%E8%89%B2%E4%B9%90%E9%9F%B3_G.K_PV.ogg"
+ },
+ "story-dailyfuture-soft": {
+  "title": "譌ｧ蝓守噪螟ｩ遨ｺ_PX",
+  "size": 2523707,
+  "duration": 121.06666666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-dailyfuture-soft/%E6%97%A7%E5%9F%8E%E7%9A%84%E5%A4%A9%E7%A9%BA_PX.ogg"
+ },
+ "story-dailyfuture-upspeed": {
+  "title": "蝨ｨ霑呎律譁ｰ譛亥ｼら噪譌ｶ莉｣_shade",
+  "size": 3489891,
+  "duration": 155.9219954648526,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-dailyfuture-upspeed/%E5%9C%A8%E8%BF%99%E6%97%A5%E6%96%B0%E6%9C%88%E5%BC%82%E7%9A%84%E6%97%B6%E4%BB%A3_shade.ogg"
+ },
+ "story-darkplan": {
+  "title": "髦ｴ隹祇PX",
+  "size": 1096422,
+  "duration": 64.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-darkplan/%E9%98%B4%E8%B0%8B_PX.ogg"
+ },
+ "story-date-light": {
+  "title": "有你在的世界_PX",
+  "size": 1497050,
+  "duration": 76.82133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-date-light/%E6%9C%89%E4%BD%A0%E5%9C%A8%E7%9A%84%E4%B8%96%E7%95%8C_PX.ogg"
+ },
+ "story-dazy-style": {
+  "title": "貂ｯ蛹ｺ蝟ｧ蝴｣螟彑G",
+  "size": 1463923,
+  "duration": 70.65832199546485,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-dazy-style/%E6%B8%AF%E5%8C%BA%E5%96%A7%E5%9A%A3%E5%A4%9C_G.K_PV.ogg"
+ },
+ "story-egypt-mystic": {
+  "title": "蟆ｼ鄂玲ｲｳ荵句ｮｴ_AL",
+  "size": 936216,
+  "duration": 42.51733333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-egypt-mystic/%E5%B0%BC%E7%BD%97%E6%B2%B3%E4%B9%8B%E5%AE%B4_AL.ogg"
+ },
+ "story-enzecheng-theme": {
+  "title": "奇渊奇境_AL",
+  "size": 2291342,
+  "duration": 119.12533333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-enzecheng-theme/%E5%A5%87%E6%B8%8A%E5%A5%87%E5%A2%83_AL.ogg"
+ },
+ "story-expo-lastday": {
+  "title": "盛大的闭幕日_G",
+  "size": 1857820,
+  "duration": 95.50367346938775,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-expo-lastday/%E7%9B%9B%E5%A4%A7%E7%9A%84%E9%97%AD%E5%B9%95%E6%97%A5_G.K_PV.ogg"
+ },
+ "story-fantasyland-light": {
+  "title": "梦幻乐园的梦幻天空_AL",
+  "size": 1543081,
+  "duration": 70.05460317460317,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-fantasyland-light/%E6%A2%A6%E5%B9%BB%E4%B9%90%E5%9B%AD%E7%9A%84%E6%A2%A6%E5%B9%BB%E5%A4%A9%E7%A9%BA_AL.ogg"
+ },
+ "story-fantasyland-summer": {
+  "title": "梦幻乐园的缤纷海滩_GK_PV",
+  "size": 1791658,
+  "duration": 88.51446712018141,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-fantasyland-summer/%E6%A2%A6%E5%B9%BB%E4%B9%90%E5%9B%AD%E7%9A%84%E7%BC%A4%E7%BA%B7%E6%B5%B7%E6%BB%A9_GK_PV.ogg"
+ },
+ "story-finalbattle-unity": {
+  "title": "凡人的伟业_eden4th13",
+  "size": 2958428,
+  "duration": 149.44,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-finalbattle-unity/%E5%87%A1%E4%BA%BA%E7%9A%84%E4%BC%9F%E4%B8%9A_eden4th13.ogg"
+ },
+ "story-flowerdust-soft": {
+  "title": "汇聚于此岸之尘_PX",
+  "size": 1971523,
+  "duration": 133.35466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-flowerdust-soft/%E6%B1%87%E8%81%9A%E4%BA%8E%E6%AD%A4%E5%B2%B8%E4%B9%8B%E5%B0%98_PX.ogg"
+ },
+ "story-french": {
+  "title": "bgm-story-french",
+  "size": 1200528,
+  "duration": 105.6043537414966,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-french/bgm-story-french.ogg"
+ },
+ "story-french1": {
+  "title": "破碎之光_RN",
+  "size": 2873375,
+  "duration": 138.48380952380953,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-french1/%E7%A0%B4%E7%A2%8E%E4%B9%8B%E5%85%89_RN.ogg"
+ },
+ "story-french2": {
+  "title": "bgm-story-french2",
+  "size": 1983309,
+  "duration": 94.45877551020408,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-french2/bgm-story-french2.ogg"
+ },
+ "story-game-rhythm": {
+  "title": "貂ｯ蛹ｺ蠕句勘_EN",
+  "size": 2008212,
+  "duration": 103.50933333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-game-rhythm/%E6%B8%AF%E5%8C%BA%E5%BE%8B%E5%8A%A8_EN.ogg"
+ },
+ "story-ghostnight-fascinsting": {
+  "title": "幽灵洋馆奇妙夜_AL",
+  "size": 1367772,
+  "duration": 68.26666666666667,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-ghostnight-fascinsting/%E5%B9%BD%E7%81%B5%E6%B4%8B%E9%A6%86%E5%A5%87%E5%A6%99%E5%A4%9C_AL.ogg"
+ },
+ "story-hospital-light": {
+  "title": "明亮病房_AL",
+  "size": 956594,
+  "duration": 45.12,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-hospital-light/%E6%98%8E%E4%BA%AE%E7%97%85%E6%88%BF_AL.ogg"
+ },
+ "story-hrr": {
+  "title": "皇冠之重_AL",
+  "size": 1599151,
+  "duration": 90.688,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-hrr/%E7%9A%87%E5%86%A0%E4%B9%8B%E9%87%8D_AL.ogg"
+ },
+ "story-hrr-pv": {
+  "title": "未分晨昏的启明星_PV",
+  "size": 1012001,
+  "duration": 50.70933333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-hrr-pv/%E6%9C%AA%E5%88%86%E6%99%A8%E6%98%8F%E7%9A%84%E5%90%AF%E6%98%8E%E6%98%9F_PV.ogg"
+ },
+ "story-ironblood-light": {
+  "title": "理性与秩序之国_AL",
+  "size": 2253370,
+  "duration": 123.11466666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-ironblood-light/%E7%90%86%E6%80%A7%E4%B8%8E%E7%A7%A9%E5%BA%8F%E4%B9%8B%E5%9B%BD_AL.ogg"
+ },
+ "story-ironblood-strong": {
+  "title": "公国的铁与血_shade",
+  "size": 3016030,
+  "duration": 146.8429931972789,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-ironblood-strong/%E5%85%AC%E5%9B%BD%E7%9A%84%E9%93%81%E4%B8%8E%E8%A1%80_shade.ogg"
+ },
+ "story-island-soft": {
+  "title": "帕克菲克洋诸岛风光_PX",
+  "size": 2302966,
+  "duration": 115.42639455782313,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-island-soft/%E5%B8%95%E5%85%8B%E8%8F%B2%E5%85%8B%E6%B4%8B%E8%AF%B8%E5%B2%9B%E9%A3%8E%E5%85%89_PX.ogg"
+ },
+ "story-italy": {
+  "title": "AL005_ItalyStory1",
+  "size": 1250789,
+  "duration": 118.05024943310657,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-italy/AL005_ItalyStory1.ogg"
+ },
+ "story-kezhan-china": {
+  "title": "春满客栈~开业大吉~_AL",
+  "size": 1696681,
+  "duration": 82.38933333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-kezhan-china/%E6%98%A5%E6%BB%A1%E5%AE%A2%E6%A0%88~%E5%BC%80%E4%B8%9A%E5%A4%A7%E5%90%89~_AL.ogg"
+ },
+ "story-lightheven-up": {
+  "title": "逋ｻ荳ｴ螟ｩ蝗ｽ荵矩亳_G",
+  "size": 1183964,
+  "duration": 62.22947845804989,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-lightheven-up/%E7%99%BB%E4%B8%B4%E5%A4%A9%E5%9B%BD%E4%B9%8B%E9%98%B6_G.K_PV.ogg"
+ },
+ "story-lion-up": {
+  "title": "霎臥ｿｼ鄙泌､ｩ_PV",
+  "size": 1008984,
+  "duration": 50.45333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-lion-up/%E8%BE%89%E7%BF%BC%E7%BF%94%E5%A4%A9_PV.ogg"
+ },
+ "story-marcopolo-dream": {
+  "title": "虚伪的圣座_eden2nd14",
+  "size": 1829698,
+  "duration": 90.45333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-marcopolo-dream/%E8%99%9A%E4%BC%AA%E7%9A%84%E5%9C%A3%E5%BA%A7_eden2nd14.ogg"
+ },
+ "story-masazhusai": {
+  "title": "bgm-story-masazhusai",
+  "size": 1816098,
+  "duration": 178.70077097505668,
+  "bitrate": 88.0,
+  "sample_rate": 22050,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-masazhusai/bgm-story-masazhusai.ogg"
+ },
+ "story-mayrain": {
+  "title": "bgm-story-mayrain",
+  "size": 1524387,
+  "duration": 76.02213151927438,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-mayrain/bgm-story-mayrain.ogg"
+ },
+ "story-maystorm": {
+  "title": "bgm-story-maystorm",
+  "size": 1126834,
+  "duration": 57.35328798185941,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-maystorm/bgm-story-maystorm.ogg"
+ },
+ "story-memory-grief": {
+  "title": "褪色的琉璃_PX",
+  "size": 1885887,
+  "duration": 100.01066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-memory-grief/%E8%A4%AA%E8%89%B2%E7%9A%84%E7%90%89%E7%92%83_PX.ogg"
+ },
+ "story-midgard": {
+  "title": "story-midgard",
+  "size": 1885631,
+  "duration": 96.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-midgard/story-midgard.ogg"
+ },
+ "story-mirrorheart-mystic": {
+  "title": "髟應ｸｭ荵句ｿダshade",
+  "size": 3295847,
+  "duration": 163.0273015873016,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-mirrorheart-mystic/%E9%95%9C%E4%B8%AD%E4%B9%8B%E5%BF%83_shade.ogg"
+ },
+ "story-mmorpg": {
+  "title": "从零开始的魔王讨伐之旅_G",
+  "size": 2068453,
+  "duration": 103.00371882086168,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-mmorpg/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E7%9A%84%E9%AD%94%E7%8E%8B%E8%AE%A8%E4%BC%90%E4%B9%8B%E6%97%85_G.K_PV.ogg"
+ },
+ "story-musicanniversary-gorgeous": {
+  "title": "庆典与金色乐章_G",
+  "size": 1908320,
+  "duration": 96.38603174603175,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-musicanniversary-gorgeous/%E5%BA%86%E5%85%B8%E4%B8%8E%E9%87%91%E8%89%B2%E4%B9%90%E7%AB%A0_G.K_PV.ogg"
+ },
+ "story-nailuo-theme": {
+  "title": "螂郁誠荵区ｸ垣AL",
+  "size": 2464937,
+  "duration": 138.39092970521543,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-nailuo-theme/%E5%A5%88%E8%90%BD%E4%B9%8B%E6%B8%8A_AL.ogg"
+ },
+ "story-nepu1": {
+  "title": "nepu_024_Let's Bake The Cookie!",
+  "size": 3103318,
+  "duration": 141.48266666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-nepu1/nepu_024_Let%27s%20Bake%20The%20Cookie%21.ogg"
+ },
+ "story-nepu2": {
+  "title": "nepu_031_TUTORIAL_1411",
+  "size": 1913789,
+  "duration": 85.03147392290249,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-nepu2/nepu_031_TUTORIAL_1411.ogg"
+ },
+ "story-newsakura": {
+  "title": "譁ｰ逕滉ｹ矩｣酸PX",
+  "size": 2145679,
+  "duration": 112.81066666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-newsakura/%E6%96%B0%E7%94%9F%E4%B9%8B%E9%A3%8E_PX.ogg"
+ },
+ "story-niceship-soft": {
+  "title": "假日邮轮_G",
+  "size": 1256765,
+  "duration": 63.48335600907029,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-niceship-soft/%E5%81%87%E6%97%A5%E9%82%AE%E8%BD%AE_G.K_PV.ogg"
+ },
+ "story-ninjacity": {
+  "title": "激战！忍者之城_AL_PV",
+  "size": 2067536,
+  "duration": 98.304,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-ninjacity/%E6%BF%80%E6%88%98%EF%BC%81%E5%BF%8D%E8%80%85%E4%B9%8B%E5%9F%8E_AL_PV.ogg"
+ },
+ "story-nonightcity": {
+  "title": "暗金不夜城_G",
+  "size": 1720366,
+  "duration": 85.33333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-nonightcity/%E6%9A%97%E9%87%91%E4%B8%8D%E5%A4%9C%E5%9F%8E_G.K_PV.ogg"
+ },
+ "story-oldcastle-carnival": {
+  "title": "髮ｨ螟懃汲谺｢_G",
+  "size": 1126165,
+  "duration": 57.19074829931973,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-oldcastle-carnival/%E9%9B%A8%E5%A4%9C%E7%8B%82%E6%AC%A2_G.K_PV.ogg"
+ },
+ "story-richang": {
+  "title": "BGM1-荳ｻ逡碁擇-蠕ｪ邇ｯ",
+  "size": 1755653,
+  "duration": 91.44018140589569,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang/BGM1-%E4%B8%BB%E7%95%8C%E9%9D%A2-%E5%BE%AA%E7%8E%AF.ogg"
+ },
+ "story-richang-1": {
+  "title": "bgm-story-richang-1",
+  "size": 1713377,
+  "duration": 91.43466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-1/bgm-story-richang-1.ogg"
+ },
+ "story-richang-10": {
+  "title": "BZM_03",
+  "size": 1575498,
+  "duration": 77.20533333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-10/BZM_03.ogg"
+ },
+ "story-richang-11": {
+  "title": "BZM_06",
+  "size": 1317227,
+  "duration": 64.01741496598639,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-11/BZM_06.ogg"
+ },
+ "story-richang-12": {
+  "title": "BZM_09",
+  "size": 1789156,
+  "duration": 92.82133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-12/BZM_09.ogg"
+ },
+ "story-richang-13": {
+  "title": "BZM_16",
+  "size": 1438774,
+  "duration": 70.74133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-13/BZM_16.ogg"
+ },
+ "story-richang-2": {
+  "title": "bgm-story-richang-2",
+  "size": 1815560,
+  "duration": 93.248,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-2/bgm-story-richang-2.ogg"
+ },
+ "story-richang-3": {
+  "title": "bgm-story-richang-3",
+  "size": 2576482,
+  "duration": 129.25866666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-3/bgm-story-richang-3.ogg"
+ },
+ "story-richang-4": {
+  "title": "bgm-story-richang-4",
+  "size": 1429041,
+  "duration": 67.712,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-4/bgm-story-richang-4.ogg"
+ },
+ "story-richang-5": {
+  "title": "bgm-story-richang-5",
+  "size": 1336448,
+  "duration": 68.58666666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-5/bgm-story-richang-5.ogg"
+ },
+ "story-richang-6": {
+  "title": "bgm-story-richang-6",
+  "size": 2593757,
+  "duration": 125.80266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-6/bgm-story-richang-6.ogg"
+ },
+ "story-richang-7": {
+  "title": "bgm-story-richang-7",
+  "size": 1366900,
+  "duration": 69.248,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-7/bgm-story-richang-7.ogg"
+ },
+ "story-richang-8": {
+  "title": "bgm-story-richang-8",
+  "size": 1380124,
+  "duration": 69.99466666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-8/bgm-story-richang-8.ogg"
+ },
+ "story-richang-9": {
+  "title": "BZM_02",
+  "size": 1856542,
+  "duration": 96.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-9/BZM_02.ogg"
+ },
+ "story-richang-fashion-pv": {
+  "title": "蜈牙ｽｱ鬟主ｰ喟PV",
+  "size": 1825459,
+  "duration": 88.448,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-fashion-pv/%E5%85%89%E5%BD%B1%E9%A3%8E%E5%B0%9A_PV.ogg"
+ },
+ "story-richang-flexible": {
+  "title": "BZM_24",
+  "size": 671624,
+  "duration": 34.624,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-flexible/BZM_24.ogg"
+ },
+ "story-richang-light": {
+  "title": "證匁律譎ｴ遨ｺ_PX",
+  "size": 2699024,
+  "duration": 138.41066666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-light/%E6%9A%96%E6%97%A5%E6%99%B4%E7%A9%BA_PX.ogg"
+ },
+ "story-richang-partynight": {
+  "title": "貂ｸ謌丈ｹ句､彑AL",
+  "size": 1143755,
+  "duration": 56.384,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-partynight/%E6%B8%B8%E6%88%8F%E4%B9%8B%E5%A4%9C_AL.ogg"
+ },
+ "story-richang-quiet": {
+  "title": "BZM_05",
+  "size": 2048098,
+  "duration": 102.86933333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-quiet/BZM_05.ogg"
+ },
+ "story-richang-refreshing": {
+  "title": "譛ｬ譌･17ﾂｰC_AL",
+  "size": 1601327,
+  "duration": 75.44163265306122,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-refreshing/%E6%9C%AC%E6%97%A517%C2%B0C_AL.ogg"
+ },
+ "story-richang-relax": {
+  "title": "BZM_28",
+  "size": 1263080,
+  "duration": 69.93066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-relax/BZM_28.ogg"
+ },
+ "story-richang-rosy-short": {
+  "title": "bgm-story-richang-rosy-short",
+  "size": 1049713,
+  "duration": 53.19691609977324,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-rosy-short/bgm-story-richang-rosy-short.ogg"
+ },
+ "story-richang-softlight": {
+  "title": "story-richang-softlight",
+  "size": 1089362,
+  "duration": 59.242666666666665,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-softlight/%E6%B5%AE%E9%87%91%E6%9A%96%E6%A2%A6_PV.ogg"
+ },
+ "story-richang-sooth": {
+  "title": "BZM_29",
+  "size": 1195505,
+  "duration": 67.54133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-sooth/BZM_29.ogg"
+ },
+ "story-richang-wavelight": {
+  "title": "悠然一夏_PV",
+  "size": 1093250,
+  "duration": 52.586666666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-wavelight/%E6%82%A0%E7%84%B6%E4%B8%80%E5%A4%8F_PV.ogg"
+ },
+ "story-richang-westdaily": {
+  "title": "鄒取恪蜈ｭ蜻ｨ蟷ｴ荳ｻ鬚俶峇_90sINST_EN",
+  "size": 1893423,
+  "duration": 90.00533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-westdaily/%E7%BE%8E%E6%9C%8D%E5%85%AD%E5%91%A8%E5%B9%B4%E4%B8%BB%E9%A2%98%E6%9B%B2_90sINST_EN.ogg"
+ },
+ "story-roma-inside": {
+  "title": "bgm-story-roma-inside",
+  "size": 2433964,
+  "duration": 118.39854875283447,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-roma-inside/bgm-story-roma-inside.ogg"
+ },
+ "story-roma-outside": {
+  "title": "bgm-story-roma-outside",
+  "size": 2576522,
+  "duration": 118.16634920634921,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-roma-outside/bgm-story-roma-outside.ogg"
+ },
+ "story-room-agir": {
+  "title": "豺ｱ貂顔噪譎ｴ螟ｩ_AL",
+  "size": 1746652,
+  "duration": 90.00533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-agir/%E6%B7%B1%E6%B8%8A%E7%9A%84%E6%99%B4%E5%A4%A9_AL.ogg"
+ },
+ "story-room-anchorage": {
+  "title": "天真烂漫又好奇_AL",
+  "size": 2551356,
+  "duration": 186.68843537414966,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-anchorage/%E5%A4%A9%E7%9C%9F%E7%83%82%E6%BC%AB%E5%8F%88%E5%A5%BD%E5%A5%87_AL.ogg"
+ },
+ "story-room-bar": {
+  "title": "螳ｿ闊堺ｼ鷹隆蜷ｧ_shade",
+  "size": 2421699,
+  "duration": 116.3784126984127,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-bar/%E5%AE%BF%E8%88%8D%E4%BC%91%E9%97%B2%E5%90%A7_shade.ogg"
+ },
+ "story-room-dance-1": {
+  "title": "舞池旋律1_AL",
+  "size": 762365,
+  "duration": 36.373333333333335,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-dance-1/%E8%88%9E%E6%B1%A0%E6%97%8B%E5%BE%8B1_AL.ogg"
+ },
+ "story-room-dance-2": {
+  "title": "舞池旋律2_AL",
+  "size": 953592,
+  "duration": 50.70933333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-dance-2/%E8%88%9E%E6%B1%A0%E6%97%8B%E5%BE%8B2_AL.ogg"
+ },
+ "story-room-dance-3": {
+  "title": "舞池旋律3_AL",
+  "size": 1068784,
+  "duration": 51.712,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-dance-3/%E8%88%9E%E6%B1%A0%E6%97%8B%E5%BE%8B3_AL.ogg"
+ },
+ "story-room-newjersey": {
+  "title": "黑龙懒洋洋_AL",
+  "size": 3010234,
+  "duration": 174.6140589569161,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-newjersey/%E9%BB%91%E9%BE%99%E6%87%92%E6%B4%8B%E6%B4%8B_AL.ogg"
+ },
+ "story-room-noshiro": {
+  "title": "story-room-noshiro",
+  "size": 1763850,
+  "duration": 92.74049886621316,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-noshiro/story-room-noshiro.ogg"
+ },
+ "story-room-sirius": {
+  "title": "story-room-sirius",
+  "size": 1843433,
+  "duration": 91.5330612244898,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-sirius/story-room-sirius.ogg"
+ },
+ "story-room-taiho": {
+  "title": "今日之凤_shade",
+  "size": 1819660,
+  "duration": 89.51466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-taiho/%E4%BB%8A%E6%97%A5%E4%B9%8B%E5%87%A4_shade.ogg"
+ },
+ "story-royalnavy-serious": {
+  "title": "日不落的远征_PX",
+  "size": 1468145,
+  "duration": 76.37333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-royalnavy-serious/%E6%97%A5%E4%B8%8D%E8%90%BD%E7%9A%84%E8%BF%9C%E5%BE%81_PX.ogg"
+ },
+ "story-shenguang-holy": {
+  "title": "樊笼内的神光_AL",
+  "size": 1785723,
+  "duration": 96.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-shenguang-holy/%E6%A8%8A%E7%AC%BC%E5%86%85%E7%9A%84%E7%A5%9E%E5%85%89_AL.ogg"
+ },
+ "story-spycity-fashion": {
+  "title": "霑ｷ蠖ｩ驛ｽ蟶り｡悟勘_PV",
+  "size": 1515709,
+  "duration": 75.072,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-spycity-fashion/%E8%BF%B7%E5%BD%A9%E9%83%BD%E5%B8%82%E8%A1%8C%E5%8A%A8_PV.ogg"
+ },
+ "story-startravel": {
+  "title": "譏滄龍鬟樣ｩｰ_AL",
+  "size": 1861224,
+  "duration": 91.20798185941042,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-startravel/%E6%98%9F%E9%97%B4%E9%A3%9E%E9%A9%B0_AL.ogg"
+ },
+ "story-temepest-1": {
+  "title": "莠大｢吩ｹ倶ｸ祇G",
+  "size": 1017926,
+  "duration": 53.68453514739229,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-temepest-1/%E4%BA%91%E5%A2%99%E4%B9%8B%E4%B8%8B_G.K_PV.ogg"
+ },
+ "story-temepest-2": {
+  "title": "往日幽影_eden5th10",
+  "size": 1864286,
+  "duration": 90.00533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-temepest-2/%E5%BE%80%E6%97%A5%E5%B9%BD%E5%BD%B1_eden5th10.ogg"
+ },
+ "story-tempest-freedom": {
+  "title": "积蓄自由之光_PV",
+  "size": 1069127,
+  "duration": 51.776,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tempest-freedom/%E7%A7%AF%E8%93%84%E8%87%AA%E7%94%B1%E4%B9%8B%E5%85%89_PV.ogg"
+ },
+ "story-tempest-light": {
+  "title": "蛻ｺ遐ｴ鬟取垓荵倶ｺｺ_AL",
+  "size": 1402599,
+  "duration": 69.33478458049886,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tempest-light/%E5%88%BA%E7%A0%B4%E9%A3%8E%E6%9A%B4%E4%B9%8B%E4%BA%BA_AL.ogg"
+ },
+ "story-tempest-marching": {
+  "title": "遨ｿ雜企｣朱岑荵倶ｺｺ_AL",
+  "size": 1188791,
+  "duration": 57.608707482993196,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tempest-marching/%E7%A9%BF%E8%B6%8A%E9%A3%8E%E9%9B%A8%E4%B9%8B%E4%BA%BA_AL.ogg"
+ },
+ "story-thehierophantv": {
+  "title": "Listen to my voice_eden5th05",
+  "size": 1991242,
+  "duration": 90.00533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-thehierophantv/Listen%20to%20my%20voice_eden5th05.ogg"
+ },
+ "story-theme-sardinia": {
+  "title": "神光照耀下的撒丁尼亚_AL",
+  "size": 2493418,
+  "duration": 129.92,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-theme-sardinia/%E7%A5%9E%E5%85%89%E7%85%A7%E8%80%80%E4%B8%8B%E7%9A%84%E6%92%92%E4%B8%81%E5%B0%BC%E4%BA%9A_AL.ogg"
+ },
+ "story-tiancheng": {
+  "title": "AL005_jpStory_fin",
+  "size": 2421593,
+  "duration": 112.17560090702948,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tiancheng/AL005_jpStory_fin.ogg"
+ },
+ "story-tulipa": {
+  "title": "譁ｰ闃ｽ遐ｴ蝨滓律_AL",
+  "size": 1825258,
+  "duration": 91.22133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tulipa/%E6%96%B0%E8%8A%BD%E7%A0%B4%E5%9C%9F%E6%97%A5_AL.ogg"
+ },
+ "story-tulipa-pv": {
+  "title": "扬起郁金之旗_PV",
+  "size": 1689352,
+  "duration": 83.28533333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tulipa-pv/%E6%89%AC%E8%B5%B7%E9%83%81%E9%87%91%E4%B9%8B%E6%97%97_PV.ogg"
+ },
+ "story-unzen": {
+  "title": "须臾无间_G",
+  "size": 1178354,
+  "duration": 59.72172335600907,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-unzen/%E9%A1%BB%E8%87%BE%E6%97%A0%E9%97%B4_G.K_PV.ogg"
+ },
+ "story-unzen-heart": {
+  "title": "清明澄澈之心_G",
+  "size": 2425219,
+  "duration": 122.36916099773242,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-unzen-heart/%E6%B8%85%E6%98%8E%E6%BE%84%E6%BE%88%E4%B9%8B%E5%BF%83_G.K_loop.ogg"
+ },
+ "story-uta": {
+  "title": "uta-story-驕頑･ｽ",
+  "size": 4827053,
+  "duration": 223.3063038548753,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-uta/uta-story-%E9%81%8A%E6%A5%BD.ogg"
+ },
+ "story-villaisland-daliy": {
+  "title": "别墅岛的假日_PV",
+  "size": 1519771,
+  "duration": 71.936,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-villaisland-daliy/%E5%88%AB%E5%A2%85%E5%B2%9B%E7%9A%84%E5%81%87%E6%97%A5_PV.ogg"
+ },
+ "story-villaisland-light": {
+  "title": "重建！假日别墅岛_AL",
+  "size": 2919619,
+  "duration": 137.6,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-villaisland-light/%E9%87%8D%E5%BB%BA%EF%BC%81%E5%81%87%E6%97%A5%E5%88%AB%E5%A2%85%E5%B2%9B_AL.ogg"
+ },
+ "story-villaisland-night": {
+  "title": "别墅岛之夜_PV",
+  "size": 1125408,
+  "duration": 55.40266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-villaisland-night/%E5%88%AB%E5%A2%85%E5%B2%9B%E4%B9%8B%E5%A4%9C_PV.ogg"
+ },
+ "story-wanderingcity-future": {
+  "title": "貍ｫ貂ｸ荵句沁_AL",
+  "size": 2180617,
+  "duration": 110.48533333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-wanderingcity-future/%E6%BC%AB%E6%B8%B8%E4%B9%8B%E5%9F%8E_AL.ogg"
+ },
+ "story-wanderingcity-pv": {
+  "title": "驥咲鳩蟄先ｵ＼PV",
+  "size": 1886122,
+  "duration": 98.45333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-wanderingcity-pv/%E9%87%8D%E7%94%B5%E5%AD%90%E6%B5%81_PV.ogg"
+ },
+ "story-weimu-link": {
+  "title": "天穹乐章_AL",
+  "size": 2213049,
+  "duration": 135.808,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-weimu-link/%E5%A4%A9%E7%A9%B9%E4%B9%90%E7%AB%A0_AL.ogg"
+ },
+ "story-worldα-brokenlight": {
+  "title": "蠑ｦ荳ｭ蠕ｮ蜈雲AL",
+  "size": 1851551,
+  "duration": 108.39466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-world%CE%B1-brokenlight/%E5%BC%A6%E4%B8%AD%E5%BE%AE%E5%85%89_AL.ogg"
+ },
+ "story-worldα-grief": {
+  "title": "髦ｴ莠台ｸ狗噪蠕ｮ蜈雲PX",
+  "size": 1101601,
+  "duration": 63.08266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-world%CE%B1-grief/%E9%98%B4%E4%BA%91%E4%B8%8B%E7%9A%84%E5%BE%AE%E5%85%89_PX.ogg"
+ },
+ "story-zhangwu-china": {
+  "title": "春宴怀玉香满庭_AL",
+  "size": 2057777,
+  "duration": 96.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-zhangwu-china/%E6%98%A5%E5%AE%B4%E6%80%80%E7%8E%89%E9%A6%99%E6%BB%A1%E5%BA%AD_AL.ogg"
+ },
+ "theme": {
+  "title": "壮絶激昂_FinlMix[Main]",
+  "size": 4272735,
+  "duration": 230.72,
+  "bitrate": 150.0,
+  "sample_rate": 32000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme/%E5%A3%AE%E7%B5%B6%E6%BF%80%E6%98%82_FinlMix%5BMain%5D.ogg"
+ },
+ "theme-akagi-inside": {
+  "title": "譛ｱ郤｢髮ｨ螟彑PX",
+  "size": 2476188,
+  "duration": 113.152,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-akagi-inside/%E6%9C%B1%E7%BA%A2%E9%9B%A8%E5%A4%9C_PX.ogg"
+ },
+ "theme-akagi-meta": {
+  "title": "燃烧的彼岸花_AL",
+  "size": 2108634,
+  "duration": 108.3675283446712,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-akagi-meta/%E7%87%83%E7%83%A7%E7%9A%84%E5%BD%BC%E5%B2%B8%E8%8A%B1_AL.ogg"
+ },
+ "theme-amagi-cv": {
+  "title": "苍红的新生_PX",
+  "size": 2213700,
+  "duration": 120.27936507936508,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-amagi-cv/%E8%8B%8D%E7%BA%A2%E7%9A%84%E6%96%B0%E7%94%9F_PX.ogg"
+ },
+ "theme-antarctica": {
+  "title": "雪境迷踪_G",
+  "size": 1782891,
+  "duration": 91.44018140589569,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-antarctica/%E9%9B%AA%E5%A2%83%E8%BF%B7%E8%B8%AA_G.K_loop.ogg"
+ },
+ "theme-aostelab": {
+  "title": "彼方的星与海_2nd3",
+  "size": 1791527,
+  "duration": 90.00533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-aostelab/%E5%BD%BC%E6%96%B9%E7%9A%84%E6%98%9F%E4%B8%8E%E6%B5%B7_2nd3.ogg"
+ },
+ "theme-arbitrator-tower": {
+  "title": "theme-arbitrator-tower",
+  "size": 2143050,
+  "duration": 98.29006802721088,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-arbitrator-tower/theme-arbitrator-tower.ogg"
+ },
+ "theme-bismark-reborn": {
+  "title": "豬ｴ轣ｫ閠瑚｡契G",
+  "size": 2527228,
+  "duration": 128.01160997732427,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-bismark-reborn/%E6%B5%B4%E7%81%AB%E8%80%8C%E8%A1%8C_G.K.ogg"
+ },
+ "theme-brokenworld-sad": {
+  "title": "凋零的世界_AL",
+  "size": 2497536,
+  "duration": 132.05333333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-brokenworld-sad/%E5%87%8B%E9%9B%B6%E7%9A%84%E4%B8%96%E7%95%8C_AL.ogg"
+ },
+ "theme-camelot": {
+  "title": "theme-camelot",
+  "size": 2236935,
+  "duration": 111.82730158730159,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-camelot/theme-camelot.ogg"
+ },
+ "theme-camelot-up": {
+  "title": "卡美洛之光_G",
+  "size": 685924,
+  "duration": 34.80671201814059,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-camelot-up/%E5%8D%A1%E7%BE%8E%E6%B4%9B%E4%B9%8B%E5%85%89_G.K_PV.ogg"
+ },
+ "theme-china-jianwu": {
+  "title": "蜊手｣ｳ蟾ｧ螻募万莠矩柄_PX",
+  "size": 2572615,
+  "duration": 123.86133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-china-jianwu/%E5%8D%8E%E8%A3%B3%E5%B7%A7%E5%B1%95%E5%96%9C%E4%BA%8B%E9%95%BF_PX.ogg"
+ },
+ "theme-china-zhangwu": {
+  "title": "邇画ｻ｡譏･蜊酸PV",
+  "size": 1936780,
+  "duration": 99.41333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-china-zhangwu/%E7%8E%89%E6%BB%A1%E6%98%A5%E5%8D%8E_PV.ogg"
+ },
+ "theme-chunjie2025-2": {
+  "title": "流波卷月_AL",
+  "size": 1196867,
+  "duration": 60.288,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-chunjie2025-2/%E6%B5%81%E6%B3%A2%E5%8D%B7%E6%9C%88_AL.ogg"
+ },
+ "theme-clemenceau": {
+  "title": "Attendre et espﾃｩrer._G",
+  "size": 2422015,
+  "duration": 121.88154195011337,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-clemenceau/Attendre%20et%20esp%C3%A9rer._G.K_loop.ogg"
+ },
+ "theme-dailyfuture": {
+  "title": "bgm-theme-dailyfuture",
+  "size": 2106670,
+  "duration": 108.18176870748299,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-dailyfuture/bgm-theme-dailyfuture.ogg"
+ },
+ "theme-designfleet": {
+  "title": "theme-designfleet",
+  "size": 1533291,
+  "duration": 76.52266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-designfleet/theme-designfleet.ogg"
+ },
+ "theme-designfleet-vii": {
+  "title": "环帕克菲克洋联合计划_AL",
+  "size": 1785970,
+  "duration": 87.7946485260771,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-designfleet-vii/%E7%8E%AF%E5%B8%95%E5%85%8B%E8%8F%B2%E5%85%8B%E6%B4%8B%E8%81%94%E5%90%88%E8%AE%A1%E5%88%92_AL.ogg"
+ },
+ "theme-designshipvi": {
+  "title": "隶｡蛻剃ｺ取悴譚･_G",
+  "size": 1585363,
+  "duration": 79.41224489795918,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-designshipvi/%E8%AE%A1%E5%88%92%E4%BA%8E%E6%9C%AA%E6%9D%A5_G.K_PV.ogg"
+ },
+ "theme-donghuang": {
+  "title": "髞ｦ扈｣螻ｱ豐ｳ_AL",
+  "size": 2423653,
+  "duration": 121.1849433106576,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-donghuang/%E9%94%A6%E7%BB%A3%E5%B1%B1%E6%B2%B3_AL.ogg"
+ },
+ "theme-dos": {
+  "title": "Dimensional Ordering System_AL",
+  "size": 1903892,
+  "duration": 91.88266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-dos/Dimensional%20Ordering%20System_AL.ogg"
+ },
+ "theme-elizabeth-andmeta": {
+  "title": "髯帑ｸ狗噪闕｣蜈雲4th05",
+  "size": 1712373,
+  "duration": 88.61866666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-elizabeth-andmeta/%E9%99%9B%E4%B8%8B%E7%9A%84%E8%8D%A3%E5%85%89_4th05.ogg"
+ },
+ "theme-fool23-en": {
+  "title": "Avenger's April Fool",
+  "size": 2341158,
+  "duration": 125.568,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-fool23-en/Avenger%27s%20April%20Fool.ogg"
+ },
+ "theme-fool23-en-long": {
+  "title": "Avenger's April Fool-long",
+  "size": 2312280,
+  "duration": 124.97066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-fool23-en-long/Avenger%27s%20April%20Fool-long.ogg"
+ },
+ "theme-fool23-en-short": {
+  "title": "Avenger's April Fool-short",
+  "size": 913450,
+  "duration": 48.42666666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-fool23-en-short/Avenger%27s%20April%20Fool-short.ogg"
+ },
+ "theme-frederick": {
+  "title": "theme-frederick豺ｱ豬ｷ縺ｮ鬲泌･ｳ",
+  "size": 2784361,
+  "duration": 132.72526077097507,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-frederick/theme-frederick%E6%B7%B1%E6%B5%B7%E3%81%AE%E9%AD%94%E5%A5%B3.ogg"
+ },
+ "theme-fushun-adventure": {
+  "title": "大家一起大冒险_shade",
+  "size": 2039016,
+  "duration": 101.47120181405896,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-fushun-adventure/%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%A4%A7%E5%86%92%E9%99%A9_shade.ogg"
+ },
+ "theme-ganjisawai": {
+  "title": "风雨祭祀之舞_AL",
+  "size": 2731766,
+  "duration": 131.6107029478458,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-ganjisawai/%E9%A3%8E%E9%9B%A8%E7%A5%AD%E7%A5%80%E4%B9%8B%E8%88%9E_AL.ogg"
+ },
+ "theme-glorious-meta": {
+  "title": "蔷薇的囚徒_AL",
+  "size": 1994299,
+  "duration": 91.776,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-glorious-meta/%E8%94%B7%E8%96%87%E7%9A%84%E5%9B%9A%E5%BE%92_AL.ogg"
+ },
+ "theme-goldensea": {
+  "title": "奢华！享梦！浮金湾_AL",
+  "size": 2211607,
+  "duration": 96.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-goldensea/%E5%A5%A2%E5%8D%8E%EF%BC%81%E4%BA%AB%E6%A2%A6%EF%BC%81%E6%B5%AE%E9%87%91%E6%B9%BE_AL.ogg"
+ },
+ "theme-haitian-soft-loop": {
+  "title": "荳晁ｷｯ蠑･髻ｳ_Y_loop",
+  "size": 2912507,
+  "duration": 154.688,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-haitian-soft-loop/%E4%B8%9D%E8%B7%AF%E5%BC%A5%E9%9F%B3_Y_loop.ogg"
+ },
+ "theme-helena": {
+  "title": "海蓝色的光_AL",
+  "size": 1932789,
+  "duration": 104.27733333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-helena/%E6%B5%B7%E8%93%9D%E8%89%B2%E7%9A%84%E5%85%89_AL.ogg"
+ },
+ "theme-highseasfleet": {
+  "title": "theme-highseasfleet ",
+  "size": 1757323,
+  "duration": 91.008,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-highseasfleet/theme-highseasfleet.ogg"
+ },
+ "theme-highseasfleet-reborn": {
+  "title": "theme-highseasfleet-reborn",
+  "size": 2745047,
+  "duration": 137.76399092970522,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-highseasfleet-reborn/theme-highseasfleet-reborn.ogg"
+ },
+ "theme-hospital-deep": {
+  "title": "豺ｱ隹ｷ譚･螳｢_AL",
+  "size": 623337,
+  "duration": 30.208,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-hospital-deep/%E6%B7%B1%E8%B0%B7%E6%9D%A5%E5%AE%A2_AL.ogg"
+ },
+ "theme-hrr": {
+  "title": "theme-hrr",
+  "size": 1840032,
+  "duration": 100.01066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-hrr/%E7%A5%9E%E5%9C%A3%E8%81%94%E5%90%88%E5%B8%9D%E5%9B%BD%E4%B9%8B%E8%AF%97_AL.ogg"
+ },
+ "theme-ijndailymeeting": {
+  "title": "05_鮮やかな権謀術数",
+  "size": 3588457,
+  "duration": 169.30133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-ijndailymeeting/05_%E9%AE%AE%E3%82%84%E3%81%8B%E3%81%AA%E6%A8%A9%E8%AC%80%E8%A1%93%E6%95%B0.ogg"
+ },
+ "theme-irisangel": {
+  "title": "bgm-theme-irisangel神聖奪還",
+  "size": 1818650,
+  "duration": 89.024,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-irisangel/bgm-theme-irisangel%E7%A5%9E%E8%81%96%E5%A5%AA%E9%82%84.ogg"
+ },
+ "theme-kerguelen": {
+  "title": "蜃ｯ蟆皮尠譛礼噪鬟酸G",
+  "size": 895931,
+  "duration": 45.348571428571425,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-kerguelen/%E5%87%AF%E5%B0%94%E7%9B%96%E6%9C%97%E7%9A%84%E9%A3%8E_G.K_PV.ogg"
+ },
+ "theme-lightheven": {
+  "title": "辉光之城_AL",
+  "size": 1928629,
+  "duration": 101.49442176870748,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-lightheven/%E8%BE%89%E5%85%89%E4%B9%8B%E5%9F%8E_AL.ogg"
+ },
+ "theme-lion": {
+  "title": "霎臥ｿｼ諷台ｸ棒AL",
+  "size": 1774945,
+  "duration": 93.22666666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-lion/%E8%BE%89%E7%BF%BC%E6%85%91%E4%B8%96_AL.ogg"
+ },
+ "theme-longgong": {
+  "title": "theme-longgong",
+  "size": 3072536,
+  "duration": 152.34133333333332,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-longgong/theme-longgong.ogg"
+ },
+ "theme-longgong-another": {
+  "title": "遒ｧ豬ｷ蜈蛾ｳ桎蟷ｻ闊桎_AL",
+  "size": 2978916,
+  "duration": 152.59733333333332,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-longgong-another/%E7%A2%A7%E6%B5%B7%E5%85%89%E9%B3%9E~%E5%B9%BB%E8%88%9E~_AL.ogg"
+ },
+ "theme-longgong-loop": {
+  "title": "theme-longgong-loop",
+  "size": 2411408,
+  "duration": 116.52266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-longgong-loop/theme-longgong-loop.ogg"
+ },
+ "theme-marcopolo": {
+  "title": "杰出并非凡且伟大_G",
+  "size": 2399835,
+  "duration": 120.02394557823129,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-marcopolo/%E6%9D%B0%E5%87%BA%E5%B9%B6%E9%9D%9E%E5%87%A1%E4%B8%94%E4%BC%9F%E5%A4%A7_G.K_loop.ogg"
+ },
+ "theme-merkuriameta": {
+  "title": "来自往昔的敬意_PX",
+  "size": 2055582,
+  "duration": 107.008,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-merkuriameta/%E6%9D%A5%E8%87%AA%E5%BE%80%E6%98%94%E7%9A%84%E6%95%AC%E6%84%8F_PX.ogg"
+ },
+ "theme-midgard-hunting": {
+  "title": "theme-midgard-hunting",
+  "size": 2104133,
+  "duration": 108.9015873015873,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-midgard-hunting/theme-midgard-hunting.ogg"
+ },
+ "theme-misaka": {
+  "title": "蜀帷･樒噪蜀ｳ諢柔AL",
+  "size": 2309025,
+  "duration": 123.78557823129252,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-misaka/%E5%86%9B%E7%A5%9E%E7%9A%84%E5%86%B3%E6%84%8F_AL.ogg"
+ },
+ "theme-musashi-inside": {
+  "title": "bgm-theme-musashi-inside",
+  "size": 2294372,
+  "duration": 115.54249433106575,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-musashi-inside/bgm-theme-musashi-inside.ogg"
+ },
+ "theme-musashi-marching": {
+  "title": "theme-musashi-marching",
+  "size": 2291048,
+  "duration": 112.57034013605443,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-musashi-marching/theme-musashi-marching.ogg"
+ },
+ "theme-musashi-outside": {
+  "title": "bgm-theme-musashi-outside",
+  "size": 2284515,
+  "duration": 110.912,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-musashi-outside/bgm-theme-musashi-outside.ogg"
+ },
+ "theme-myisland": {
+  "title": "蜥碁｣取囑髦ｳ荳取ｵｷ蟯媽AL",
+  "size": 1898494,
+  "duration": 96.91733333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-myisland/%E5%92%8C%E9%A3%8E%E6%9A%96%E9%98%B3%E4%B8%8E%E6%B5%B7%E5%B2%9B_AL.ogg"
+ },
+ "theme-nagato-meta": {
+  "title": "蠕｡迢千噪蜀帛漢_shade",
+  "size": 2573339,
+  "duration": 121.2778231292517,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-nagato-meta/%E5%BE%A1%E7%8B%90%E7%9A%84%E5%86%9B%E5%8A%BF_shade.ogg"
+ },
+ "theme-objectx-spread": {
+  "title": "拟态物",
+  "size": 1654229,
+  "duration": 90.20952380952382,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-objectx-spread/%E6%8B%9F%E6%80%81%E7%89%A9.ogg"
+ },
+ "theme-partydress": {
+  "title": "bgm-theme-partydress",
+  "size": 1770513,
+  "duration": 86.95466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-partydress/bgm-theme-partydress.ogg"
+ },
+ "theme-richang-fashion": {
+  "title": "蜈牙ｽｱ蠕句勘_AL",
+  "size": 1791117,
+  "duration": 90.00533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-richang-fashion/%E5%85%89%E5%BD%B1%E5%BE%8B%E5%8A%A8_AL.ogg"
+ },
+ "theme-richard": {
+  "title": "theme-richard迢ゆｹｱ縺ｮMETA",
+  "size": 2604659,
+  "duration": 125.22521541950114,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-richard/theme-richard%E7%8B%82%E4%B9%B1%E3%81%AEMETA.ogg"
+ },
+ "theme-richelieu": {
+  "title": "theme-richelieu繧｢繧､繝ｪ繧ｹ鮗嶺ｺｺ",
+  "size": 2975664,
+  "duration": 147.818231292517,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-richelieu/theme-richelieu%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E9%BA%97%E4%BA%BA.ogg"
+ },
+ "theme-roma-image": {
+  "title": "bgm-theme-roma-image",
+  "size": 2414745,
+  "duration": 118.02702947845805,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-roma-image/bgm-theme-roma-image.ogg"
+ },
+ "theme-room-rosy": {
+  "title": "theme-room-rosy",
+  "size": 1707877,
+  "duration": 91.88136054421769,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-room-rosy/theme-room-rosy.ogg"
+ },
+ "theme-royalknights-battle": {
+  "title": "theme-royalknights-battle騎士団進撃",
+  "size": 1937887,
+  "duration": 90.45333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-royalknights-battle/theme-royalknights-battle%E9%A8%8E%E5%A3%AB%E5%9B%A3%E9%80%B2%E6%92%83.ogg"
+ },
+ "theme-sakuraholyplace": {
+  "title": "神木之殇_eden5th06",
+  "size": 1851918,
+  "duration": 96.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-sakuraholyplace/%E7%A5%9E%E6%9C%A8%E4%B9%8B%E6%AE%87_eden5th06.ogg"
+ },
+ "theme-schoolfuture": {
+  "title": "SF蟄ｦ髯｢_Shade",
+  "size": 2055677,
+  "duration": 97.57024943310658,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-schoolfuture/SF%E5%AD%A6%E9%99%A2_Shade.ogg"
+ },
+ "theme-seaandsun-image": {
+  "title": "起航的冒险者_2nd1",
+  "size": 1676004,
+  "duration": 90.00533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-seaandsun-image/%E8%B5%B7%E8%88%AA%E7%9A%84%E5%86%92%E9%99%A9%E8%80%85_2nd1.ogg"
+ },
+ "theme-seaandsun-soft": {
+  "title": "蟷ｳ髱咏噪豬ｷ_Eden",
+  "size": 1748394,
+  "duration": 89.64266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-seaandsun-soft/%E5%B9%B3%E9%9D%99%E7%9A%84%E6%B5%B7_Eden.ogg"
+ },
+ "theme-shallowoftheworld": {
+  "title": "theme-shallowoftheworld",
+  "size": 1659769,
+  "duration": 97.00266666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-shallowoftheworld/theme-shallowoftheworld.ogg"
+ },
+ "theme-shinanometa": {
+  "title": "bgm-theme-shinanometa",
+  "size": 2387931,
+  "duration": 112.84897959183674,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-shinanometa/bgm-theme-shinanometa.ogg"
+ },
+ "theme-sovietunion": {
+  "title": "迎向曙光_PX",
+  "size": 2784288,
+  "duration": 131.19274376417235,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-sovietunion/%E8%BF%8E%E5%90%91%E6%9B%99%E5%85%89_PX.ogg"
+ },
+ "theme-starbeast": {
+  "title": "星之兽_AL",
+  "size": 1736389,
+  "duration": 91.776,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-starbeast/%E6%98%9F%E4%B9%8B%E5%85%BD_AL.ogg"
+ },
+ "theme-starsea-core": {
+  "title": "體ｶ豐ｳ荵句ｿダG",
+  "size": 2401290,
+  "duration": 124.24997732426304,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-starsea-core/%E9%93%B6%E6%B2%B3%E4%B9%8B%E5%BF%83_G.K_loop.ogg"
+ },
+ "theme-starsea-explo": {
+  "title": "迈向未来的探索_PV",
+  "size": 1561719,
+  "duration": 75.37197278911565,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-starsea-explo/%E8%BF%88%E5%90%91%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%8E%A2%E7%B4%A2_PV.ogg"
+ },
+ "theme-summersky": {
+  "title": "豬ｷ貊ｩ荳主∞譌･",
+  "size": 2445995,
+  "duration": 121.34748299319727,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-summersky/%E6%B5%B7%E6%BB%A9%E4%B8%8E%E5%81%87%E6%97%A5.ogg"
+ },
+ "theme-tempest": {
+  "title": "黄金鹿与白银蛸_2nd10",
+  "size": 3099508,
+  "duration": 151.50933333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-tempest/%E9%BB%84%E9%87%91%E9%B9%BF%E4%B8%8E%E7%99%BD%E9%93%B6%E8%9B%B8_2nd10.ogg"
+ },
+ "theme-tempest-light": {
+  "title": "七海赞颂_AL",
+  "size": 1981666,
+  "duration": 99.05066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-tempest-light/%E4%B8%83%E6%B5%B7%E8%B5%9E%E9%A2%82_AL.ogg"
+ },
+ "theme-tempest-up": {
+  "title": "驰骋七海_G",
+  "size": 2375682,
+  "duration": 120.02394557823129,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-tempest-up/%E9%A9%B0%E9%AA%8B%E4%B8%83%E6%B5%B7_G.K_loop.ogg"
+ },
+ "theme-thechariotvii": {
+  "title": "仲裁者提尔瑞特_AL",
+  "size": 2102460,
+  "duration": 101.824,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-thechariotvii/%E4%BB%B2%E8%A3%81%E8%80%85%E6%8F%90%E5%B0%94%E7%91%9E%E7%89%B9_AL.ogg"
+ },
+ "theme-thedeathxiii": {
+  "title": "死神的圆舞曲_eden2th7",
+  "size": 1866030,
+  "duration": 89.62133333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-thedeathxiii/%E6%AD%BB%E7%A5%9E%E7%9A%84%E5%9C%86%E8%88%9E%E6%9B%B2_eden2th7.ogg"
+ },
+ "theme-thedevilxv": {
+  "title": "仲裁者迪贝路_G",
+  "size": 2587883,
+  "duration": 124.94657596371881,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-thedevilxv/%E4%BB%B2%E8%A3%81%E8%80%85%E8%BF%AA%E8%B4%9D%E8%B7%AF_G.K_loop.ogg"
+ },
+ "theme-theempressiii": {
+  "title": "仲裁者恩普雷斯_shade",
+  "size": 3664886,
+  "duration": 188.6853514739229,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-theempressiii/%E4%BB%B2%E8%A3%81%E8%80%85%E6%81%A9%E6%99%AE%E9%9B%B7%E6%96%AF_shade.ogg"
+ },
+ "theme-thehermitix": {
+  "title": "仲裁者赫米忒_RE",
+  "size": 2081752,
+  "duration": 100.65850340136055,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-thehermitix/%E4%BB%B2%E8%A3%81%E8%80%85%E8%B5%AB%E7%B1%B3%E5%BF%92_RE.ogg"
+ },
+ "theme-thehierophantv": {
+  "title": "仲裁者海洛芬特_G",
+  "size": 2650378,
+  "duration": 124.80725623582767,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-thehierophantv/%E4%BB%B2%E8%A3%81%E8%80%85%E6%B5%B7%E6%B4%9B%E8%8A%AC%E7%89%B9_G.K_loop.ogg"
+ },
+ "theme-theloversvi": {
+  "title": "theme-theloversVI",
+  "size": 2087816,
+  "duration": 96.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-theloversvi/theme-theloversVI.ogg"
+ },
+ "theme-themagiciani": {
+  "title": "仲裁者麦纪莎_G",
+  "size": 1757670,
+  "duration": 89.42004535147392,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-themagiciani/%E4%BB%B2%E8%A3%81%E8%80%85%E9%BA%A6%E7%BA%AA%E8%8E%8E_G.K_loop.ogg"
+ },
+ "theme-thetowerxvi": {
+  "title": "仲裁者托瓦_6th4",
+  "size": 1921383,
+  "duration": 93.34421768707483,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-thetowerxvi/%E4%BB%B2%E8%A3%81%E8%80%85%E6%89%98%E7%93%A6_6th4.ogg"
+ },
+ "theme-threat-typev": {
+  "title": "隨ｬ莠皮ｱｻ螽∬メ_2nd2",
+  "size": 1799812,
+  "duration": 91.43466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-threat-typev/%E7%AC%AC%E4%BA%94%E7%B1%BB%E5%A8%81%E8%83%81_2nd2.ogg"
+ },
+ "theme-tulipa": {
+  "title": "郁金盛放之国_AL",
+  "size": 2560425,
+  "duration": 132.39466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-tulipa/%E9%83%81%E9%87%91%E7%9B%9B%E6%94%BE%E4%B9%8B%E5%9B%BD_AL.ogg"
+ },
+ "theme-uc": {
+  "title": "联合理事会_PX",
+  "size": 1691023,
+  "duration": 83.49866666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-uc/%E8%81%94%E5%90%88%E7%90%86%E4%BA%8B%E4%BC%9A_PX.ogg"
+ },
+ "theme-ucnf-beacon": {
+  "title": "深潜式信标_G",
+  "size": 1146190,
+  "duration": 59.675283446712015,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-ucnf-beacon/%E6%B7%B1%E6%BD%9C%E5%BC%8F%E4%BF%A1%E6%A0%87_G.K_PV.ogg"
+ },
+ "theme-ucnf-flagship": {
+  "title": "联合理事会之骄傲_eden5th13",
+  "size": 1831635,
+  "duration": 90.15466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-ucnf-flagship/%E8%81%94%E5%90%88%E7%90%86%E4%BA%8B%E4%BC%9A%E4%B9%8B%E9%AA%84%E5%82%B2_eden5th13.ogg"
+ },
+ "theme-ucnf-image": {
+  "title": "星海逐光_G",
+  "size": 2356276,
+  "duration": 118.81650793650793,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-ucnf-image/%E6%98%9F%E6%B5%B7%E9%80%90%E5%85%89_G.K_loop.ogg"
+ },
+ "theme-ulrich": {
+  "title": "智者与蜘蛛_Shade",
+  "size": 2858657,
+  "duration": 139.7144671201814,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-ulrich/%E6%99%BA%E8%80%85%E4%B8%8E%E8%9C%98%E8%9B%9B_Shade.ogg"
+ },
+ "theme-umieyuku": {
+  "title": "豬ｷ繧貞ｾ√￥",
+  "size": 5516860,
+  "duration": 264.9173333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-umieyuku/%E6%B5%B7%E3%82%92%E5%BE%81%E3%81%8F.ogg"
+ },
+ "theme-undead": {
+  "title": "不死者的恐怖_shade",
+  "size": 2000450,
+  "duration": 97.80244897959183,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-undead/%E4%B8%8D%E6%AD%BB%E8%80%85%E7%9A%84%E6%81%90%E6%80%96_shade.ogg"
+ },
+ "theme-underheaven": {
+  "title": "陆上天国_G",
+  "size": 2920500,
+  "duration": 143.4528798185941,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-underheaven/%E9%99%86%E4%B8%8A%E5%A4%A9%E5%9B%BD_G.K_loop.ogg"
+ },
+ "theme-unknown-undefined": {
+  "title": "forTheNewWorld_AL",
+  "size": 2046219,
+  "duration": 96.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-unknown-undefined/forTheNewWorld_AL.ogg"
+ },
+ "theme-unzen": {
+  "title": "莠台ｸｭ譛我ｻ兩G",
+  "size": 2254541,
+  "duration": 120.25614512471655,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-unzen/%E4%BA%91%E4%B8%AD%E6%9C%89%E4%BB%99_G.K_loop.ogg"
+ },
+ "theme-vanguard": {
+  "title": "theme-vanguard白と黒の王家騎士",
+  "size": 1789224,
+  "duration": 89.62133333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-vanguard/theme-vanguard%E7%99%BD%E3%81%A8%E9%BB%92%E3%81%AE%E7%8E%8B%E5%AE%B6%E9%A8%8E%E5%A3%AB.ogg"
+ },
+ "theme-vichy-church": {
+  "title": "圣堂_G",
+  "size": 1943638,
+  "duration": 101.65696145124717,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-vichy-church/%E5%9C%A3%E5%A0%82_G.K_loop.ogg"
+ },
+ "theme-vichy-revelation": {
+  "title": "审判的象征_G",
+  "size": 2539376,
+  "duration": 130.68190476190478,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-vichy-revelation/%E5%AE%A1%E5%88%A4%E7%9A%84%E8%B1%A1%E5%BE%81_G.K_loop.ogg"
+ },
+ "theme-vichy-slaughter": {
+  "title": "审判型机甲武装_G",
+  "size": 2379783,
+  "duration": 120.02394557823129,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-vichy-slaughter/%E5%AE%A1%E5%88%A4%E5%9E%8B%E6%9C%BA%E7%94%B2%E6%AD%A6%E8%A3%85_G.K_loop.ogg"
+ },
+ "theme-warmwinter-daily": {
+  "title": "辜溷ｹ穂ｸ朱妛_G",
+  "size": 1264425,
+  "duration": 62.345578231292514,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-warmwinter-daily/%E7%83%9F%E5%B9%95%E4%B8%8E%E9%9B%AA_G.K_PV.ogg"
+ },
+ "theme-weimu": {
+  "title": "蟶ｷ蟷穂ｹ矩浹_AL",
+  "size": 1970313,
+  "duration": 106.688,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-weimu/%E5%B8%B7%E5%B9%95%E4%B9%8B%E9%9F%B3_AL.ogg"
+ },
+ "theme-yixian-pv-loop": {
+  "title": "鲜逸如初_G",
+  "size": 2505864,
+  "duration": 117.77160997732426,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-yixian-pv-loop/%E9%B2%9C%E9%80%B8%E5%A6%82%E5%88%9D_G.K_PV.ogg"
+ },
+ "theme-yixian-soft-loop": {
+  "title": "清茶氤氲_G",
+  "size": 2339987,
+  "duration": 125.0162358276644,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-yixian-soft-loop/%E6%B8%85%E8%8C%B6%E6%B0%A4%E6%B0%B2_G.K_loop.ogg"
+ },
+ "tl-battle": {
+  "title": "天真爛漫!オトメ冥利☆",
+  "size": 4715064,
+  "duration": 230.78312925170067,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-tl-battle/%E5%A4%A9%E7%9C%9F%E7%88%9B%E6%BC%AB%21%E3%82%AA%E3%83%88%E3%83%A1%E5%86%A5%E5%88%A9%E2%98%86.ogg"
+ },
+ "tl-battle-inst": {
+  "title": "天真爛漫!オトメ冥利☆ (Instrumental)",
+  "size": 4752995,
+  "duration": 231.7815873015873,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-tl-battle-inst/%E5%A4%A9%E7%9C%9F%E7%88%9B%E6%BC%AB%21%E3%82%AA%E3%83%88%E3%83%A1%E5%86%A5%E5%88%A9%E2%98%86%20%28Instrumental%29.ogg"
+ },
+ "tl-theme-1": {
+  "title": "縺昴＠縺ｦ蜷帙→諱九ｒ縺吶ｋ",
+  "size": 6029307,
+  "duration": 285.67510204081634,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-tl-theme-1/%E3%81%9D%E3%81%97%E3%81%A6%E5%90%9B%E3%81%A8%E6%81%8B%E3%82%92%E3%81%99%E3%82%8B.ogg"
+ },
+ "tl-theme-2": {
+  "title": "Beyond The Darkness",
+  "size": 4566301,
+  "duration": 222.58648526077098,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-tl-theme-2/Beyond%20The%20Darkness.ogg"
+ },
+ "us20200401": {
+  "title": "Azur Lane remix demo3",
+  "size": 1768030,
+  "duration": 87.07482993197279,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": null
+ },
+ "votefes-start": {
+  "title": "耀眼晴空_PX",
+  "size": 1309931,
+  "duration": 68.05333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-votefes-start/%E8%80%80%E7%9C%BC%E6%99%B4%E7%A9%BA_PX.ogg"
+ },
+ "votefes-up": {
+  "title": "蜀ｳ襍帛､彑PX",
+  "size": 2337045,
+  "duration": 113.792,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-votefes-up/%E5%86%B3%E8%B5%9B%E5%A4%9C_PX.ogg"
+ },
+ "wavyflow-full": {
+  "title": "wavyflow-full",
+  "size": 4200336,
+  "duration": 205.61066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-wavyflow-full/wavyflow-full.ogg"
+ },
+ "wavyflow-inst-full": {
+  "title": "wavyflow-inst-full",
+  "size": 4196915,
+  "duration": 205.61066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-wavyflow-inst-full/wavyflow-inst-full.ogg"
+ },
+ "wavyflow-inst-short": {
+  "title": "wavyflow-inst-short",
+  "size": 2370036,
+  "duration": 116.37333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-wavyflow-inst-short/wavyflow-inst-short.ogg"
+ },
+ "wavyflow-short": {
+  "title": "wavyflow-short",
+  "size": 2377355,
+  "duration": 116.37333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-wavyflow-short/wavyflow-short.ogg"
+ },
+ "wedding": {
+  "title": "BGM-WEDDING",
+  "size": 1648744,
+  "duration": 83.91691609977325,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-wedding/BGM-WEDDING.ogg"
+ },
+ "xinnong-1": {
+  "title": "BGM003",
+  "size": 1976529,
+  "duration": 97.38666666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-xinnong-1/BGM003.ogg"
+ },
+ "xinnong-2": {
+  "title": "15_鋼鉄の裁き_～METALBLOOD",
+  "size": 1805269,
+  "duration": 94.336,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-xinnong-2/15_%E9%8B%BC%E9%89%84%E3%81%AE%E8%A3%81%E3%81%8D_%EF%BD%9EMETALBLOOD.ogg"
+ },
+ "xinnong-3": {
+  "title": "BGM013",
+  "size": 3298274,
+  "duration": 156.992,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-xinnong-3/BGM013.ogg"
+ },
+ "xinnong-4": {
+  "title": "BGM014",
+  "size": 3612775,
+  "duration": 174.63466666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-xinnong-4/BGM014.ogg"
+ },
+ "yumia-1": {
+  "title": "BGM_001_FM01_FOREST_01_A",
+  "size": 2883760,
+  "duration": 151.57333333333332,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-1/BGM_001_FM01_FOREST_01_A.ogg"
+ },
+ "yumia-20": {
+  "title": "BGM_020_FM20_ROTTENSEA_03_A",
+  "size": 1652578,
+  "duration": 91.41333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-20/BGM_020_FM20_ROTTENSEA_03_A.ogg"
+ },
+ "yumia-28": {
+  "title": "BGM_028_FM28_METALS_02_A",
+  "size": 2692927,
+  "duration": 144.128,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-28/BGM_028_FM28_METALS_02_A.ogg"
+ },
+ "yumia-43": {
+  "title": "BGM_043_FM43_FRONTLINE01_A",
+  "size": 2398112,
+  "duration": 120.98133333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-43/BGM_043_FM43_FRONTLINE01_A.ogg"
+ },
+ "yumia-44": {
+  "title": "BGM_044_FM44_FRONTLINE01_B",
+  "size": 1453486,
+  "duration": 79.18933333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-44/BGM_044_FM44_FRONTLINE01_B.ogg"
+ },
+ "yumia-46": {
+  "title": "BGM_046_FM46_ATELIER_01",
+  "size": 3471175,
+  "duration": 165.12,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-46/BGM_046_FM46_ATELIER_01.ogg"
+ },
+ "yumia-49": {
+  "title": "BGM_049_BT01_NORMAL_01",
+  "size": 1939996,
+  "duration": 92.8,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-49/BGM_049_BT01_NORMAL_01.ogg"
+ },
+ "yumia-51": {
+  "title": "BGM_051_BT03_NORMAL_03",
+  "size": 1686694,
+  "duration": 77.73866666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-51/BGM_051_BT03_NORMAL_03.ogg"
+ },
+ "yumia-53": {
+  "title": "BGM_053_BT05_BOSS_USUALLY_01",
+  "size": 1725396,
+  "duration": 86.656,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-53/BGM_053_BT05_BOSS_USUALLY_01.ogg"
+ },
+ "yumia-61": {
+  "title": "BGM_061_EV01_MAINTHEME_01",
+  "size": 2209365,
+  "duration": 118.18666666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-61/BGM_061_EV01_MAINTHEME_01.ogg"
+ },
+ "yumia-7": {
+  "title": "BGM_007_FM07_FOREST_02_A",
+  "size": 1418584,
+  "duration": 85.09866666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-7/BGM_007_FM07_FOREST_02_A.ogg"
+ },
+ "yumia-70": {
+  "title": "BGM_070_EV10_DEPARTURE_01",
+  "size": 1918365,
+  "duration": 92.608,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-70/BGM_070_EV10_DEPARTURE_01.ogg"
+ },
+ "yumia-79": {
+  "title": "BGM_079_EV19_YUMIA_01",
+  "size": 1657864,
+  "duration": 88.96,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-79/BGM_079_EV19_YUMIA_01.ogg"
+ },
+ "yumia-81": {
+  "title": "BGM_081_EV21_ISRA_01",
+  "size": 1509399,
+  "duration": 80.256,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-81/BGM_081_EV21_ISRA_01.ogg"
+ },
+ "yumia-83": {
+  "title": "BGM_083_EV23_NINA_01",
+  "size": 1913927,
+  "duration": 98.77333333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-83/BGM_083_EV23_NINA_01.ogg"
+ },
+ "yumia-84": {
+  "title": "BGM_084_EV24_LENJA_01",
+  "size": 2048828,
+  "duration": 106.41066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-84/BGM_084_EV24_LENJA_01.ogg"
+ },
+ "yumia-az-battle": {
+  "title": "冷泠雨_AL",
+  "size": 1801115,
+  "duration": 85.93066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-az-battle/%E5%86%B7%E6%B3%A0%E9%9B%A8_AL.ogg"
+ },
+ "yumia-az-story": {
+  "title": "天际之塔的大冒险_AL",
+  "size": 2913490,
+  "duration": 141.61066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-az-story/%E5%A4%A9%E9%99%85%E4%B9%8B%E5%A1%94%E7%9A%84%E5%A4%A7%E5%86%92%E9%99%A9_AL.ogg"
+ },
+ "yumia-az-theme-pv": {
+  "title": "交汇于天际之塔_AL_PV",
+  "size": 1668496,
+  "duration": 77.73866666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-yumia-az-theme-pv/%E4%BA%A4%E6%B1%87%E4%BA%8E%E5%A4%A9%E9%99%85%E4%B9%8B%E5%A1%94_AL_PV.ogg"
+ },
+ "nier-ruinscity-a-2": {
+  "title": "nier-ruinscity-a-2",
+  "size": 2571670,
+  "duration": 136.51011337868482,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nier-ruinscity-a-2/2.RuinsCity_A_2mix_Quiet.ogg"
+ },
+ "nier-ruinscity-b-2": {
+  "title": "nier-ruinscity-b-2",
+  "size": 2910837,
+  "duration": 148.5148299319728,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nier-ruinscity-b-2/4.Ruinscity_B_2mix_Quiet.ogg"
+ },
+ "nier-az-story": {
+  "title": "nier-az-story",
+  "size": 4916456,
+  "duration": 245.22666666666666,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nier-az-story/%E7%99%BD%E6%97%A5%E8%99%9A%E5%83%8F%E5%85%89_AL.ogg"
+ },
+ "nier-ruinscity-a-1": {
+  "title": "nier-ruinscity-a-1",
+  "size": 2553951,
+  "duration": 136.51011337868482,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nier-ruinscity-a-1/1.RuinsCity_A_2mix_Dynamic.ogg"
+ },
+ "nier-ruinscity-b-1": {
+  "title": "nier-ruinscity-b-1",
+  "size": 2957618,
+  "duration": 149.02566893424037,
+  "bitrate": 160.0,
+  "sample_rate": 44100,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-nier-ruinscity-b-1/3.Ruinscity_B_2mix_Dynamic.ogg"
+ },
+ "theme-hospitalnight-mystic": {
+  "title": "theme-hospitalnight-mystic",
+  "size": 1938272,
+  "duration": 100.864,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-hospitalnight-mystic/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E7%99%BD%E5%A4%9C%E5%B1%B1%E5%BA%84_AL.ogg"
+ },
+ "theme-richard-white": {
+  "title": "theme-richard-white",
+  "size": 1555490,
+  "duration": 68.01066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-richard-white/Shining%20White%20Days_AL.ogg"
+ },
+ "theme-suihuoproject": {
+  "title": "theme-suihuoproject",
+  "size": 2479682,
+  "duration": 132.864,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-suihuoproject/%E7%87%A7%E7%81%AB%E6%BC%AB%E5%A4%A9_AL.ogg"
+ },
+ "story-cardrive-stand": {
+  "title": "story-cardrive-stand",
+  "size": 1765438,
+  "duration": 85.76,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-cardrive-stand/%E6%97%A5%E8%90%BD%E6%B5%B7%E5%B2%B8_AL.ogg"
+ },
+ "story-thinking-philosophy": {
+  "title": "story-thinking-philosophy",
+  "size": 2526147,
+  "duration": 121.36533333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-thinking-philosophy/%E6%80%9D%E7%BB%B4%E8%BF%B7%E5%AE%AB_AL.ogg"
+ },
+ "story-richang-visioncity": {
+  "title": "story-richang-visioncity",
+  "size": 1397802,
+  "duration": 67.072,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-visioncity/%E9%83%BD%E5%B8%82%E6%BC%AB%E6%AD%A5_PV.ogg"
+ },
+ "story-visioncity-1": {
+  "title": "story-visioncity-1",
+  "size": 1923247,
+  "duration": 93.20533333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-visioncity-1/%E5%BC%82%E8%B1%A1%E4%B9%8B%E5%9F%8E_AL.ogg"
+ },
+ "login-jp9th": {
+  "title": "login-jp9th",
+  "size": 2519442,
+  "duration": 124.352,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login-jp9th/KAF_BLUE%20SIGNAL_Short.ver_Master_2448.ogg"
+ },
+ "story-visioncity-pv": {
+  "title": "story-visioncity-pv",
+  "size": 1227285,
+  "duration": 61.781333333333336,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-visioncity-pv/%E6%96%B0%E9%83%BD%E5%B8%82%E6%96%B0%E6%9C%AA%E6%9D%A5_PV.ogg"
+ },
+ "story-tempest-daily-light": {
+  "title": "story-tempest-daily-light",
+  "size": 1815791,
+  "duration": 85.01333333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tempest-daily-light/%E4%BA%91%E6%95%A3%E6%BD%AE%E8%88%92_PV.ogg"
+ },
+ "theme-crownpolis": {
+  "title": "theme-crownpolis",
+  "size": 1813506,
+  "duration": 92.33066666666667,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-crownpolis/%E4%BA%94%E6%B5%B7%E4%B9%8B%E7%8E%8B%E5%BA%A7_AL.ogg"
+ },
+ "theme-fogsea": {
+  "title": "theme-fogsea",
+  "size": 1604741,
+  "duration": 88.02133333333333,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-fogsea/%E9%9B%BE%E9%9C%AD%E6%B2%89%E6%98%9F%E4%B9%8B%E6%B5%B7_AL.ogg"
+ },
+ "story-magicschool-pv": {
+  "title": "story-magicschool-pv",
+  "size": 1972032,
+  "duration": 90.368,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-magicschool-pv/%E9%AD%94%E6%B3%95%E8%AF%BE%E9%97%B4_PV.ogg"
+ },
+ "story-richang-afterschool": {
+  "title": "story-richang-afterschool",
+  "size": 2172196,
+  "duration": 117.01333333333334,
+  "bitrate": 160.0,
+  "sample_rate": 48000,
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-afterschool/%E6%94%BE%E5%AD%A6%E5%90%8E%E7%9A%84%E6%99%B4%E5%A4%A9_AL.ogg"
+ },
+ "aoi hougeki-full": {
+  "title": "aoi hougeki-full",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-aoi%20hougeki-full/Aoi%20Hougeki-full.ogg"
+ },
+ "aoi hougeki-inst-short": {
+  "title": "aoi hougeki-inst-short",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-aoi%20hougeki-inst-short/Aoi%20Hougeki-inst-short.ogg"
+ },
+ "aoi hougeki-short": {
+  "title": "aoi hougeki-short",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-aoi%20hougeki-short/Aoi%20Hougeki-short.ogg"
+ },
+ "battle-starcity-rhythm": {
+  "title": "battle-starcity-rhythm",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-starcity-rhythm/%E6%98%9F%E5%85%89%E6%B4%84%E6%B8%B8_AL.ogg"
+ },
+ "battle-visioncity-1": {
+  "title": "battle-visioncity-1",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-visioncity-1/%E6%96%B0%E7%BA%AA%E5%85%83%E9%83%BD%E5%B8%82NO.7_AL.ogg"
+ },
+ "story-cardrive-racing": {
+  "title": "story-cardrive-racing",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-cardrive-racing/%E6%BB%A8%E6%B5%B7%E6%9E%81%E9%80%9F~%E5%A4%8F%E6%97%A5%E7%8B%82%E9%A3%99~_AL.ogg"
+ },
+ "story-fogsea-light": {
+  "title": "story-fogsea-light",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-fogsea-light/%E6%98%A0%E6%98%9F%E5%90%AF%E8%BE%89_PV.ogg"
+ },
+ "story-hospitalnight-outshow": {
+  "title": "story-hospitalnight-outshow",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-hospitalnight-outshow/%E5%B1%B1%E5%BA%84%E6%80%AA%E8%B0%88%E6%83%8A%E9%AD%82%E5%A4%9C_PV.ogg"
+ },
+ "story-magicalnight-pv": {
+  "title": "story-magicalnight-pv",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-magicalnight-pv/%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84Show%20Time%EF%BC%81_AL.ogg"
+ },
+ "story-richang-lightsweet": {
+  "title": "story-richang-lightsweet",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-richang-lightsweet/%E9%95%9C%E5%A4%B4%E4%B8%8B%E7%9A%84%E6%B5%81%E5%85%89_AL.ogg"
+ },
+ "story-room-implacable": {
+  "title": "story-room-implacable",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-implacable/%E7%83%B9%E8%8C%B6%E8%81%86%E9%9F%B3_AL.ogg"
+ },
+ "story-room-nakhimov": {
+  "title": "story-room-nakhimov",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-nakhimov/%E7%8C%AB%E8%80%B3%E5%85%85%E8%83%BD%E4%B8%AD_AL.ogg"
+ },
+ "story-room-pit": {
+  "title": "story-room-pit",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-room-pit/%E7%96%BE%E9%80%9F%E5%BE%85%E6%9C%BA_AL.ogg"
+ },
+ "story-tempest-oldpast": {
+  "title": "story-tempest-oldpast",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-tempest-oldpast/%E5%8F%A4%E6%98%94%E4%B9%8B%E6%88%98_shade.ogg"
+ },
+ "story-whiterichard-chasing": {
+  "title": "story-whiterichard-chasing",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-story-whiterichard-chasing/%E6%9E%84%E5%BB%BA%E6%BD%98%E5%A4%9A%E6%8B%89_AL.ogg"
+ },
+ "theme-25ds-az": {
+  "title": "theme-25ds-az",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-25ds-az/%E5%BC%80%E5%B9%95%EF%BC%81%E5%A4%A9%E4%BD%BF%E4%BB%AC%E7%9A%84%E7%A2%A7%E8%93%9D%E8%88%9E%E5%8F%B0_AL.ogg"
+ },
+ "theme-amahara-core": {
+  "title": "theme-amahara-core",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-amahara-core/%E5%A4%A9%E5%9F%9F%E9%80%86%E6%BD%AE_AL.ogg"
+ },
+ "theme-commander-ally": {
+  "title": "theme-commander-ally",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-commander-ally/%E9%87%8F%E5%AD%90%E6%AD%BB%E5%9F%9F%E7%9A%84%E9%87%8D%E9%80%A2_PX.ogg"
+ },
+ "theme-magicalnight-mystic": {
+  "title": "theme-magicalnight-mystic",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-theme-magicalnight-mystic/%E7%BE%8E%E6%A2%A6%E5%B7%A1%E6%BC%94%E5%A5%87%E5%A6%99%E5%A4%9C_AL.ogg"
+ }
+}

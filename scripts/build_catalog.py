@@ -518,6 +518,9 @@ def main() -> int:
         "> 📖 **完整分类目录：[`index/README.md`](index/README.md)** · "
         "机器可读总表：[`index/catalog.json`](index/catalog.json)",
         "",
+        "> 🧩 **按游戏实体查：[`entity/README.md`](entity/README.md)** · "
+        "装备、技能、舰娘皮肤、指挥喵、BGM、台词各一个 JSON，舰娘带 EN/CN/JP/KR/TW 五服名字。",
+        "",
         "## 按类型找",
         "",
         table(
