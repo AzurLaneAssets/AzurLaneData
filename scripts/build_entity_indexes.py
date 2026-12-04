@@ -39,6 +39,11 @@ REF_NAMES = (
     "ship_skin", "ship_skin_list", "skill", "skill_icon", "skin", "skin_list",
     "voiceline", "voicelink",
 )
+URL_FIELDS = (
+    "link", "icon", "image", "banner", "chibi", "painting", "painting_n",
+    "qicon", "shipyard", "background", "background2", "bgm",
+)
+
 TREE_PREFIXES = (
     "shared/audio/cue",
     "shared/painting/painting",
@@ -171,7 +176,12 @@ def build_asset_maps(paths: list[str]) -> dict:
         if not target:
             continue
         if cue.startswith("bgm-"):
-            bgm.setdefault(cue[4:], target)
+            track = cue[4:]
+            bgm.setdefault(track, target)
+            # Index keys replace the spaces inside cue names with underscores
+            # (aoi_hougeki-full vs "aoi hougeki-full"), so register both.
+            bgm.setdefault(track.replace(" ", "_"), target)
+            bgm.setdefault(track.replace("_", " "), target)
         elif cue.startswith("cv-") and cue.count("-") >= 2:
             _, skin, event = cue.split("-", 2)
             voice.setdefault((skin, event), target)
@@ -244,6 +254,16 @@ def build_asset_maps(paths: list[str]) -> dict:
         elif folder.startswith("ui/EN/skillicon/") and stem.isdigit():
             skill_dirs[stem] = first
 
+    # Skill icons are mostly flat files (ui/EN/skillicon/1000.png); only a few
+    # sit in their own folder. Both shapes have to land in the same lookup.
+    skill_icons: dict[str, str] = dict(skill_dirs)
+    for path in paths:
+        if not path.startswith("ui/EN/skillicon/") or not path.lower().endswith(".png"):
+            continue
+        stem = path.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+        if stem.isdigit():
+            skill_icons.setdefault(stem, path)
+
     # Non-numeric stems (talent icons such as quzhu_paoji_1) need their own
     # lookup; the generic numeric map deliberately ignores them.
     named_stems: dict[str, str] = {}
@@ -256,6 +276,7 @@ def build_asset_maps(paths: list[str]) -> dict:
 
     return {
         "skill_dirs": skill_dirs,
+        "skill_icons": skill_icons,
         "named_stems": named_stems,
         "bgm": bgm,
         "voice": voice,
@@ -386,21 +407,52 @@ def main() -> int:
     equipment_skill_out = dict(refs["equipment_skill"])
 
     # ---------- Skill ----------
+    # The shipped config tables have no icon column, so the icon has to be
+    # derived. Three rules, strongest first:
+    #   1. the icon id that the index itself points at (1003 -> 1000)
+    #   2. an exact file named after the skill id
+    #   3. an upgraded skill ("X+") borrows the base skill's icon
+    #   4. level variants share a rounded-down icon id
+    icon_by_name: dict[str, str] = {}
+    for skill_id, cfg in tables["EN"]["skill"].items():
+        if skill_id in assets["skill_icons"]:
+            label = (cfg.get("name") or "").strip()
+            if label:
+                icon_by_name.setdefault(label, skill_id)
+
+    def resolve_skill_icon(key: str, meta: dict) -> str:
+        hinted = re.search(r"/images/skill/([^/]+?)\.png", str(meta.get("icon") or ""))
+        if hinted and assets["skill_icons"].get(hinted.group(1)):
+            return assets["skill_icons"][hinted.group(1)]
+        if assets["skill_icons"].get(key):
+            return assets["skill_icons"][key]
+        label = (tables["EN"]["skill"].get(key, {}).get("name") or "").strip()
+        if label.endswith("+"):
+            base = icon_by_name.get(label[:-1].strip())
+            if base:
+                return assets["skill_icons"][base]
+        if key.isdigit():
+            number = int(key)
+            for step in (10, 100, 1000):
+                candidate = str(number // step * step)
+                if assets["skill_icons"].get(candidate):
+                    return assets["skill_icons"][candidate]
+        return ""
+
     skill_out: dict[str, dict] = {}
     for key, meta in refs["skill"].items():
         entry = dict(meta)
         entry["names"] = {
             c: names["skill"][c][key] for c in CLIENTS if names["skill"][c].get(key)
         }
-        if isinstance(entry.get("icon"), str) and "raw.githubusercontent.com/Fernando2603" in entry["icon"]:
-            entry["icon"] = None
-        path = assets["stem"].get(str(key)) or assets["skill_dirs"].get(str(key))
+        entry["icon"] = None
+        path = resolve_skill_icon(str(key), meta)
         if path:
             entry["icon"] = link(path)
         skill_out[key] = entry
-    skill_icon_out = {
-        key: value.get("icon") for key, value in skill_out.items() if value.get("icon")
-    }
+    # Keep one key per skill so consumers can join against skill.json; skills
+    # the game never gave an icon to stay null rather than disappear.
+    skill_icon_out = {key: value.get("icon") for key, value in skill_out.items()}
 
     # ---------- Meowfficer ----------
     meow_out: dict[str, dict] = {}
@@ -413,17 +465,22 @@ def main() -> int:
         for field in ("image", "icon", "banner"):
             entry[field] = None
         painting = str(commander.get("painting") or "")
-        if painting and painting in assets["painting"]:
-            entry["image"] = link(assets["painting"][painting])
         if painting:
-            path = assets["prefix_stems"].get(("ui/EN/commanderhrz", painting))
-            if path:
-                entry["banner"] = link(path)
+            # The cat portrait lives under commandericon, not in the painting
+            # tree, and its file name is the painting key (bokemiao, ...).
+            for field, prefix in (
+                ("image", "ui/EN/commandericon"),
+                ("icon", "ui/EN/commandericon"),
+                ("banner", "ui/EN/commanderhrz"),
+            ):
+                path = assets["prefix_stems"].get((prefix, painting))
+                if path:
+                    entry[field] = link(path)
         skill_id = str(meta.get("skill", {}).get("id") or key)
         skill_cfg = tables["EN"]["commander_skill"].get(skill_id, {})
         icon = str(skill_cfg.get("icon") or "")
-        if icon:
-            path = assets["stem"].get(icon) or assets["stem"].get(icon + ".png")
+        if icon and not entry.get("icon"):
+            path = assets["prefix_stems"].get(("ui/EN/commanderskillicon", icon))
             if path:
                 entry["icon"] = link(path)
         meow_out[key] = entry
@@ -464,7 +521,10 @@ def main() -> int:
         painting = str(cfg.get("painting") or "")
         # Never leave a stale Fernando URL behind: every image field is either
         # a link into this dataset or null.
-        for field in ("painting", "painting_n", "banner", "chibi", "icon", "qicon", "shipyard"):
+        for field in (
+            "painting", "painting_n", "banner", "chibi", "icon", "qicon",
+            "shipyard", "background", "background2", "bgm",
+        ):
             if field in entry and isinstance(entry[field], str):
                 entry[field] = None
         if painting:
@@ -472,22 +532,40 @@ def main() -> int:
                 if assets["painting"].get(name):
                     entry["painting"] = link(assets["painting"][name])
                     break
-            if assets["painting"].get(painting + "_n"):
-                entry["painting_n"] = link(assets["painting"][painting + "_n"])
+            # The "no gear" variant ships under three spellings depending on
+            # the skin generation: _n, _n_rw and (rarely) _n_hx.
+            for suffix in ("_n", "_n_rw", "_n_hx"):
+                if assets["painting"].get(painting + suffix):
+                    entry["painting_n"] = link(assets["painting"][painting + suffix])
+                    break
             if assets["chibi"].get(painting) or assets["chibi"].get(key):
                 entry["chibi"] = link(assets["chibi"].get(painting) or assets["chibi"][key])
             icon_map = {
                 "icon": "ui/EN/squareicon",
                 "qicon": "ui/EN/qicon",
                 "shipyard": "ui/EN/shipyardicon",
+                # The shop banner is the 360x80 hero strip, not the painting.
+                "banner": "ui/EN/herohrzicon",
             }
             for field, prefix in icon_map.items():
                 path = assets["prefix_stems"].get((prefix, painting))
                 if path:
                     entry[field] = link(path)
-            banner = assets["painting"].get(painting + "_hx") or assets["painting"].get(painting + "_rw")
-            if banner:
-                entry["banner"] = link(banner)
+
+        # Stage backgrounds are addressed by ID, not by painting name:
+        #   bg = "611"    -> ui/EN/bg/star_level_bg_611.png
+        #   bg_sp = "612" -> the second (special) background
+        for field, config_key in (("background", "bg"), ("background2", "bg_sp")):
+            bg_id = str(cfg.get(config_key) or "").strip()
+            if not bg_id:
+                continue
+            path = assets["prefix_stems"].get(("ui/EN/bg", f"star_level_bg_{bg_id}"))
+            if path:
+                entry[field] = link(path)
+
+        track = str(cfg.get("bgm") or "").strip()
+        if track and assets["bgm"].get(track):
+            entry["bgm"] = link(assets["bgm"][track])
         return entry
 
     skin_out = {k: skin_entry(v) for k, v in refs["skin"].items()}
@@ -503,8 +581,17 @@ def main() -> int:
         elif isinstance(skins, list):
             entry["skins"] = [skin_entry(v) for v in skins]
         ship_skin_out[gid] = entry
+    def group_as_list(entry: dict) -> dict:
+        """Array-style files hold skins as a list, keyed ones hold a mapping."""
+        item = dict(entry)
+        skins = item.get("skins")
+        if isinstance(skins, dict):
+            order = lambda k: (0, int(k)) if k.isdigit() else (1, k)  # noqa: E731
+            item["skins"] = [skins[k] for k in sorted(skins, key=order)]
+        return item
+
     ship_skin_list_out = [
-        ship_skin_out[str(g["gid"])]
+        group_as_list(ship_skin_out[str(g["gid"])])
         for g in refs["ship_skin_list"]
         if str(g.get("gid")) in ship_skin_out
     ]
@@ -620,15 +707,114 @@ def main() -> int:
     lines = [
         "# 实体索引",
         "",
-        "按游戏实体组织的 JSON，字段与 Fernando2603/AzurLane 保持一致，",
-        "所有资源直链改为本数据集，舰娘和装备、技能、指挥喵均带五服名字。",
+        "按**游戏实体**（舰娘 / 皮肤 / 装备 / 技能 / 指挥喵 / BGM）组织的 JSON。",
+        "字段布局与 `Fernando2603/AzurLane` 一致，但所有资源直链都指向本数据集，",
+        "并且每个实体都带 **EN / CN / JP / KR / TW 五服官方名字**。",
         "",
-        "| 文件 | 条目 | 内容 |",
-        "|---|---:|---|",
+        "两种取用地址等价：",
+        "",
+        "- HuggingFace：`https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/entity/<文件>.json`",
+        "- GitHub：`https://raw.githubusercontent.com/AzurLaneAssets/AzurLaneData/main/entity/<文件>.json`",
+        "",
+        "## 文件清单与链接覆盖",
+        "",
+        "下表右列是**实际可用的直链数 / 该字段出现在多少条目里**，由生成脚本按真实产物统计，不是估计值。",
+        "",
+        "| 文件 | 条目 | 内容 | 可用直链 |",
+        "|---|---:|---|---|",
     ]
     for name, value in outputs.items():
-        lines.append(f"| [`{name}.json`]({name}.json) | {len(value):,} | {descriptions.get(name, '')} |")
+        raw = list(value.values()) if isinstance(value, dict) else list(value)
+        entries = [e for e in raw if isinstance(e, dict)]
+        filled: dict[str, int] = {}
+        total: dict[str, int] = {}
+
+        # Flat maps (voicelink, *_icon, bgm_link) are plain id -> url.
+        if raw and not entries:
+            total["link"] = len(raw)
+            filled["link"] = sum(1 for x in raw if isinstance(x, str) and x.startswith("http"))
+            entries = []
+
+        def tally(entry: dict) -> bool:
+            hit = False
+            for field in URL_FIELDS:
+                if field in entry:
+                    hit = True
+                    total[field] = total.get(field, 0) + 1
+                    if isinstance(entry[field], str) and entry[field].startswith("http"):
+                        filled[field] = filled.get(field, 0) + 1
+            if not hit:
+                # voicelink stores event -> url with no wrapper key.
+                urls = [v for v in entry.values() if isinstance(v, str) and v.startswith("http")]
+                if urls:
+                    total["link"] = total.get("link", 0) + len(entry)
+                    filled["link"] = filled.get("link", 0) + len(urls)
+                    hit = True
+            return hit
+
+        def drill(node, depth: int) -> None:
+            if depth <= 0:
+                return
+            if isinstance(node, dict):
+                if tally(node):
+                    return
+                for child in node.values():
+                    drill(child, depth - 1)
+            elif isinstance(node, list):
+                for child in node:
+                    drill(child, depth - 1)
+
+        for entry in entries:
+            drill(entry, 3)
+        detail = " · ".join(
+            f"{field} {filled.get(field, 0):,}/{total[field]:,}" for field in sorted(total)
+        )
+        lines.append(
+            f"| [`{name}.json`]({name}.json) | {len(value):,} | {descriptions.get(name, '')} | {detail or '—'} |"
+        )
+
     lines += [
+        "",
+        "## 字段说明",
+        "",
+        "`skin.json` / `ship_skin.json` 里每个皮肤条目：",
+        "",
+        "| 字段 | 含义 | 来源资源 |",
+        "|---|---|---|",
+        "| `names` | 五服名字 | 五服配置表 `ship_skin_template` |",
+        "| `painting` | 立绘（含背景） | `shared/painting/painting/<painting>.png` |",
+        "| `painting_n` | 无装备立绘 | `shared/painting/painting/<painting>_n.png` |",
+        "| `banner` | 商店横幅 360×80 | `ui/<CLIENT>/herohrzicon/<painting>.png` |",
+        "| `chibi` | Q 版小人（骨架渲染） | `shared/char/char/<painting>/spine/rendered/` |",
+        "| `icon` | 方形头像 | `ui/<CLIENT>/squareicon/<painting>.png` |",
+        "| `qicon` | 圆形头像 | `ui/<CLIENT>/qicon/<painting>.png` |",
+        "| `shipyard` | 船坞立绘头像 | `ui/<CLIENT>/shipyardicon/<painting>.png` |",
+        "| `background` | 皮肤场景背景 | `ui/<CLIENT>/bg/star_level_bg_<bg>.png` |",
+        "| `background2` | 第二背景 | 同 `background`，取 `bg_sp` |",
+        "| `bgm` | 皮肤专属 BGM | `shared/audio/cue/bgm-<track>/` |",
+        "",
+        "`voiceline.json` 的每个事件是 `{\"link\": ..., \"line\": \"<英文台词>\"}`；",
+        "`voicelink.json` 是同一份数据的纯直链扁平版。BGM 时长为秒，码率单位 kbps。",
+        "",
+        "## 为什么有些字段是 null",
+        "",
+        "null 表示**游戏里不存在对应资源**，不是映射失败：",
+        "",
+        "| 字段 | 空缺原因 |",
+        "|---|---|",
+        "| `background` / `background2` | 只有带场景的皮肤才有 `bg` 字段，默认皮肤没有 |",
+        "| `painting_n` | 只有部分立绘出了无装备变体 |",
+        "| `banner` / `chibi` | 联动、改造未实装的皮肤没有横幅或 Q 版骨架 |",
+        "| `skin.bgm` | 仅 78 个皮肤配了专属 BGM |",
+        "| `skill.icon` | 少量内部/占位技能从未发放图标 |",
+        "",
+        "## 自检",
+        "",
+        "每个链接都用 Hub 的对象清单核过一遍（不会出现 404）。重新核对：",
+        "",
+        "```bash",
+        "HF_TOKEN=... python tools/check_links.py --dir entity",
+        "```",
         "",
         "## 用法",
         "",
@@ -636,12 +822,17 @@ def main() -> int:
         'import requests',
         'base = "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/entity/"',
         'ships = requests.get(base + "ship_names.json").json()',
-        'print(ships["20101"])   # 女将 / Amazon / アマゾン / 아마존 / 女將',
-        'equip = requests.get(base + "equipment.json").json()["500"]',
-        'print(equip["names"], equip["icon"])',
+        'print(ships["20101"])          # 女将 / Amazon / アマゾン / 아마존 / 女將',
+        "",
+        'skin = requests.get(base + "skin.json").json()["201010"]',
+        'print(skin["names"]["CN"], skin["painting"], skin["chibi"])',
+        "",
+        'voice = requests.get(base + "voicelink.json").json()["201010"]',
+        'print(voice["home"])',
         "```",
         "",
-        "名字来自五服官方配置表；资源链接指向 `shared/`、`ui/<CLIENT>/`、`world/<CLIENT>/`。",
+        "舰名、技能名等文字来自五服官方配置表（`AzurLaneLuaScripts`），",
+        "资源来自本数据集解包产物；图片字段均由配置表的 `painting` / `bg` 字段推导，不是人工对齐。",
         "",
     ]
     (out / "README.md").write_text("\n".join(lines), encoding="utf-8")

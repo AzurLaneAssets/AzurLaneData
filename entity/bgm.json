@@ -8,28 +8,28 @@
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-airraidalarm/airRaidAlarm.ogg"
  },
  "aoi_hougeki-full": {
-  "title": "aoi_hougeki-full",
+  "title": "Aoi Hougeki-full",
   "size": 4576555,
   "duration": 230.55092970521542,
   "bitrate": 160.0,
   "sample_rate": 44100,
-  "link": null
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-aoi%20hougeki-full/Aoi%20Hougeki-full.ogg"
  },
  "aoi_hougeki-inst-short": {
-  "title": "aoi_hougeki-inst-short",
+  "title": "Aoi Hougeki-inst-short",
   "size": 1907718,
   "duration": 99.8225850340136,
   "bitrate": 160.0,
   "sample_rate": 44100,
-  "link": null
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-aoi%20hougeki-inst-short/Aoi%20Hougeki-inst-short.ogg"
  },
  "aoi_hougeki-short": {
-  "title": "aoi_hougeki-short",
+  "title": "Aoi Hougeki-short",
   "size": 1924871,
   "duration": 99.8225850340136,
   "bitrate": 160.0,
   "sample_rate": 44100,
-  "link": null
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-aoi%20hougeki-short/Aoi%20Hougeki-short.ogg"
  },
  "azumaster": {
   "title": "main_AZURLANE_0918 mix",
@@ -4586,6 +4586,62 @@
  "battle-visioncity-1": {
   "title": "battle-visioncity-1",
   "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-battle-visioncity-1/%E6%96%B0%E7%BA%AA%E5%85%83%E9%83%BD%E5%B8%82NO.7_AL.ogg"
+ },
+ "beverly short eng": {
+  "title": "beverly short eng",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-beverly_short_eng/Beverly_short_eng.ogg"
+ },
+ "beverly short inst": {
+  "title": "beverly short inst",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-beverly_short_inst/Beverly_short_inst.ogg"
+ },
+ "beverly short jp": {
+  "title": "beverly short jp",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-beverly_short_jp/Beverly_short_jp.ogg"
+ },
+ "doa boss": {
+  "title": "doa boss",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_boss/bgm_doa_boss.ogg"
+ },
+ "doa daozhong": {
+  "title": "doa daozhong",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_daozhong/bgm_doa_daozhong.ogg"
+ },
+ "doa guanqia": {
+  "title": "doa guanqia",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_guanqia/bgm_doa_guanqia.ogg"
+ },
+ "doa huanzhuang": {
+  "title": "doa huanzhuang",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_huanzhuang/bgm_doa_huanzhuang.ogg"
+ },
+ "doa main day": {
+  "title": "doa main day",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_main_day/bgm_doa_main_day.ogg"
+ },
+ "doa main night": {
+  "title": "doa main night",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_main_night/bgm_doa_main_night.ogg"
+ },
+ "doa minigame": {
+  "title": "doa minigame",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_minigame/bgm_doa_minigame.ogg"
+ },
+ "doa story1": {
+  "title": "doa story1",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_story1/bgm_doa_story1.ogg"
+ },
+ "doa story3": {
+  "title": "doa story3",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-doa_story3/bgm_doa_story3.ogg"
+ },
+ "login 0401": {
+  "title": "login 0401",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login_0401/8bit.ogg"
+ },
+ "login us 0401": {
+  "title": "login us 0401",
+  "link": "https://huggingface.co/datasets/w3cww/AzurLaneData/resolve/main/shared/audio/cue/bgm-login_us_0401/login_us_0401.ogg"
  },
  "story-cardrive-racing": {
   "title": "story-cardrive-racing",
