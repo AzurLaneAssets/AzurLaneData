@@ -1,164 +1,136 @@
-name: Azur Lane asset pipeline
+name: pipeline
 
 on:
-  schedule:
-    # 每天 UTC 16:00 = 北京时间 00:00
-    - cron: "0 16 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "full = all shards; shared = paintings+audio; ui = UI only"
-        required: false
-        default: "full"
+        description: "core(首轮已覆盖) / patch(补齐缺的目录) / audio(音频) / full(全部)"
+        required: true
+        default: "patch"
         type: choice
-        options: [full, shared, ui]
+        options: [patch, core, audio, full]
+      client:
+        description: "只跑单个服务器 EN/CN/JP/KR/TW，留空为全部"
+        required: false
+        default: ""
+  schedule:
+    # 每天 UTC 16:00 = 北京时间 00:00
+    - cron: "0 16 * * *"
 
 concurrency:
-  group: azl-pipeline
+  group: azurlane-pipeline
   cancel-in-progress: false
 
+env:
+  PYTHONUNBUFFERED: "1"
+
 jobs:
-  matrix:
+  plan:
+    name: Plan shards
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.gen.outputs.matrix }}
+      count: ${{ steps.gen.outputs.count }}
+    steps:
+      - name: Fetch source
+        run: |
+          curl -sSL "https://codeload.github.com/${{ github.repository }}/tar.gz/refs/heads/main" -o src.tar.gz
+          mkdir -p src && tar xzf src.tar.gz -C src --strip-components=1
+
+      - name: Build matrix
+        id: gen
+        working-directory: src
+        env:
+          MODE: ${{ inputs.mode || 'patch' }}
+          CLIENT: ${{ inputs.client }}
+        run: |
+          ENTRIES=$(python scripts/gen_matrix.py --mode "$MODE" --client "$CLIENT")
+          echo "matrix={\"include\": $ENTRIES}" >> "$GITHUB_OUTPUT"
+          echo "count=$(printf '%s' "$ENTRIES" | python -c 'import json,sys; print(len(json.load(sys.stdin)))')" >> "$GITHUB_OUTPUT"
+          printf 'planned shards: %s\n' "$ENTRIES"
+
+  run:
+    name: ${{ matrix.client }} / ${{ matrix.shard }}
+    needs: plan
+    if: needs.plan.outputs.count != '0'
     runs-on: ubuntu-latest
     timeout-minutes: 330
     strategy:
       fail-fast: false
-      max-parallel: 6
-      matrix:
-        include:
-          # Shared assets: CN source covers JP voice + Mandarin Donghuang voice
-          - { client: CN, shard: shared-painting, out: shared/painting }
-          - { client: CN, shard: shared-audio,   out: shared/audio }
-          # UI, three shards x five servers
-          - { client: EN, shard: ui-a, out: ui/EN }
-          - { client: EN, shard: ui-b, out: ui/EN }
-          - { client: EN, shard: ui-c, out: ui/EN }
-          - { client: CN, shard: ui-a, out: ui/CN }
-          - { client: CN, shard: ui-b, out: ui/CN }
-          - { client: CN, shard: ui-c, out: ui/CN }
-          - { client: JP, shard: ui-a, out: ui/JP }
-          - { client: JP, shard: ui-b, out: ui/JP }
-          - { client: JP, shard: ui-c, out: ui/JP }
-          - { client: KR, shard: ui-a, out: ui/KR }
-          - { client: KR, shard: ui-b, out: ui/KR }
-          - { client: KR, shard: ui-c, out: ui/KR }
-          - { client: TW, shard: ui-a, out: ui/TW }
-          - { client: TW, shard: ui-b, out: ui/TW }
-          - { client: TW, shard: ui-c, out: ui/TW }
-
+      max-parallel: 5
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     steps:
-      - name: Download source
-        shell: bash
+      - name: Fetch source
         run: |
-          curl -sSL "https://github.com/AzurLaneAssets/AzurLaneData/archive/refs/heads/main.tar.gz" -o src.tar.gz
-          tar xzf src.tar.gz --strip-components=1
-          rm src.tar.gz
+          curl -sSL "https://codeload.github.com/${{ github.repository }}/tar.gz/refs/heads/main" -o src.tar.gz
+          mkdir -p src && tar xzf src.tar.gz -C src --strip-components=1
 
-      - name: Skip shard by mode
-        id: gate
-        shell: bash
-        run: |
-          MODE="${{ github.event.inputs.mode || 'full' }}"
-          SHARD="${{ matrix.shard }}"
-          if [ "$MODE" = "shared" ] && [[ "$SHARD" != shared-* ]]; then echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          if [ "$MODE" = "ui" ] && [[ "$SHARD" != ui-* ]]; then echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          echo "run=true" >> "$GITHUB_OUTPUT"
-
-      - if: steps.gate.outputs.run == 'true'
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - if: steps.gate.outputs.run == 'true'
-        name: Install dependencies
-        run: pip install "Pillow<10" azlassets huggingface_hub UnityPy tomli-w
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install azlassets huggingface_hub pillow tomli-w
 
-      - if: steps.gate.outputs.run == 'true'
-        name: Write shard config
-        run: python scripts/write_config.py --shard "${{ matrix.shard }}"
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android || true
+          df -h /
 
-      - if: steps.gate.outputs.run == 'true'
-        name: Restore state from HF
+      - name: Restore state
+        continue-on-error: true
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
-          python scripts/restore_state.py \
+          python src/scripts/restore_state.py \
             --client "${{ matrix.client }}" \
             --shard "${{ matrix.shard }}" \
             --target "ClientAssets/${{ matrix.client }}"
 
-      - if: steps.gate.outputs.run == 'true'
-        name: Download assets
-        run: azl download "${{ matrix.client }}" --skip-unknown-version-error
-
-      - if: steps.gate.outputs.run == 'true' && matrix.shard != 'shared-audio'
-        name: Extract images
-        continue-on-error: true
-        run: azl extract "${{ matrix.client }}"
-
-      - if: steps.gate.outputs.run == 'true' && matrix.shard == 'shared-audio'
-        name: Export audio
-        continue-on-error: true
+      - name: Write azl config
         run: |
-          python scripts/export_audio.py \
-            --source "ClientAssets/${{ matrix.client }}/AssetBundles" \
-            --output "AudioOut/${{ matrix.client }}"
+          python src/scripts/write_config.py \
+            --shard "${{ matrix.shard }}" \
+            --client "${{ matrix.client }}" \
+            --output config/userconfig.toml
 
-      - if: steps.gate.outputs.run == 'true'
-        name: Stage output
-        id: stage
-        shell: bash
+      - name: Download bundles
         run: |
-          SHARD="${{ matrix.shard }}"
-          if [ "$SHARD" = "shared-audio" ]; then
-            SRC="AudioOut/${{ matrix.client }}"
-          else
-            SRC=$(find "ClientExtract/${{ matrix.client }}" -maxdepth 1 -type d -name "AZL *" | head -1)
+          azl download "${{ matrix.client }}" --force-refresh --skip-unknown-version-error
+          echo "--- downloaded ---"
+          find "ClientAssets/${{ matrix.client }}/AssetBundles" -type f 2>/dev/null | wc -l
+          du -sh "ClientAssets/${{ matrix.client }}" 2>/dev/null || true
+
+      - name: Export assets
+        run: |
+          SRC="ClientAssets/${{ matrix.client }}/AssetBundles"
+          if [ ! -d "$SRC" ]; then
+            echo "no bundles were downloaded; nothing to export"
+            exit 0
           fi
-          echo "src=$SRC" >> "$GITHUB_OUTPUT"
-          if [ -n "$SRC" ] && [ -d "$SRC" ]; then
-            echo "has_output=true" >> "$GITHUB_OUTPUT"
-            find "$SRC" -type f | wc -l
-          else
-            echo "has_output=false" >> "$GITHUB_OUTPUT"
-          fi
+          python src/scripts/export_unity.py --source "$SRC" --output "Output/${{ matrix.client }}"
+          df -h /
 
-      - if: steps.gate.outputs.run == 'true' && steps.stage.outputs.has_output == 'true'
-        name: Build index
+      - name: Build index
         run: |
-          mkdir -p "index/${{ matrix.client }}"
-          python scripts/build_index.py \
-            --source "${{ steps.stage.outputs.src }}" \
-            --output "index/${{ matrix.client }}/${{ matrix.shard }}.json" \
+          python src/scripts/build_index.py \
+            --source "Output/${{ matrix.client }}" \
+            --output "index/${{ matrix.client }}-${{ matrix.shard }}.json" \
             --client "${{ matrix.client }}" \
             --shard "${{ matrix.shard }}"
 
-      - if: steps.gate.outputs.run == 'true' && steps.stage.outputs.has_output == 'true'
-        name: Upload assets to HF
+      - name: Publish to HuggingFace
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
-          python scripts/upload_hf.py \
-            --source "${{ steps.stage.outputs.src }}" \
-            --path-in-repo "${{ matrix.out }}"
-
-      - if: steps.gate.outputs.run == 'true'
-        name: Upload index to HF
-        env:
-          HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: |
-          if [ -d "index/${{ matrix.client }}" ]; then
-            python scripts/upload_hf.py \
-              --source "index/${{ matrix.client }}" \
-              --path-in-repo "index/${{ matrix.client }}"
-          fi
-
-      - if: steps.gate.outputs.run == 'true'
-        name: Save state to HF
-        continue-on-error: true
-        env:
-          HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: |
-          python scripts/save_state.py \
-            --client-root "ClientAssets/${{ matrix.client }}" \
-            --path-in-repo "state/${{ matrix.client }}/${{ matrix.shard }}"
+          python src/scripts/publish.py \
+            --assets-dir "Output/${{ matrix.client }}" \
+            --assets-path "${{ matrix.out }}" \
+            --index-file "index/${{ matrix.client }}-${{ matrix.shard }}.json" \
+            --index-path "index/${{ matrix.client }}-${{ matrix.shard }}.json" \
+            --state-dir "ClientAssets/${{ matrix.client }}" \
+            --state-path "state/${{ matrix.client }}/${{ matrix.shard }}" \
+            --skip-existing \
+            --message "Sync ${{ matrix.client }} ${{ matrix.shard }}"

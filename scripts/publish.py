@@ -1,0 +1,132 @@
+"""Publish a shard to HuggingFace in as few commits as possible.
+
+The free HF tier allows 128 commits per hour. An earlier version uploaded the
+asset folder, the index and the state separately, and the state file loop used
+one commit per file, which burned the quota instantly. This script stages
+everything and issues batched ``create_commit`` calls instead.
+"""
+
+from __future__ import annotations
+
+import argparse
+import os
+from pathlib import Path
+
+from huggingface_hub import CommitOperationAdd, HfApi
+
+BATCH_SIZE = 4000
+
+
+def list_existing(api: HfApi, repo_id: str, prefix: str) -> set[str]:
+    """Return the set of files already present under ``prefix``."""
+    try:
+        entries = api.list_repo_tree(
+            repo_id, path_in_repo=prefix, repo_type="dataset", recursive=True
+        )
+    except Exception:  # noqa: BLE001
+        return set()
+    return {item.path for item in entries if getattr(item, "size", None) is not None}
+
+
+def gather(
+    root: Path, prefix: str, skip_assetbundles: bool = False, existing: set[str] | None = None
+):
+    """Collect upload operations for every file under ``root``."""
+    operations = []
+    if not root.exists():
+        return operations
+    for path in sorted(root.rglob("*")):
+        if not path.is_file():
+            continue
+        rel = path.relative_to(root).as_posix()
+        if skip_assetbundles and rel.startswith("AssetBundles/"):
+            continue
+        target = f"{prefix}/{rel}"
+        if existing is not None and target in existing:
+            continue
+        operations.append(
+            CommitOperationAdd(
+                path_or_fileobj=str(path),
+                path_in_repo=target,
+            )
+        )
+    return operations
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--repo-id", default="w3cww/AzurLaneData")
+    parser.add_argument("--assets-dir", default="", help="导出目录")
+    parser.add_argument("--assets-path", default="", help="仓库内目标目录")
+    parser.add_argument("--index-file", default="", help="索引 JSON 文件")
+    parser.add_argument("--index-path", default="", help="索引在仓库内的路径")
+    parser.add_argument("--state-dir", default="", help="ClientAssets/<CLIENT> 目录")
+    parser.add_argument("--state-path", default="", help="state 在仓库内的路径")
+    parser.add_argument("--message", default="Update assets")
+    parser.add_argument(
+        "--skip-existing",
+        action="store_true",
+        help="只上传 HF 上尚不存在的文件，增量运行时可大幅减少提交量",
+    )
+    parser.add_argument("--token", default=os.environ.get("HF_TOKEN"))
+    args = parser.parse_args()
+
+    if not args.token:
+        print("HF_TOKEN not set")
+        return 1
+
+    api = HfApi(token=args.token)
+    api.create_repo(args.repo_id, repo_type="dataset", exist_ok=True)
+
+    operations = []
+
+    if args.assets_dir and args.assets_path:
+        prefix = args.assets_path.rstrip("/")
+        existing = list_existing(api, args.repo_id, prefix) if args.skip_existing else None
+        if existing:
+            print(f"remote already holds {len(existing)} files under {prefix}")
+        asset_ops = gather(Path(args.assets_dir), prefix, existing=existing)
+        print(f"assets: {len(asset_ops)} new files -> {args.assets_path}")
+        operations += asset_ops
+
+    if args.index_file and args.index_path:
+        index_path = Path(args.index_file)
+        if index_path.is_file():
+            operations.append(
+                CommitOperationAdd(
+                    path_or_fileobj=str(index_path),
+                    path_in_repo=args.index_path,
+                )
+            )
+            print(f"index: {args.index_path}")
+
+    if args.state_dir and args.state_path:
+        state_ops = gather(
+            Path(args.state_dir), args.state_path.rstrip("/"), skip_assetbundles=True
+        )
+        print(f"state: {len(state_ops)} files -> {args.state_path}")
+        operations += state_ops
+
+    if not operations:
+        print("nothing to publish")
+        return 0
+
+    total = len(operations)
+    batches = (total + BATCH_SIZE - 1) // BATCH_SIZE
+    for index in range(batches):
+        batch = operations[index * BATCH_SIZE : (index + 1) * BATCH_SIZE]
+        message = args.message if batches == 1 else f"{args.message} [{index + 1}/{batches}]"
+        api.create_commit(
+            repo_id=args.repo_id,
+            repo_type="dataset",
+            operations=batch,
+            commit_message=message,
+        )
+        print(f"committed batch {index + 1}/{batches} ({len(batch)} files)")
+
+    print(f"published {total} files in {batches} commit(s)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
