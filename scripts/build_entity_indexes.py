@@ -141,8 +141,9 @@ def ship_names(tables) -> dict[str, dict[str, str]]:
 
 def load_asset_paths(api, cache_file: Path) -> list[str]:
     if cache_file.is_file():
-        return json.loads(cache_file.read_text(encoding="utf-8"))
+        return sorted(json.loads(cache_file.read_text(encoding="utf-8")))
     paths: list[str] = []
+    missing: list[str] = []
     for prefix in TREE_PREFIXES:
         print(f"listing {prefix}", flush=True)
         try:
@@ -150,7 +151,16 @@ def load_asset_paths(api, cache_file: Path) -> list[str]:
                 if getattr(item, "size", None) is not None:
                     paths.append(item.path)
         except Exception as error:  # noqa: BLE001
+            # Swallowing this used to publish a quietly degraded index: fewer
+            # paths meant fewer linked images, with no error anywhere.
             print(f"  listing failed: {error}")
+            missing.append(prefix)
+    if missing:
+        raise RuntimeError(
+            f"{len(missing)} of {len(TREE_PREFIXES)} prefixes failed to list: "
+            + ", ".join(missing[:5])
+        )
+    paths = sorted(set(paths))
     cache_file.parent.mkdir(parents=True, exist_ok=True)
     cache_file.write_text(json.dumps(paths, ensure_ascii=False), encoding="utf-8")
     return paths
