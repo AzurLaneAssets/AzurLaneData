@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import time
 from pathlib import Path
 
 from huggingface_hub import CommitOperationAdd, HfApi, hf_hub_download
@@ -165,12 +166,24 @@ def main() -> int:
     for index in range(batches):
         batch = operations[index * BATCH_SIZE : (index + 1) * BATCH_SIZE]
         message = args.message if batches == 1 else f"{args.message} [{index + 1}/{batches}]"
-        api.create_commit(
-            repo_id=args.repo_id,
-            repo_type="dataset",
-            operations=batch,
-            commit_message=message,
-        )
+        for attempt in range(8):
+            try:
+                api.create_commit(
+                    repo_id=args.repo_id,
+                    repo_type="dataset",
+                    operations=batch,
+                    commit_message=message,
+                )
+                break
+            except Exception as error:  # noqa: BLE001
+                status = getattr(getattr(error, "response", None), "status_code", None)
+                if status not in (429, 500, 502, 503, 504) or attempt == 7:
+                    raise
+                # 128 commits/hour is the hard ceiling; several shards can hit it
+                # at the same time, so wait the window out instead of failing.
+                wait = 60 * (attempt + 1)
+                print(f"  commit rejected ({status}), retrying in {wait}s", flush=True)
+                time.sleep(wait)
         print(f"committed batch {index + 1}/{batches} ({len(batch)} files)")
 
     print(f"published {total} files in {batches} commit(s)")

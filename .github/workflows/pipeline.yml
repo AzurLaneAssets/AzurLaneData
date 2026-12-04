@@ -62,7 +62,7 @@ jobs:
     timeout-minutes: 330
     strategy:
       fail-fast: false
-      max-parallel: 5
+      max-parallel: 10
       matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     steps:
       - name: Fetch source
@@ -100,6 +100,17 @@ jobs:
             --client "${{ matrix.client }}" \
             --shard "${{ matrix.shard }}" \
             --target "ClientAssets/${{ matrix.client }}"
+
+      - name: Reset hash state so the download is complete
+        run: |
+          # azl only fetches bundles classified as New or Changed. Every runner
+          # starts without the bundles and restores `hashes*.csv` from the
+          # dataset, so each bundle looks "Unchanged" and the shard quietly
+          # downloads only the subset recorded in an older difflog. Dropping the
+          # hash state forces a full download of whatever this shard covers.
+          rm -f "ClientAssets/${{ matrix.client }}"/hashes*.csv
+          rm -f "ClientAssets/${{ matrix.client }}"/version*.txt
+          rm -rf "ClientAssets/${{ matrix.client }}/difflog"
 
       - name: Write azl config
         run: |
