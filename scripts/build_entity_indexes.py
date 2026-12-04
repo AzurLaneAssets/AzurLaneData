@@ -199,7 +199,7 @@ def build_asset_maps(paths: list[str]) -> dict:
             continue
         if not path.lower().endswith(".png"):
             continue
-        stem = path.split("/")[2]
+        stem = path.split("/")[3]
         chibi.setdefault(stem, path)
 
     # Skin icons are named after the painting, not the skin ID:
