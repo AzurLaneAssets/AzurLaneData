@@ -1,0 +1,108 @@
+name: heartbeat
+
+# GitHub disables every `schedule:` trigger in a public repository once no
+# repository activity has occurred for 60 days. Workflow runs do not count as
+# activity, and the other three workflows only commit when the game actually
+# ships new content, so a quiet stretch would silently kill the nightly runs:
+# the runs disappear from the Actions tab and the dataset stops updating with
+# no error anywhere. This workflow keeps a commit landing on `main` at least
+# every 20 days, which resets that timer with 40 days of slack.
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Commit even if main saw activity recently (used to test this workflow)"
+        required: false
+        type: boolean
+        default: false
+  schedule:
+    # Daily at 03:23 UTC (11:23 CST), a slot no other workflow uses.
+    - cron: "23 3 * * *"
+
+concurrency:
+  group: azurlane-heartbeat
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  touch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch source and inspect the last commit
+        id: state
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          # actions/checkout cannot read this repository: it uses SHA-256 object
+          # IDs, which checkout does not support. A shallow fetch is the route
+          # the other workflows already take.
+          git init -q --object-format=sha256
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git"
+          git fetch -q --depth=1 origin main
+          git checkout -q FETCH_HEAD
+          git config user.name "AzurLaneData Pipeline"
+          git config user.email "pipeline@azurlanedata.local"
+
+          LAST=$(git log -1 --format=%ct)
+          NOW=$(date +%s)
+          AGE_DAYS=$(( (NOW - LAST) / 86400 ))
+          echo "newest commit on main: $(git log -1 --format='%h %cs %s')"
+          echo "age: ${AGE_DAYS} day(s)"
+          if [ "${AGE_DAYS}" -ge 20 ] || [ "${FORCE}" = "true" ]; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "due=false" >> "$GITHUB_OUTPUT"
+            echo "recent activity; the 60-day timer is nowhere near expiring"
+          fi
+
+      - name: Refresh the heartbeat record
+        if: steps.state.outputs.due == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p .github
+          write_record() {
+            {
+              echo "# Pipeline heartbeat"
+              echo
+              echo "Last refreshed: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+              echo
+              echo "GitHub silently disables all \`schedule:\` triggers in a public"
+              echo "repository after 60 days without a commit, which would stop the"
+              echo "nightly shard runs and every index rebuild. This file is rewritten"
+              echo "whenever \`main\` has gone 20 days without a commit, which resets"
+              echo "that timer. It carries no dataset content."
+              echo
+              echo "Re-enable a disabled workflow manually with:"
+              echo
+              echo '```'
+              echo "gh workflow enable --repo ${{ github.repository }} <workflow>"
+              echo '```'
+            } > .github/heartbeat.md
+          }
+
+          for attempt in 1 2 3; do
+            # Re-sync first so a concurrent push from another workflow cannot
+            # reject ours; the file is regenerated from scratch each round.
+            git fetch -q --depth=1 origin main && git reset -q --hard FETCH_HEAD
+            write_record
+            git add .github/heartbeat.md
+            if git diff --cached --quiet; then
+              echo "heartbeat record already current"
+              exit 0
+            fi
+            git commit -q -m "Heartbeat: keep the scheduled workflow runs enabled"
+            if git push -q origin HEAD:main; then
+              echo "pushed heartbeat commit"
+              exit 0
+            fi
+            echo "push rejected on attempt ${attempt}; resyncing"
+            sleep 5
+          done
+          echo "could not push the heartbeat commit after 3 attempts" >&2
+          exit 1

@@ -237,6 +237,38 @@ reports their object types. Most bare `ui/*.b` bundles are UI **prefabs**
 (GameObject / RectTransform / MonoBehaviour) with no texture inside, so their
 absence is not an art gap.
 
+## What the CI commits
+
+Only two of the four workflows write to this repository, and both write to
+`entity/`; everything else lands on the Hub.
+
+| Workflow | Schedule (CST) | Commits here |
+|---|---|---|
+| `pipeline` | 00:00 | no — assets and shard indexes go to HF |
+| `catalogue` | 20:00, plus after every `pipeline` run | no — catalogue JSON goes to HF |
+| `entity-indexes` | 18:10 | `entity/*.json` — only when the game configs changed |
+| `heartbeat` | 11:23 | `.github/heartbeat.md` — only when `main` is 20 days stale |
+
+Activity matters because **GitHub disables all `schedule:` triggers in a public
+repository after 60 days with no commit**, and workflow runs do not count as
+activity. Since `entity-indexes` only commits when Manjuu ships new content, a
+quiet stretch of the calendar could otherwise stop the nightly runs silently.
+`heartbeat.yml` checks the age of the newest commit on `main` every day and
+writes `.github/heartbeat.md` once it passes 20 days, which resets the timer
+with 40 days of slack. It carries no dataset content.
+
+If a schedule ever does get disabled, re-enable it with:
+
+```bash
+gh workflow enable --repo AzurLaneAssets/AzurLaneData pipeline
+gh workflow enable --repo AzurLaneAssets/AzurLaneData catalogue
+gh workflow enable --repo AzurLaneAssets/AzurLaneData entity-indexes
+gh workflow enable --repo AzurLaneAssets/AzurLaneData heartbeat
+```
+
+The Hub has no equivalent inactivity rule, so the dataset itself is unaffected
+either way.
+
 ## Setup
 
 `HF_TOKEN` must be configured as a GitHub Actions secret. It is never written
