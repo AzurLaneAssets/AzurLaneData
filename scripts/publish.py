@@ -14,7 +14,7 @@ from pathlib import Path
 
 from huggingface_hub import CommitOperationAdd, HfApi
 
-BATCH_SIZE = 4000
+BATCH_SIZE = 500
 
 
 def list_existing(api: HfApi, repo_id: str, prefix: str) -> set[str]:
