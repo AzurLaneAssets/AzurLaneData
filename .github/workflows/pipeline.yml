@@ -13,6 +13,10 @@ on:
         description: "只跑单个服务器 EN/CN/JP/KR/TW，留空为全部"
         required: false
         default: ""
+      shard:
+        description: "只跑指定分片，逗号分隔，留空为全部"
+        required: false
+        default: ""
   schedule:
     # 每天 UTC 16:00 = 北京时间 00:00
     - cron: "0 16 * * *"
@@ -43,8 +47,9 @@ jobs:
         env:
           MODE: ${{ inputs.mode || 'patch' }}
           CLIENT: ${{ inputs.client }}
+          SHARD: ${{ inputs.shard }}
         run: |
-          ENTRIES=$(python scripts/gen_matrix.py --mode "$MODE" --client "$CLIENT")
+          ENTRIES=$(python scripts/gen_matrix.py --mode "$MODE" --client "$CLIENT" --shard "$SHARD")
           echo "matrix={\"include\": $ENTRIES}" >> "$GITHUB_OUTPUT"
           echo "count=$(printf '%s' "$ENTRIES" | python -c 'import json,sys; print(len(json.load(sys.stdin)))')" >> "$GITHUB_OUTPUT"
           printf 'planned shards: %s\n' "$ENTRIES"

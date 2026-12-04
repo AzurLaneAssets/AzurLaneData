@@ -28,16 +28,20 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", default="patch", choices=sorted(MODES))
     parser.add_argument("--client", default="", help="限单个服务器，留空为全部")
+    parser.add_argument("--shard", default="", help="只跑指定分片，逗号分隔")
     args = parser.parse_args()
 
     wanted = MODES[args.mode]
     client = args.client.strip().upper()
+    only = {s.strip() for s in args.shard.split(",") if s.strip()}
 
     entries = []
     for shard in ALL_SHARDS:
         if not (set(shard["tags"]) & wanted):
             continue
         if client and shard["client"] != client:
+            continue
+        if only and shard["shard"] not in only:
             continue
         entries.append(
             {
