@@ -101,6 +101,11 @@ function findSpineDirs(root) {
 /** Byte-sized human readable, only used for the summary line. */
 const mb = (bytes) => (bytes / 1048576).toFixed(1) + " MB";
 
+function argOf(flag, fallback) {
+  const index = process.argv.indexOf(flag);
+  return index >= 0 && process.argv[index + 1] ? process.argv[index + 1] : fallback;
+}
+
 (async () => {
   const root = process.argv[2];
   if (!root || !fs.existsSync(root)) {
@@ -108,8 +113,16 @@ const mb = (bytes) => (bytes / 1048576).toFixed(1) + " MB";
     return;
   }
 
-  const spineDirs = findSpineDirs(root);
-  console.log(`found ${spineDirs.length} spine directories`);
+  // Rendering thousands of skeletons in one process exhausts native memory
+  // (node-canvas keeps every texture), so the workflow calls this script in
+  // batches via --skip / --limit.
+  const skip = parseInt(argOf("--skip", "0"), 10) || 0;
+  const limit = parseInt(argOf("--limit", "0"), 10) || 0;
+
+  const allDirs = findSpineDirs(root).sort();
+  const spineDirs = limit ? allDirs.slice(skip, skip + limit) : allDirs.slice(skip);
+  console.log(`total ${allDirs.length} spine dirs, batch skip=${skip} limit=${limit || "all"} handled ${spineDirs.length}`);
+  if (!spineDirs.length) return;
 
   let rendered = 0;
   let failed = 0;

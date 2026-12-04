@@ -62,7 +62,8 @@ def main() -> int:
                     continue
                 parts = item.path.split("/")
                 if len(parts) > 2:
-                    remote.add(parts[2] if root != "shared" else parts[1])
+                    # shared/<group>/<dir>/..., ui/<client>/<dir>/...
+                    remote.add(parts[2])
         except Exception:
             continue
 

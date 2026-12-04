@@ -80,7 +80,7 @@ jobs:
           pip install azlassets huggingface_hub pillow tomli-w
 
       - name: Install Spine renderer
-        if: matrix.shard == 'shared-spine'
+        if: matrix.shard == 'shared-char' || matrix.shard == 'shared-spinepainting'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq libcairo2-dev libpango1.0-dev libjpeg-dev librsvg2-dev
@@ -126,8 +126,11 @@ jobs:
           df -h /
 
       - name: Render Spine setup poses
-        if: matrix.shard == 'shared-spine'
-        run: node src/scripts/render_spine.js "Output/${{ matrix.client }}"
+        if: matrix.shard == 'shared-char' || matrix.shard == 'shared-spinepainting'
+        run: |
+          for i in $(seq 0 59); do
+            node src/scripts/render_spine.js "Output/${{ matrix.client }}" --skip $((i * 120)) --limit 120
+          done
 
       - name: Build index
         run: |

@@ -32,15 +32,19 @@ SHARED_PAINTING = [
     "commanderpainting/",
 ]
 
-# Spine skeletons: chibi (Q-version) girls, chibi variants and dynamic
-# paintings. Stored as skeleton + atlas + sheet, exported as parts.
-SHARED_SPINE = [
-    "spinepainting/",
+# Chibi (Q-version) skeletons. Each bundle holds a Spine skeleton plus its
+# atlas sheet, rendered to a single PNG at the setup pose.
+SHARED_CHAR = [
     "char/",
     "dorm3dchar/",
     "feastchar/",
     "changeskin/",
     "spineitem/",
+]
+
+# Dynamic ship paintings, also Spine based but far heavier per bundle.
+SHARED_SPINE_PAINTING = [
+    "spinepainting/",
 ]
 
 # Dorm 3D scene assets.
@@ -197,7 +201,8 @@ def build_shards() -> list[dict]:
 
     shared_groups = [
         ("shared-painting", SHARED_PAINTING, "shared/painting", ["core"]),
-        ("shared-spine", SHARED_SPINE, "shared/spine", ["patch"]),
+        ("shared-char", SHARED_CHAR, "shared/char", ["patch"]),
+        ("shared-spinepainting", SHARED_SPINE_PAINTING, "shared/spinepainting", ["patch"]),
         ("shared-dorm", SHARED_DORM, "shared/dorm", ["patch"]),
         ("shared-island", SHARED_ISLAND, "shared/island", ["patch"]),
         ("shared-art", SHARED_ART, "shared/art", ["patch"]),

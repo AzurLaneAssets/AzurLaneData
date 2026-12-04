@@ -213,31 +213,10 @@ def export_spine(bundle_path: Path, out_dir: Path, textures, text_assets) -> lis
         except Exception:
             pass
 
-    for name, raw in text_assets:
-        if not name.endswith(".atlas"):
-            continue
-        text = raw.decode("utf-8", "replace")
-        regions = parse_atlas_regions(text)
-        if not regions:
-            continue
-        image = None
-        if textures:
-            image = decode_texture(next(iter(textures.values())))
-        if image is None:
-            continue
-        tex_w, tex_h = image.size
-        parts_dir = spine_dir / (safe_name(name.rsplit(".", 1)[0]) + "_parts")
-        for region_name, x, y, w, h, rotate in regions:
-            if w <= 0 or h <= 0:
-                continue
-            if x < 0 or y < 0 or x + w > tex_w or y + h > tex_h:
-                continue
-            crop = image.crop((x, tex_h - y - h, x + w, tex_h - y))
-            if rotate:
-                crop = crop.rotate(-90, expand=True)
-            result = save_image(crop, parts_dir / f"{safe_name(region_name)}.png")
-            if result:
-                written.append(str(result))
+    # Region parts are intentionally skipped: a chibi skeleton can hold fifty
+    # regions, which turns a few thousand skeletons into hundreds of thousands
+    # of files and stalls the upload. The rendered setup pose plus the raw
+    # skeleton is what consumers actually need.
     return written
 
 
