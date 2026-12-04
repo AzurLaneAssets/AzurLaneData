@@ -22,7 +22,10 @@ on:
     - cron: "0 16 * * *"
 
 concurrency:
-  group: azurlane-pipeline-v2
+  # GitHub keeps only one *pending* run per concurrency group, so a shared group
+  # makes every newly queued run silently cancel the one already waiting. Scoping
+  # the group to the shard lets different shards queue and run independently.
+  group: azurlane-${{ github.event.inputs.shard || 'all' }}
   cancel-in-progress: false
 
 env:
