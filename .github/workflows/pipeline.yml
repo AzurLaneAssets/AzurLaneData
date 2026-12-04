@@ -83,7 +83,7 @@ jobs:
           pip install azlassets huggingface_hub pillow tomli-w
 
       - name: Install Spine renderer
-        if: matrix.shard == 'shared-char' || matrix.shard == 'shared-spinepainting'
+        if: matrix.shard == 'shared-char'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq libcairo2-dev libpango1.0-dev libjpeg-dev librsvg2-dev
@@ -166,7 +166,10 @@ jobs:
             --output "Output/${{ matrix.client }}"
 
       - name: Render Spine setup poses
-        if: matrix.shard == 'shared-char' || matrix.shard == 'shared-spinepainting'
+        # Only chibi rigs get a setup-pose render. Dynamic paintings are partial
+        # meshes that mostly fail to render (86 of 155), and the attempt is heavy
+        # enough to get the runner evicted, so their atlas + skel is the output.
+        if: matrix.shard == 'shared-char'
         run: |
           for i in $(seq 0 59); do
             node src/scripts/render_spine.js "Output/${{ matrix.client }}" --skip $((i * 120)) --limit 120
