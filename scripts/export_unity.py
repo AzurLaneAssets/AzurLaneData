@@ -233,6 +233,10 @@ def process_bundle(job):
         return []
     top = rel.parts[0] if rel.parts else ""
     parent_out = out_root / rel.parent
+    # A UI bundle *is* one page, so its output always belongs in its own folder.
+    # Writing it flat loses every page whose texture happens to share a name with
+    # another page, and a lot of them are literally called "0", "1", "2".
+    single_slot = parent_out / bundle_path.name if top == "ui" else parent_out
 
     try:
         textures, atlas_map, sprites, text_assets = collect_objects(bundle_path)
@@ -317,7 +321,7 @@ def process_bundle(job):
                         bundle_path, parent_out / bundle_path.name, textures, text_assets
                     )
                 return written
-            result = save_image(image, parent_out / f"{safe_name(tex.m_Name)}.png")
+            result = save_image(image, single_slot / f"{safe_name(tex.m_Name)}.png")
             if result:
                 written.append(str(result))
 
@@ -327,7 +331,7 @@ def process_bundle(job):
             tex = next(iter(textures.values()))
             image = decode_texture(tex)
             if image is not None:
-                result = save_image(image, parent_out / f"{safe_name(tex.m_Name)}.png")
+                result = save_image(image, single_slot / f"{safe_name(tex.m_Name)}.png")
                 if result:
                     written.append(str(result))
         else:
