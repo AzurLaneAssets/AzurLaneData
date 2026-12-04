@@ -83,8 +83,8 @@ jobs:
         if: matrix.shard == 'shared-spine'
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev
-          npm install --no-audit --no-fund
+          sudo apt-get install -y -qq libcairo2-dev libpango1.0-dev libjpeg-dev librsvg2-dev
+          npm install --prefix src --no-audit --no-fund
 
       - name: Free disk space
         run: |
@@ -127,9 +127,7 @@ jobs:
 
       - name: Render Spine setup poses
         if: matrix.shard == 'shared-spine'
-        run: |
-          npm install --no-audit --no-fund
-          node src/scripts/render_spine.js "Output/${{ matrix.client }}"
+        run: node src/scripts/render_spine.js "Output/${{ matrix.client }}"
 
       - name: Build index
         run: |
