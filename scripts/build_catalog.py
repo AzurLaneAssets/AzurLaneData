@@ -75,6 +75,9 @@ def normalise(doc: dict) -> list[dict]:
         entries = []
         for col in doc["collections"]:
             item = dict(col)
+            # taxonomy.py is the single source of truth for naming; a cached
+            # classification in an older shard index must not survive an edit.
+            item.update(classify(item["directory"]))
             item["source"] = source
             item["client"] = client
             item["shards"] = [shard]
@@ -337,6 +340,7 @@ def main() -> int:
                 **source,
                 "collections": len(items),
                 "images": sum(r["images"] for r in items),
+                "data_files": sum(r["data_files"] for r in items),
                 "bytes": sum(r["bytes"] for r in items),
             }
         )
@@ -391,7 +395,7 @@ def main() -> int:
         "# 资源索引",
         "",
         f"生成于 {generated[:19].replace('T', ' ')} UTC · 共 **{len(rows)}** 个资源组 · "
-        f"**{total_images:,}** 张图片 · **{human(total_bytes)}**",
+        f"**{total_images:,}** 张图片 · **{total_data:,}** 个数据/音轨 · **{human(total_bytes)}**",
         "",
         "这里按**资源类型**分类，而不是按 bundle 名罗列。每个资源组只有一个固定存放位置；",
         "类型、题材、来源、派生方式是挂在它上面的标签，可以交叉查询。",
@@ -399,13 +403,14 @@ def main() -> int:
         "## 按类型浏览",
         "",
         table(
-            ["类型", "说明", "资源组", "图片", "体积", "入口"],
+            ["类型", "说明", "资源组", "图片", "数据/音轨", "体积", "入口"],
             [
                 [
                     f"**{c['name_zh']}**",
                     c["description"],
                     str(c["collections"]),
                     f"{c['images']:,}",
+                    f"{c['data_files']:,}",
                     human(c["bytes"]),
                     f"[`by-category/{c['id']}.json`](by-category/{c['id']}.json)",
                 ]
@@ -417,9 +422,9 @@ def main() -> int:
         "## 按来源浏览",
         "",
         table(
-            ["来源", "资源组", "图片", "体积", "路径"],
+            ["来源", "资源组", "图片", "数据/音轨", "体积", "路径"],
             [
-                [s["name_zh"], str(s["collections"]), f"{s['images']:,}", human(s["bytes"]), f"`{s['id']}`"]
+                [s["name_zh"], str(s["collections"]), f"{s['images']:,}", f"{s['data_files']:,}", human(s["bytes"]), f"`{s['id']}`"]
                 for s in source_rows
             ],
         ),
@@ -437,13 +442,14 @@ def main() -> int:
             category["description"] + "。",
             "",
             table(
-                ["资源组", "题材", "来源", "图片", "bundle", "路径"],
+                ["资源组", "题材", "来源", "图片", "数据", "bundle", "路径"],
                 [
                     [
                         r["name_zh"],
                         subject_zh.get(r["subject"], r["subject"]),
                         source_zh.get(r["source"], r["source"]),
                         f"{r['images']:,}",
+                        f"{r['data_files']:,}",
                         f"{r['bundles']:,}",
                         f"`{r['path']}/`",
                     ]
@@ -515,9 +521,9 @@ def main() -> int:
         "## 按类型找",
         "",
         table(
-            ["类型", "内容", "入口"],
+            ["类型", "内容", "图片 / 数据", "入口"],
             [
-                [f"**{c['name_zh']}**", c["description"], f"[`index/by-category/{c['id']}.json`](index/by-category/{c['id']}.json)"]
+                [f"**{c['name_zh']}**", c["description"], f"{c['images']:,} / {c['data_files']:,}", f"[`index/by-category/{c['id']}.json`](index/by-category/{c['id']}.json)"]
                 for c in cat_rows
                 if c["images"] or c["data_files"]
             ],

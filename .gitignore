@@ -2,6 +2,8 @@ ClientAssets/
 ClientExtract/
 Output/
 index/
+catalog_out/
+catalog_final/
 config/userconfig.toml
 node_modules/
 __pycache__/

@@ -217,6 +217,21 @@ EXACT: dict[str, tuple[str, str, str, str]] = {
     "effect": ("other", "battle", "特效", "Effects"),
     "font": ("other", "system", "字体", "Fonts"),
     "cue": ("audio", "system", "BGM 与语音", "BGM and voice"),
+    "shipmodels": ("scene", "ship", "舰船模型贴图", "Ship model textures"),
+    "neweducateicon": ("icon", "system", "新版学院图标", "New training icons"),
+    "neweducatecommonbg": ("background", "system", "新版学院背景", "New training backgrounds"),
+    "limitchallenge": ("ui", "event", "限定挑战", "Limited challenges"),
+    "teccatchup": ("ui", "system", "科技追赶", "Tech catch-up"),
+    "cryptolaliaship": ("painting", "ship", "节奏游戏舰娘图", "Rhythm-game ship art"),
+    "cluepictures": ("ui", "event", "线索图片", "Clue pictures"),
+    "sculpturerole": ("chibi", "ship", "雕像角色", "Statue characters"),
+    "emblem": ("icon", "system", "徽章", "Emblems"),
+    "clouds": ("background", "system", "云层贴图", "Cloud textures"),
+    "independenttex": ("other", "system", "独立贴图", "Standalone textures"),
+    "feastchargift": ("ui", "event", "宴会礼物", "Feast gifts"),
+    "feasticon": ("icon", "event", "宴会图标", "Feast icons"),
+    "thirdanniversaryjppage": ("ui", "event", "三周年页面", "Third anniversary page"),
+    "haixiao_3_doa": ("other", "event", "联动活动贴图", "Collaboration textures"),
 }
 
 # Ordered prefix rules for families. First match wins; explicit entries above
