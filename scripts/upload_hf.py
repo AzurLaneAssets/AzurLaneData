@@ -28,7 +28,7 @@ def main() -> None:
     if not args.token:
         raise SystemExit("HF_TOKEN not set")
 
-    api = HfApi(token=args.token)
+    api = HfApi(token=args.token or None)
     api.create_repo(args.repo_id, repo_type="dataset", exist_ok=True)
 
     source = Path(args.source)
@@ -47,7 +47,7 @@ def main() -> None:
         path_in_repo=args.path_in_repo.rstrip("/"),
         repo_id=args.repo_id,
         repo_type="dataset",
-        token=args.token,
+        token=args.token or None,
     )
     print(f"uploaded {file_count} files to {args.path_in_repo}")
 

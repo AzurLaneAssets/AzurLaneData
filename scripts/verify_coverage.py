@@ -73,7 +73,7 @@ def main() -> int:
     parser.add_argument("--token", default=os.environ.get("HF_TOKEN"))
     args = parser.parse_args()
 
-    api = HfApi(token=args.token)
+    api = HfApi(token=args.token or None)
 
     shared: set[str] = set()
     for group in SHARED_GROUPS:

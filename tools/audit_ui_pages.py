@@ -49,7 +49,7 @@ def main() -> int:
     args = parser.parse_args()
 
     pages = manifest_pages(args.client)
-    api = HfApi(token=args.token)
+    api = HfApi(token=args.token or None)
     have: set[str] = set()
     try:
         for item in api.list_repo_tree(

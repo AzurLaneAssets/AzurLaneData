@@ -33,7 +33,7 @@ def main() -> int:
     if readme.is_file():
         files.append(readme)
 
-    api = HfApi(token=args.token)
+    api = HfApi(token=args.token or None)
     operations = [
         CommitOperationAdd(path_or_fileobj=str(path), path_in_repo=f"entity/{path.name}")
         for path in files

@@ -43,7 +43,7 @@ def main() -> int:
 
     from huggingface_hub import CommitOperationAdd, HfApi
 
-    api = HfApi(token=args.token)
+    api = HfApi(token=args.token or None)
     folders: dict[str, list[int]] = defaultdict(lambda: [0, 0, 0])
     for item in api.list_repo_tree(
         args.repo, path_in_repo=args.prefix, repo_type="dataset", recursive=True

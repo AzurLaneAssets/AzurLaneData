@@ -124,7 +124,7 @@ def main() -> int:
         print("HF_TOKEN not set")
         return 1
 
-    api = HfApi(token=args.token)
+    api = HfApi(token=args.token or None)
     api.create_repo(args.repo_id, repo_type="dataset", exist_ok=True)
     ensure_lfs_rules(api, args.repo_id)
 
